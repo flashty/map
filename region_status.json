@@ -1,14 +1,4 @@
 {
-  "московск": {
-    "display_name": "Московская область",
-    "type": "missile",
-    "text": "Московская область\nРакетная опасность",
-    "channel": "vrv_radar",
-    "updated_at": "2026-11-29T00:17:12+00:00",
-    "expires_at": "2026-11-29T01:17:12+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "орловск": {
     "display_name": "Орловская область",
     "type": "drone",
@@ -19,63 +9,13 @@
     "count": null,
     "count_approx": false
   },
-  "калужск": {
-    "display_name": "Калужская область",
+  "самарск": {
+    "display_name": "Самарская область",
     "type": "drone",
-    "text": "Ульяновский район\nКалужская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-11-29T00:35:31+00:00",
-    "expires_at": "2026-11-29T01:35:31+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "смоленск": {
-    "display_name": "Смоленской области",
-    "type": "drone",
-    "text": "От Сеща в направлении на Рославль Смоленской области\nТревога по БПЛА сохраняется\nБрянская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-11-29T00:23:31+00:00",
-    "expires_at": "2026-11-29T01:23:31+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "нижегородск": {
-    "display_name": "Нижегородская область",
-    "type": "drone",
-    "text": "Сергачский район\nНижегородская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-11-29T00:28:03+00:00",
-    "expires_at": "2026-11-29T01:28:03+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "брянск": {
-    "display_name": "Брянская область",
-    "type": "drone",
-    "text": "От Сеща в направлении на Рославль Смоленской области\nТревога по БПЛА сохраняется\nБрянская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-11-29T00:23:31+00:00",
-    "expires_at": "2026-11-29T01:23:31+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "волгоградск": {
-    "display_name": "Волгоградская область",
-    "type": "drone",
-    "text": "Светлоярский район\nВолгоградская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-11-29T00:29:48+00:00",
-    "expires_at": "2026-11-29T01:29:48+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "татарст": {
-    "display_name": "Республика Татарстан",
-    "type": "alert",
-    "text": "Нижнекамск\nРеспублика Татарстан\nМеры безопасности",
-    "channel": "vrv_radar",
-    "updated_at": "2026-11-29T01:15:51+00:00",
-    "expires_at": "2026-11-29T02:15:51+00:00",
+    "text": "Тольятти и близлежащие, Самарская область - опасность по БПЛА сохраняется. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-11-29T01:19:34+00:00",
+    "expires_at": "2026-11-29T02:19:34+00:00",
     "count": null,
     "count_approx": false
   }
