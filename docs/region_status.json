@@ -1,14 +1,4 @@
 {
-  "орловск": {
-    "display_name": "Орловская область",
-    "type": "drone",
-    "text": "Знаменский район\nОрловская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-11-29T00:35:09+00:00",
-    "expires_at": "2026-11-29T01:35:09+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "самарск": {
     "display_name": "Самарская область",
     "type": "drone",
@@ -16,6 +6,26 @@
     "channel": "locatorru",
     "updated_at": "2026-11-29T01:19:34+00:00",
     "expires_at": "2026-11-29T02:19:34+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "тульск": {
+    "display_name": "Тульская область",
+    "type": "drone",
+    "text": "Алексин\nТульская область\nРабота ПВО по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-11-29T01:42:44+00:00",
+    "expires_at": "2026-11-29T02:42:44+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "татарст": {
+    "display_name": "Республика Татарстан",
+    "type": "drone",
+    "text": "Нижнекамский район\nРеспублика Татарстан\nЕщё фиксации БПЛА",
+    "channel": "vrv_radar",
+    "updated_at": "2026-11-29T01:43:10+00:00",
+    "expires_at": "2026-11-29T02:43:10+00:00",
     "count": null,
     "count_approx": false
   }
