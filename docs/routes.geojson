@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-11-29T05:21:15+00:00",
+        "last_updated": "2026-11-29T05:49:05+00:00",
+        "path_labels": [
+          "Белгородский (Белгородская область)",
+          "Толоконное"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.5762397,
+            50.5939358
+          ],
+          [
+            36.3752554,
+            50.395668
+          ]
+        ]
+      }
+    }
+  ]
 }
