@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-11-29T18:08:33+00:00",
+        "last_updated": "2026-11-29T18:33:58+00:00",
+        "path_labels": [
+          "Выгоничский (Брянская область)",
+          "Трубчевский (Брянская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            33.970228,
+            53.0368833
+          ],
+          [
+            33.7892267,
+            52.5867776
+          ]
+        ]
+      }
+    }
+  ]
 }
