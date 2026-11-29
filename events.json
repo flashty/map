@@ -1,49 +1,5 @@
 [
   {
-    "id": "vrv_radar_111201",
-    "channel": "vrv_radar",
-    "date": "2026-11-28T09:54:20+00:00",
-    "text": "Ставропольский край\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
-    "type": "missile",
-    "location_name": null,
-    "region": "Ставропольский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_267537",
-    "channel": "LPRalarm",
-    "date": "2026-11-28T09:55:19+00:00",
-    "text": "Каланчак и близлежащие \nХерсонская область РФ \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_267538",
-    "channel": "LPRalarm",
-    "date": "2026-11-28T09:55:27+00:00",
-    "text": "Мелитополь и близлежащие \nОпасность по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_156893",
-    "channel": "kupolrussia",
-    "date": "2026-11-28T09:55:27+00:00",
-    "text": "Каланчак и близлежащие \nХерсонская область РФ\nВНИМАНИЕ!!!\n——^ \\ ОБЪЯВЛЕН\nШ “желтый уровень”\n> ОПАСНОСТИ\nПО БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_156894",
     "channel": "kupolrussia",
     "date": "2026-11-28T09:55:42+00:00",
@@ -21996,6 +21952,50 @@
     "type": "missile",
     "location_name": null,
     "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268084",
+    "channel": "LPRalarm",
+    "date": "2026-11-29T13:46:02+00:00",
+    "text": "Отбой ракетной опасности ЛНР",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_157375",
+    "channel": "kupolrussia",
+    "date": "2026-11-29T13:46:15+00:00",
+    "text": "Отбой ракетной опасности ЛНР",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268085",
+    "channel": "LPRalarm",
+    "date": "2026-11-29T13:50:58+00:00",
+    "text": "Трасса \nОсипенко - Червоное поле \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_157376",
+    "channel": "kupolrussia",
+    "date": "2026-11-29T13:51:05+00:00",
+    "text": "Трасса \nОсипенко - Червоное поле \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
     "lat": null,
     "lon": null
   }
