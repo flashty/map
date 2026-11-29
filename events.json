@@ -1,60 +1,5 @@
 [
   {
-    "id": "kupolrussia_156826",
-    "channel": "kupolrussia",
-    "date": "2026-11-28T04:48:31+00:00",
-    "text": "Приазовское, Владимировка фиксации БПЛА трасса Р-280\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_111181",
-    "channel": "vrv_radar",
-    "date": "2026-11-28T04:49:01+00:00",
-    "text": "Липецкая область\nОтбой опасности по БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Липецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_267467",
-    "channel": "LPRalarm",
-    "date": "2026-11-28T04:49:38+00:00",
-    "text": "Курская область \nОрловская область \nОтбой опасности БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_156827",
-    "channel": "kupolrussia",
-    "date": "2026-11-28T04:49:45+00:00",
-    "text": "Курская область \nОрловская область \nОтбой опасности БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_267468",
-    "channel": "LPRalarm",
-    "date": "2026-11-28T04:49:46+00:00",
-    "text": "Пятихатки Красногвардейский район опасность по МРШ. Возможны сбросы ФПВ и БПЛА\n\nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_156828",
     "channel": "kupolrussia",
     "date": "2026-11-28T04:49:53+00:00",
@@ -21996,6 +21941,61 @@
     "type": "unknown",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_267997",
+    "channel": "LPRalarm",
+    "date": "2026-11-29T07:10:17+00:00",
+    "text": "Курская область и близлежащие \nАвиационно ракетно бомбовая опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_267998",
+    "channel": "LPRalarm",
+    "date": "2026-11-29T07:11:26+00:00",
+    "text": "Трасса Р 280\nПриазовское - Приморск \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_157299",
+    "channel": "kupolrussia",
+    "date": "2026-11-29T07:13:42+00:00",
+    "text": "Курская область и близлежащие \nАвиационно ракетно бомбовая опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_157300",
+    "channel": "kupolrussia",
+    "date": "2026-11-29T07:13:55+00:00",
+    "text": "Трасса Р 280\nПриазовское - Приморск \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_267999",
+    "channel": "LPRalarm",
+    "date": "2026-11-29T07:15:02+00:00",
+    "text": "ЛДНР, Харьковская область РФ, Запорожская область РФ \nАвиационная ракетная бомбовая опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Харьковская область",
     "lat": null,
     "lon": null
   }
