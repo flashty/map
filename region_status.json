@@ -1,14 +1,4 @@
 {
-  "московск": {
-    "display_name": "Московская область",
-    "type": "drone",
-    "text": "Истра, Клин, Дубна и близлежащие, Московская область - опасность по БПЛА сохраняется. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-11-29T02:36:07+00:00",
-    "expires_at": "2026-11-29T03:36:07+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "татарст": {
     "display_name": "Республика Татарстан",
     "type": "alert",
@@ -16,6 +6,26 @@
     "channel": "vrv_radar",
     "updated_at": "2026-11-29T02:53:10+00:00",
     "expires_at": "2026-11-29T03:53:10+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "орловск": {
+    "display_name": "Орловская область",
+    "type": "drone",
+    "text": "Орловская область\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-11-29T03:42:11+00:00",
+    "expires_at": "2026-11-29T04:42:11+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "тульск": {
+    "display_name": "Тульская область",
+    "type": "drone",
+    "text": "Орловская область, Тульская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-11-29T03:41:28+00:00",
+    "expires_at": "2026-11-29T04:41:28+00:00",
     "count": null,
     "count_approx": false
   }
