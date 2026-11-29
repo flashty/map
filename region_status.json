@@ -29,46 +29,6 @@
     "count": null,
     "count_approx": false
   },
-  "ульяновск": {
-    "display_name": "Ульяновская область",
-    "type": "alert",
-    "text": "Ульяновская область\n= ВНИМАНИЕ! |)\n> ТаьХ\nОПАСНОСТЬ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-11-29T00:52:31+00:00",
-    "expires_at": "2026-11-29T01:52:31+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "чуваш": {
-    "display_name": "Республика Чувашия",
-    "type": "alert",
-    "text": "Саратовская область \nПензенская область \nРеспублика Мордовия \nРеспублика Чувашия\n= ВНИМАНИЕ! |)\n> ТаьХ\nОПАСНОСТЬ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-11-29T00:53:33+00:00",
-    "expires_at": "2026-11-29T01:53:33+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "татарст": {
-    "display_name": "Республика Татарстан",
-    "type": "drone",
-    "text": "Тетюшский район\nРеспублика Татарстан\nФиксация БПЛА",
-    "channel": "vrv_radar",
-    "updated_at": "2026-11-29T00:56:31+00:00",
-    "expires_at": "2026-11-29T01:56:31+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "курск": {
-    "display_name": "Курская область",
-    "type": "drone",
-    "text": "Фатеж и близлежащие \nТревога по БПЛА \nКурская область\nДалее на восток, в направлении Липецкой области",
-    "channel": "kupolrussia",
-    "updated_at": "2026-11-29T00:08:22+00:00",
-    "expires_at": "2026-11-29T01:08:22+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "смоленск": {
     "display_name": "Смоленской области",
     "type": "drone",
@@ -76,16 +36,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-11-29T00:23:31+00:00",
     "expires_at": "2026-11-29T01:23:31+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "тверск": {
-    "display_name": "Тверская область",
-    "type": "missile",
-    "text": "Смоленская область\nКалужская область\nМосковская область\nТверская область\nРостовская область\nРакетная опасность\n\n✈️ Наш ТГ",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2026-11-29T00:05:39+00:00",
-    "expires_at": "2026-11-29T01:05:39+00:00",
     "count": null,
     "count_approx": false
   },
@@ -119,13 +69,13 @@
     "count": null,
     "count_approx": false
   },
-  "самарск": {
-    "display_name": "Самарская область",
-    "type": "missile",
-    "text": "Тольятти, Сызрань, Самара, Новокуйбышевск и близлежащие, Самарская область - ракетная опасность! Возможно реактивные БПЛА. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-11-29T00:51:38+00:00",
-    "expires_at": "2026-11-29T01:51:38+00:00",
+  "татарст": {
+    "display_name": "Республика Татарстан",
+    "type": "alert",
+    "text": "Нижнекамск\nРеспублика Татарстан\nМеры безопасности",
+    "channel": "vrv_radar",
+    "updated_at": "2026-11-29T01:15:51+00:00",
+    "expires_at": "2026-11-29T02:15:51+00:00",
     "count": null,
     "count_approx": false
   }
