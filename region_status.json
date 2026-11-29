@@ -9,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "псковск": {
-    "display_name": "Псковская область",
-    "type": "drone",
-    "text": "Великолукский район\nПсковская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-11-29T22:13:52+00:00",
-    "expires_at": "2026-11-29T23:13:52+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "тверск": {
     "display_name": "Тверская область",
     "type": "drone",
@@ -29,53 +19,13 @@
     "count": null,
     "count_approx": false
   },
-  "ростовск": {
-    "display_name": "Ростовская область",
-    "type": "drone",
-    "text": "Чертковский район\nРостовская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-11-29T22:06:03+00:00",
-    "expires_at": "2026-11-29T23:06:03+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "брянск": {
-    "display_name": "Брянская область",
-    "type": "drone",
-    "text": "Брянская область \nТревога по БПЛА сохраняется \nИ далее широким фронтом \nВ направлении \nСмоленская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-11-29T22:11:11+00:00",
-    "expires_at": "2026-11-29T23:11:11+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "краснодарск": {
-    "display_name": "Краснодарский край",
-    "type": "drone",
-    "text": "Ейск и близлежащие \nТревога по БПЛА сохраняется \nСоблюдайте меры безопасности \nКраснодарский край",
-    "channel": "kupolrussia",
-    "updated_at": "2026-11-29T22:05:53+00:00",
-    "expires_at": "2026-11-29T23:05:53+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "смоленск": {
-    "display_name": "Смоленская область",
-    "type": "drone",
-    "text": "Брянская область \nТревога по БПЛА сохраняется \nИ далее широким фронтом \nВ направлении \nСмоленская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-11-29T22:11:11+00:00",
-    "expires_at": "2026-11-29T23:11:11+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "новгородск": {
     "display_name": "Новгородская область",
     "type": "drone",
-    "text": "Марёвский район\nДемянский район\nКрестецкий район\nНовгородская область\nФиксации БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "text": "Новгородский район\nЧудовский район\nНовгородская область\nФиксации БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
     "channel": "radarrussiia",
-    "updated_at": "2026-11-29T22:47:36+00:00",
-    "expires_at": "2026-11-29T23:47:36+00:00",
+    "updated_at": "2026-11-29T23:07:19+00:00",
+    "expires_at": "2026-11-30T00:07:19+00:00",
     "count": null,
     "count_approx": false
   },
@@ -102,10 +52,20 @@
   "ленинградск": {
     "display_name": "Ленинградская область",
     "type": "drone",
-    "text": "Ленинградская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "channel": "radarrussiia",
-    "updated_at": "2026-11-29T23:01:23+00:00",
-    "expires_at": "2026-11-30T00:01:23+00:00",
+    "text": "Ленинградская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-11-29T23:07:15+00:00",
+    "expires_at": "2026-11-30T00:07:15+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Донецк и близлежащие \nТревога по БПЛА \nДНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-11-29T23:16:04+00:00",
+    "expires_at": "2026-11-30T00:16:04+00:00",
     "count": null,
     "count_approx": false
   }
