@@ -1,35 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "type": "drone",
-        "started_at": "2026-11-30T09:23:11+00:00",
-        "last_updated": "2026-11-30T10:27:49+00:00",
-        "path_labels": [
-          "Белгородский (Белгородская область)",
-          "Шебекинский",
-          "Нижний Ольшанец"
-        ]
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            36.5762397,
-            50.5939358
-          ],
-          [
-            36.8728034,
-            50.438988
-          ],
-          [
-            36.6811703,
-            50.4887539
-          ]
-        ]
-      }
-    }
-  ]
+  "features": []
 }
