@@ -9,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "брянск": {
-    "display_name": "Брянская область",
-    "type": "drone",
-    "text": "Белая Березка \nОпасность по БПЛА Баба Яга \nБрянская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-11-30T16:23:25+00:00",
-    "expires_at": "2026-11-30T17:23:25+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "белгородск": {
     "display_name": "Белгородская область",
     "type": "drone",
@@ -32,10 +22,20 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Антрацит и далее в направлении Ровеньки\nТревога по БПЛА\nЛНР",
+    "text": "От Ивановки в сторону Антрацита\nТревога по БПЛА\nЛНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-11-30T17:28:27+00:00",
+    "expires_at": "2026-11-30T18:28:27+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "missile",
+    "text": "Шевченко ДНР\n Ракетная опасность",
     "channel": "LPRalarm",
-    "updated_at": "2026-11-30T17:15:48+00:00",
-    "expires_at": "2026-11-30T18:15:48+00:00",
+    "updated_at": "2026-11-30T17:31:02+00:00",
+    "expires_at": "2026-11-30T18:31:02+00:00",
     "count": null,
     "count_approx": false
   }

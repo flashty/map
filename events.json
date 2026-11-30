@@ -1,82 +1,5 @@
 [
   {
-    "id": "vrv_radar_111416_Саранск",
-    "channel": "vrv_radar",
-    "date": "2026-11-28T21:58:07+00:00",
-    "text": "Саранск\nРеспублика Мордовия\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Саранск",
-    "region": "Республика Мордовия",
-    "lat": 54.18671,
-    "lon": 45.18383
-  },
-  {
-    "id": "kupolrussia_157202",
-    "channel": "kupolrussia",
-    "date": "2026-11-28T21:58:13+00:00",
-    "text": "Смоленская область\nОчень много БПЛА с Брянской области",
-    "type": "drone",
-    "location_name": null,
-    "region": "Смоленская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_96977",
-    "channel": "locatorru",
-    "date": "2026-11-28T21:58:18+00:00",
-    "text": "Саполга, Пензенская область - продолжается пролёт БПЛА со стороны Саратовской области примерно в сторону Мокшанского района, далее на Республику Мордовия. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Пензенская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_267893",
-    "channel": "LPRalarm",
-    "date": "2026-11-28T21:58:18+00:00",
-    "text": "Смоленская область\nОчень много БПЛА с Брянской области",
-    "type": "drone",
-    "location_name": null,
-    "region": "Смоленская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_111417_Белинский",
-    "channel": "vrv_radar",
-    "date": "2026-11-28T21:58:22+00:00",
-    "text": "Белинский район\nПензенская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Белинский",
-    "region": "Пензенская область",
-    "lat": 52.9669338,
-    "lon": 43.4130625
-  },
-  {
-    "id": "vrv_radar_111418_Петровский",
-    "channel": "vrv_radar",
-    "date": "2026-11-28T21:58:35+00:00",
-    "text": "Петровский район\nСаратовская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Петровский",
-    "region": "Саратовская область",
-    "lat": 51.8157923,
-    "lon": 48.7584527
-  },
-  {
-    "id": "vrv_radar_111419_Еланский",
-    "channel": "vrv_radar",
-    "date": "2026-11-28T21:59:18+00:00",
-    "text": "Еланский район\nВолгоградская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Еланский",
-    "region": "Волгоградская область",
-    "lat": 49.5981534,
-    "lon": 42.182768
-  },
-  {
     "id": "vrv_radar_111420_Кумылженский",
     "channel": "vrv_radar",
     "date": "2026-11-28T21:59:29+00:00",
@@ -21996,6 +21919,83 @@
     "type": "drone",
     "location_name": null,
     "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268476_Николаевка",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T17:18:25+00:00",
+    "text": "Николаевка, Саки, Евпатория и близлежащие внимание по реактивным БПЛА с моря.\n\nОпасность для подстанций",
+    "type": "drone",
+    "location_name": "Николаевка",
+    "region": null,
+    "lat": 56.5199581,
+    "lon": 38.6394148
+  },
+  {
+    "id": "LPRalarm_268476_Саки",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T17:18:25+00:00",
+    "text": "Николаевка, Саки, Евпатория и близлежащие внимание по реактивным БПЛА с моря.\n\nОпасность для подстанций",
+    "type": "drone",
+    "location_name": "Саки",
+    "region": null,
+    "lat": 55.472233,
+    "lon": 31.545233
+  },
+  {
+    "id": "LPRalarm_268477",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T17:19:53+00:00",
+    "text": "Отбой авиационной ракетной бомбовой опасности по всем ранее объявленным. В том числе по возможной подготовке к пускам Штормов",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_157708",
+    "channel": "kupolrussia",
+    "date": "2026-11-30T17:21:27+00:00",
+    "text": "Отбой авиационной ракетной бомбовой опасности по всем ранее объявленным. В том числе по возможной подготовке к пускам Штормов",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268478",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T17:27:59+00:00",
+    "text": "От Ивановки в сторону Антрацита\nТревога по БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_157709",
+    "channel": "kupolrussia",
+    "date": "2026-11-30T17:28:27+00:00",
+    "text": "От Ивановки в сторону Антрацита\nТревога по БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268479",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T17:31:02+00:00",
+    "text": "Шевченко ДНР\n Ракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
     "lat": null,
     "lon": null
   }
