@@ -32,10 +32,30 @@
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
-    "text": "Брянская область \nОпасность по БПЛА",
+    "text": "Погарский район \nТревога по БПЛА Шарк \nБрянская область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-11-30T19:15:35+00:00",
+    "expires_at": "2026-11-30T20:15:35+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Каланчак с севера тревога по БПЛА Батон \nХерсонская область РФ",
     "channel": "kupolrussia",
-    "updated_at": "2026-11-30T18:52:57+00:00",
-    "expires_at": "2026-11-30T19:52:57+00:00",
+    "updated_at": "2026-11-30T19:06:13+00:00",
+    "expires_at": "2026-11-30T20:06:13+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Донецк и близлежащие \nОпасность по БПЛА \nДНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-11-30T19:15:13+00:00",
+    "expires_at": "2026-11-30T20:15:13+00:00",
     "count": null,
     "count_approx": false
   }
