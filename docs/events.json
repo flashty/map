@@ -1,38 +1,5 @@
 [
   {
-    "id": "vrv_radar_111392_Черноярский",
-    "channel": "vrv_radar",
-    "date": "2026-11-28T21:27:44+00:00",
-    "text": "Черноярский район\nАстраханская область\nФиксация БПЛА",
-    "type": "drone",
-    "location_name": "Черноярский",
-    "region": "Астраханская область",
-    "lat": 48.1148714,
-    "lon": 45.7381607
-  },
-  {
-    "id": "vrv_radar_111393_Калининский",
-    "channel": "vrv_radar",
-    "date": "2026-11-28T21:28:03+00:00",
-    "text": "Калининский район\nСаратовская область\nФиксация группы БПЛА",
-    "type": "drone",
-    "location_name": "Калининский",
-    "region": "Саратовская область",
-    "lat": 51.443285,
-    "lon": 44.2509472
-  },
-  {
-    "id": "vrv_radar_111394_Черноярский",
-    "channel": "vrv_radar",
-    "date": "2026-11-28T21:30:03+00:00",
-    "text": "Черноярский район\nАстраханская область\nЕщё фиксация БПЛА",
-    "type": "drone",
-    "location_name": "Черноярский",
-    "region": "Астраханская область",
-    "lat": 48.1148714,
-    "lon": 45.7381607
-  },
-  {
     "id": "vrv_radar_111395_Калининский",
     "channel": "vrv_radar",
     "date": "2026-11-28T21:30:26+00:00",
@@ -21996,6 +21963,39 @@
     "type": "drone",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268448",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T13:46:01+00:00",
+    "text": "Раздольное и близлежащие \nВнимание по БПЛА \nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_157686",
+    "channel": "kupolrussia",
+    "date": "2026-11-30T13:46:08+00:00",
+    "text": "Раздольное и близлежащие \nВнимание по БПЛА \nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268449",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T14:01:43+00:00",
+    "text": "Трасса Токмак - Мелитополь \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
     "lat": null,
     "lon": null
   }
