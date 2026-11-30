@@ -1,49 +1,5 @@
 [
   {
-    "id": "LPRalarm_267843",
-    "channel": "LPRalarm",
-    "date": "2026-11-28T20:28:43+00:00",
-    "text": "Мариуполь\nТревога по БпЛА сохраняется!",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_157169",
-    "channel": "kupolrussia",
-    "date": "2026-11-28T20:28:49+00:00",
-    "text": "Мариуполь\nТревога по БпЛА сохраняется!",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_111337_Клин",
-    "channel": "vrv_radar",
-    "date": "2026-11-28T20:29:56+00:00",
-    "text": "ГО Клин\nМосковская область\nФиксации БПЛА",
-    "type": "drone",
-    "location_name": "Клин",
-    "region": "Московская область",
-    "lat": 56.3353282,
-    "lon": 36.7346463
-  },
-  {
-    "id": "kupolrussia_157170",
-    "channel": "kupolrussia",
-    "date": "2026-11-28T20:30:15+00:00",
-    "text": "Волгоградская область \nСрочно принять меры безопасности\nм оБЪЯВЛЕН\n\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ `` ОПАСНОСТИ\n_@ ПО БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Волгоградская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_267844",
     "channel": "LPRalarm",
     "date": "2026-11-28T20:30:18+00:00",
@@ -21998,5 +21954,49 @@
     "region": "Белгородская область",
     "lat": 50.5939358,
     "lon": 36.5762397
+  },
+  {
+    "id": "LPRalarm_268381",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T09:34:26+00:00",
+    "text": "Трасса Инзовка Приморск Луначарское \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_157618",
+    "channel": "kupolrussia",
+    "date": "2026-11-30T09:34:41+00:00",
+    "text": "Трасса Инзовка Приморск Луначарское \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268382_Мелитопольский",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T09:38:15+00:00",
+    "text": "Мелитополь \nМелитопольский район \nОпасность по БПЛА \nОсобое внимание а/дороги",
+    "type": "drone",
+    "location_name": "Мелитопольский",
+    "region": null,
+    "lat": 59.9445151,
+    "lon": 30.3614269
+  },
+  {
+    "id": "kupolrussia_157619_Мелитопольский",
+    "channel": "kupolrussia",
+    "date": "2026-11-30T09:39:22+00:00",
+    "text": "Мелитополь \nМелитопольский район \nОпасность по БПЛА \nОсобое внимание а/дороги",
+    "type": "drone",
+    "location_name": "Мелитопольский",
+    "region": null,
+    "lat": 59.9445151,
+    "lon": 30.3614269
   }
 ]
