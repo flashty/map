@@ -1,49 +1,5 @@
 [
   {
-    "id": "vrv_radar_111310_Таловский",
-    "channel": "vrv_radar",
-    "date": "2026-11-28T19:47:27+00:00",
-    "text": "Таловский район\nВоронежская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Таловский",
-    "region": "Воронежская область",
-    "lat": 51.0034642,
-    "lon": 40.7453457
-  },
-  {
-    "id": "vrv_radar_111311_Балашовский",
-    "channel": "vrv_radar",
-    "date": "2026-11-28T19:47:36+00:00",
-    "text": "Балашовский район\nСаратовская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Балашовский",
-    "region": "Саратовская область",
-    "lat": 51.4916866,
-    "lon": 43.1611071
-  },
-  {
-    "id": "locatorru_96937_Новороссийска",
-    "channel": "locatorru",
-    "date": "2026-11-28T19:49:32+00:00",
-    "text": "От Витязево до Новороссийска, Краснодарский край - внимание по реактивным БПЛА. Работает авиация по цели.\n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Новороссийска",
-    "region": "Краснодарский край",
-    "lat": 44.7213699,
-    "lon": 37.7721176
-  },
-  {
-    "id": "kupolrussia_157147_Суровикинский",
-    "channel": "kupolrussia",
-    "date": "2026-11-28T19:50:05+00:00",
-    "text": "Суровикинский район\nВолгоградская область\n\nПролеты БПЛА в сторону Волгограда\nи\n<>\nРК",
-    "type": "drone",
-    "location_name": "Суровикинский",
-    "region": "Волгоградская область",
-    "lat": 48.5582353,
-    "lon": 43.0045213
-  },
-  {
     "id": "vrv_radar_111312_Новороссийск",
     "channel": "vrv_radar",
     "date": "2026-11-28T19:50:10+00:00",
@@ -21996,6 +21952,50 @@
     "type": "all_clear",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268332",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T03:32:43+00:00",
+    "text": "Ростовская область \nОтбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_157577",
+    "channel": "kupolrussia",
+    "date": "2026-11-30T03:33:05+00:00",
+    "text": "Ростовская область \nОтбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268333",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T03:33:27+00:00",
+    "text": "Краснодарский край \nОтбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_157578",
+    "channel": "kupolrussia",
+    "date": "2026-11-30T03:33:52+00:00",
+    "text": "Краснодарский край \nОтбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
     "lat": null,
     "lon": null
   }
