@@ -1,49 +1,5 @@
 [
   {
-    "id": "LPRalarm_267887",
-    "channel": "LPRalarm",
-    "date": "2026-11-28T21:39:10+00:00",
-    "text": "Пензенская область \nТревога по БПЛА \nПовторно\nм оБЪЯВЛЕН\n\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ `` ОПАСНОСТИ\n_@ ПО БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Пензенская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_267888",
-    "channel": "LPRalarm",
-    "date": "2026-11-28T21:39:58+00:00",
-    "text": "Курск \nКурчатов и близлежащие \nТревога по БПЛА \nИ далее в тыл \nКурская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_111401_Кочкуровский",
-    "channel": "vrv_radar",
-    "date": "2026-11-28T21:40:32+00:00",
-    "text": "Кочкуровский район\nРеспублика Мордовия\nФиксации БПЛА",
-    "type": "drone",
-    "location_name": "Кочкуровский",
-    "region": "Республика Мордовия",
-    "lat": 54.0270581,
-    "lon": 45.4022819
-  },
-  {
-    "id": "locatorru_96971",
-    "channel": "locatorru",
-    "date": "2026-11-28T21:40:42+00:00",
-    "text": "Саполга, Пензенская область - ещё пролёт от 3 БПЛА в направлени примерно в сторону Мокшанского района, далее на Республику Мордовия. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Пензенская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "locatorru_96972",
     "channel": "locatorru",
     "date": "2026-11-28T21:41:47+00:00",
@@ -21998,5 +21954,49 @@
     "region": null,
     "lat": 55.7615503,
     "lon": 37.6410175
+  },
+  {
+    "id": "kupolrussia_157690",
+    "channel": "kupolrussia",
+    "date": "2026-11-30T15:11:37+00:00",
+    "text": "Политотделский \nБелгородский МО \nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268453",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T15:11:40+00:00",
+    "text": "Политотделский \nБелгородский МО \nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268454",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T15:12:51+00:00",
+    "text": "Горловка и близлежащие \nОпасность по БПЛА, в том числе и на электротяге повторно \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_157691",
+    "channel": "kupolrussia",
+    "date": "2026-11-30T15:13:34+00:00",
+    "text": "Горловка и близлежащие \nОпасность по БПЛА, в том числе и на электротяге повторно \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
   }
 ]
