@@ -1,16 +1,5 @@
 [
   {
-    "id": "kupolrussia_157148_Кашарский",
-    "channel": "kupolrussia",
-    "date": "2026-11-28T19:52:21+00:00",
-    "text": "Кашарский район \nИ далее в направлении \nВешенская \nТревога по БПЛА \nРостовская область",
-    "type": "drone",
-    "location_name": "Кашарский",
-    "region": "Ростовская область",
-    "lat": 49.0393075,
-    "lon": 41.393514
-  },
-  {
     "id": "LPRalarm_267815",
     "channel": "LPRalarm",
     "date": "2026-11-28T19:52:23+00:00",
@@ -21996,6 +21985,17 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Новгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_111747",
+    "channel": "vrv_radar",
+    "date": "2026-11-30T04:34:57+00:00",
+    "text": "Напоминаем, что наша онлайн карта уже доступна. \n\nСейчас проект находится на этапе бета-тестирования, поэтому будем рады вашей обратной связи: \n👉 @vrv_report_bot\n\n🔗 Канал сайта: http://t.me/radar_vrv_site\n🔗 Карта: radar-vrv.ru",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
