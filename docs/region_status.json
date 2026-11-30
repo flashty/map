@@ -1,14 +1,4 @@
 {
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "missile",
-    "text": "Шевченко \nДНР \nРакетная опасность",
-    "channel": "kupolrussia",
-    "updated_at": "2026-11-30T17:31:40+00:00",
-    "expires_at": "2026-11-30T18:31:40+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "тамбовск": {
     "display_name": "Тамбовская область",
     "type": "missile",
@@ -86,6 +76,26 @@
     "channel": "kupolrussia",
     "updated_at": "2026-11-30T18:24:35+00:00",
     "expires_at": "2026-11-30T19:24:35+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "запорожск": {
+    "display_name": "Запорожская область",
+    "type": "drone",
+    "text": "Урожайное и близлежашие\nТревога по БПЛА\nЗапорожская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-11-30T18:37:17+00:00",
+    "expires_at": "2026-11-30T19:37:17+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "крым": {
+    "display_name": "Республика Крым",
+    "type": "drone",
+    "text": "Армянск\nКрасноперекопский район \nОпасность по БПЛА \nРеспублика Крым",
+    "channel": "kupolrussia",
+    "updated_at": "2026-11-30T18:40:30+00:00",
+    "expires_at": "2026-11-30T19:40:30+00:00",
     "count": null,
     "count_approx": false
   }
