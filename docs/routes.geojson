@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-11-30T01:08:24+00:00",
+        "last_updated": "2026-11-30T01:30:06+00:00",
+        "path_labels": [
+          "Бор (Ленинградская область)",
+          "Кировск (Ленинградская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            30.2796257,
+            59.5941539
+          ],
+          [
+            30.9855331,
+            59.8813954
+          ]
+        ]
+      }
+    }
+  ]
 }
