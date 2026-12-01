@@ -1,71 +1,5 @@
 [
   {
-    "id": "LPRalarm_268088",
-    "channel": "LPRalarm",
-    "date": "2026-11-29T14:34:57+00:00",
-    "text": "Горловка и близлежащие \nТревога по БПЛА и ФПВ сохраняется\nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_157379",
-    "channel": "kupolrussia",
-    "date": "2026-11-29T14:35:11+00:00",
-    "text": "Горловка и близлежащие \nТревога по БПЛА и ФПВ сохраняется\nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_268089",
-    "channel": "LPRalarm",
-    "date": "2026-11-29T14:43:33+00:00",
-    "text": "Белая Березка \nОпасность по БПЛА Баба Яга \nОт ГГ\nБрянская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_97052",
-    "channel": "locatorru",
-    "date": "2026-11-29T14:57:54+00:00",
-    "text": "Калужская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Калужская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_111631",
-    "channel": "vrv_radar",
-    "date": "2026-11-29T14:58:26+00:00",
-    "text": "Калужская область\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Калужская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "radarrussiia_103920",
-    "channel": "radarrussiia",
-    "date": "2026-11-29T15:08:29+00:00",
-    "text": "Калужская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "type": "drone",
-    "location_name": null,
-    "region": "Калужская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_157380",
     "channel": "kupolrussia",
     "date": "2026-11-29T15:30:19+00:00",
@@ -21996,6 +21930,72 @@
     "type": "alert",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268624",
+    "channel": "LPRalarm",
+    "date": "2026-12-01T05:48:31+00:00",
+    "text": "Шебекино \nТревога по БПЛА \nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_157834",
+    "channel": "kupolrussia",
+    "date": "2026-12-01T05:48:49+00:00",
+    "text": "Шебекино \nТревога по БПЛА \nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268625",
+    "channel": "LPRalarm",
+    "date": "2026-12-01T06:00:26+00:00",
+    "text": "Трасса Р280\nПриморск и далее на запад, Инзовка, Приазовское и прилегающие а/дороги \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_157835",
+    "channel": "kupolrussia",
+    "date": "2026-12-01T06:00:33+00:00",
+    "text": "Трасса Р280\nПриморск и далее на запад, Инзовка, Приазовское и прилегающие а/дороги \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_97218",
+    "channel": "locatorru",
+    "date": "2026-12-01T06:00:52+00:00",
+    "text": "Курская область, Орловская область, Тульская область, Рязанская область, Республика Мордовия, Нижегородская область, Владимирская область, Московская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_97217",
+    "channel": "locatorru",
+    "date": "2026-12-01T06:00:52+00:00",
+    "text": "Брянская область, Смоленская область, Калужская область, Тверская область, Псковская область, Новгородская область, Вологодская область, Ленинградская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Брянская область",
     "lat": null,
     "lon": null
   }
