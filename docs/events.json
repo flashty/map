@@ -1,104 +1,5 @@
 [
   {
-    "id": "vrv_radar_111606",
-    "channel": "vrv_radar",
-    "date": "2026-11-29T03:16:26+00:00",
-    "text": "Республика Чувашия\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Республика Чувашия",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_111607",
-    "channel": "vrv_radar",
-    "date": "2026-11-29T03:16:58+00:00",
-    "text": "Республика Марий Эл\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Республика Марий",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_111608",
-    "channel": "vrv_radar",
-    "date": "2026-11-29T03:17:07+00:00",
-    "text": "Липецкая область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Липецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_111609",
-    "channel": "vrv_radar",
-    "date": "2026-11-29T03:17:21+00:00",
-    "text": "Калужская область\nСмоленская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Калужская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_111610",
-    "channel": "vrv_radar",
-    "date": "2026-11-29T03:18:14+00:00",
-    "text": "Орловская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Орловская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_267980",
-    "channel": "LPRalarm",
-    "date": "2026-11-29T03:20:12+00:00",
-    "text": "Воронежская область\nОтбой опасности по БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Воронежская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_157284",
-    "channel": "kupolrussia",
-    "date": "2026-11-29T03:20:19+00:00",
-    "text": "Воронежская область\nОтбой опасности по БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Воронежская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_111611",
-    "channel": "vrv_radar",
-    "date": "2026-11-29T03:20:38+00:00",
-    "text": "Воронежская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Воронежская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_97043",
-    "channel": "locatorru",
-    "date": "2026-11-29T03:21:30+00:00",
-    "text": "Белгородская область, Воронежская область, Тамбовская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_157285",
     "channel": "kupolrussia",
     "date": "2026-11-29T03:21:33+00:00",
@@ -21996,6 +21897,105 @@
     "type": "drone",
     "location_name": null,
     "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_97184",
+    "channel": "locatorru",
+    "date": "2026-11-30T23:52:38+00:00",
+    "text": "Рязанская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Рязанская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_97185",
+    "channel": "locatorru",
+    "date": "2026-11-30T23:53:04+00:00",
+    "text": "Смоленская область, Псковская область, Тверская область, Новгородская область - опасность по БПЛА сохраняется. \n\nЕщё фиксации БПЛА от Брянской области. \n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Смоленская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268601_Крыма",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T23:55:12+00:00",
+    "text": "Западное побережье Крыма, Севастополь, отбой ракетной опасности",
+    "type": "all_clear",
+    "location_name": "Крыма",
+    "region": null,
+    "lat": 54.9683122,
+    "lon": 48.3030779
+  },
+  {
+    "id": "LPRalarm_268601_Севастополь",
+    "channel": "LPRalarm",
+    "date": "2026-11-30T23:55:12+00:00",
+    "text": "Западное побережье Крыма, Севастополь, отбой ракетной опасности",
+    "type": "all_clear",
+    "location_name": "Севастополь",
+    "region": null,
+    "lat": 53.456383,
+    "lon": 35.186371
+  },
+  {
+    "id": "kupolrussia_157814_Крыма",
+    "channel": "kupolrussia",
+    "date": "2026-11-30T23:55:17+00:00",
+    "text": "Западное побережье Крыма, Севастополь, отбой ракетной опасности",
+    "type": "all_clear",
+    "location_name": "Крыма",
+    "region": null,
+    "lat": 54.9683122,
+    "lon": 48.3030779
+  },
+  {
+    "id": "kupolrussia_157814_Севастополь",
+    "channel": "kupolrussia",
+    "date": "2026-11-30T23:55:17+00:00",
+    "text": "Западное побережье Крыма, Севастополь, отбой ракетной опасности",
+    "type": "all_clear",
+    "location_name": "Севастополь",
+    "region": null,
+    "lat": 53.456383,
+    "lon": 35.186371
+  },
+  {
+    "id": "locatorru_97186",
+    "channel": "locatorru",
+    "date": "2026-11-30T23:58:58+00:00",
+    "text": "Брянская область - ракетная опасность! \n\n📡Локатор России - @locatorru",
+    "type": "missile",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_111840",
+    "channel": "vrv_radar",
+    "date": "2026-12-01T00:01:15+00:00",
+    "text": "Калужская область\nСмоленская область\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
+    "type": "missile",
+    "location_name": null,
+    "region": "Калужская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_111841",
+    "channel": "vrv_radar",
+    "date": "2026-12-01T00:01:22+00:00",
+    "text": "Тульская область\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
+    "type": "missile",
+    "location_name": null,
+    "region": "Тульская область",
     "lat": null,
     "lon": null
   }
