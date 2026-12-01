@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-01T09:37:05+00:00",
+        "last_updated": "2026-12-01T10:15:32+00:00",
+        "path_labels": [
+          "Трубчевский (Брянская область)",
+          "Фокинский"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            33.7892267,
+            52.5867776
+          ],
+          [
+            34.4146243,
+            53.213139
+          ]
+        ]
+      }
+    }
+  ]
 }

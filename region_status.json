@@ -22,10 +22,10 @@
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
-    "text": "Брянская область \nОпасность по БПЛА",
+    "text": "Брянская область \nОпасность по БПЛА сохраняется",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-01T09:49:05+00:00",
-    "expires_at": "2026-12-01T10:49:05+00:00",
+    "updated_at": "2026-12-01T10:13:23+00:00",
+    "expires_at": "2026-12-01T11:13:23+00:00",
     "count": null,
     "count_approx": false
   },
@@ -56,6 +56,26 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-01T09:56:18+00:00",
     "expires_at": "2026-12-01T10:56:18+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Шебекино \nТревога по БПЛА \nБелгородская область",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-01T10:02:47+00:00",
+    "expires_at": "2026-12-01T11:02:47+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Горское ЛНР\nБПЛА разведка",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-01T10:09:58+00:00",
+    "expires_at": "2026-12-01T11:09:58+00:00",
     "count": null,
     "count_approx": false
   }
