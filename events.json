@@ -1,38 +1,5 @@
 [
   {
-    "id": "kupolrussia_157368",
-    "channel": "kupolrussia",
-    "date": "2026-11-29T13:13:02+00:00",
-    "text": "Новокиевка и далее в направлении Каланчак опасность по БПЛА \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_157369",
-    "channel": "kupolrussia",
-    "date": "2026-11-29T13:13:11+00:00",
-    "text": "Северодонецк, Лисичанск, Рубежное и близлежащие\nОпасность по БПЛА\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_268079",
-    "channel": "LPRalarm",
-    "date": "2026-11-29T13:14:41+00:00",
-    "text": "Луначарское кольцо, Осипенко, Бердянск и близлежащие\nОпасность по БПЛА\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_157370",
     "channel": "kupolrussia",
     "date": "2026-11-29T13:14:52+00:00",
@@ -21998,5 +21965,38 @@
     "region": null,
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "vrv_radar_111913",
+    "channel": "vrv_radar",
+    "date": "2026-12-01T04:26:02+00:00",
+    "text": "Новгородская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Новгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_268617_Чонгар",
+    "channel": "LPRalarm",
+    "date": "2026-12-01T04:29:14+00:00",
+    "text": "От Новоалексеевка в направлении Геническ, Чонгар, АПП Джанкой \n\nОпасность  по БПЛА",
+    "type": "drone",
+    "location_name": "Чонгар",
+    "region": null,
+    "lat": 58.3597623,
+    "lon": 60.0444713
+  },
+  {
+    "id": "LPRalarm_268618_Чонгар",
+    "channel": "LPRalarm",
+    "date": "2026-12-01T04:31:26+00:00",
+    "text": "От Новоалексеевка в направлении Геническ, Чонгар, АПП Джанкой \n\nОтбой опасности  по БПЛА",
+    "type": "all_clear",
+    "location_name": "Чонгар",
+    "region": null,
+    "lat": 58.3597623,
+    "lon": 60.0444713
   }
 ]
