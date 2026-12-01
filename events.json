@@ -1,16 +1,5 @@
 [
   {
-    "id": "LPRalarm_268146_Суражский",
-    "channel": "LPRalarm",
-    "date": "2026-11-29T19:18:19+00:00",
-    "text": "Сураж\nСуражский район \nИ далее в тыл \nТревога по БПЛА \nБрянская область\nСоблюдайте меры безопасности",
-    "type": "drone",
-    "location_name": "Суражский",
-    "region": "Брянская область",
-    "lat": 53.1022036,
-    "lon": 32.418926
-  },
-  {
     "id": "kupolrussia_157427_Суражский",
     "channel": "kupolrussia",
     "date": "2026-11-29T19:18:39+00:00",
@@ -21996,6 +21985,17 @@
     "type": "drone",
     "location_name": null,
     "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_111929",
+    "channel": "vrv_radar",
+    "date": "2026-12-01T11:01:19+00:00",
+    "text": "Сочи и близлежащие \nКраснодарский край \nМеры безопасности",
+    "type": "alert",
+    "location_name": null,
+    "region": "Краснодарский край",
     "lat": null,
     "lon": null
   }
