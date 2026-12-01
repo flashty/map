@@ -30,6 +30,31 @@
       "type": "Feature",
       "properties": {
         "type": "drone",
+        "started_at": "2026-12-01T13:55:26+00:00",
+        "last_updated": "2026-12-01T14:32:05+00:00",
+        "path_labels": [
+          "Ершичский (Смоленская область)",
+          "Рославльский (Смоленская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            32.6901656,
+            53.6046499
+          ],
+          [
+            33.0399211,
+            54.0413396
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
         "started_at": "2026-12-01T14:26:12+00:00",
         "last_updated": "2026-12-01T14:26:12+00:00",
         "path_labels": [
