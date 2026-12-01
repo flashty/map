@@ -1,16 +1,5 @@
 [
   {
-    "id": "kupolrussia_157371",
-    "channel": "kupolrussia",
-    "date": "2026-11-29T13:29:05+00:00",
-    "text": "Трасса Р-280\nПриазовское - Приморск\nОпасность по БПЛА с севера \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_268081",
     "channel": "LPRalarm",
     "date": "2026-11-29T13:36:07+00:00",
@@ -21998,5 +21987,16 @@
     "region": "Белгородская область",
     "lat": 50.5920017,
     "lon": 36.5908756
+  },
+  {
+    "id": "vrv_radar_111915",
+    "channel": "vrv_radar",
+    "date": "2026-12-01T04:48:50+00:00",
+    "text": "Московская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Московская область",
+    "lat": null,
+    "lon": null
   }
 ]
