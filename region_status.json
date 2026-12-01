@@ -10,22 +10,12 @@
     "count_approx": false
   },
   "брянск": {
-    "display_name": "Брянская область",
+    "display_name": "Брянской области",
     "type": "drone",
-    "text": "Почеп и близлежащие, Брянская область - пролёты БПЛА в тыл. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-01T14:42:01+00:00",
-    "expires_at": "2026-12-01T15:42:01+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "воронежск": {
-    "display_name": "Воронежская область",
-    "type": "alert",
-    "text": "Воронеж\nВоронежская область\nМеры безопасности",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-01T14:11:47+00:00",
-    "expires_at": "2026-12-01T15:11:47+00:00",
+    "text": "Все районы Брянской области, тревога по БПЛА\nОчередные фиксации БПЛА от Гг\nВысокая активность.\nМеры безопасности.",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-01T15:15:46+00:00",
+    "expires_at": "2026-12-01T16:15:46+00:00",
     "count": null,
     "count_approx": false
   },
@@ -34,8 +24,8 @@
     "type": "drone",
     "text": "Калужская область\nСЕР (ВНИМАНИЕ\n3 ОБЪЯВЛЕН а\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’ ОПАСНОСТИ\n_@ ПО БПЛА",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-01T14:39:26+00:00",
-    "expires_at": "2026-12-01T15:39:26+00:00",
+    "updated_at": "2026-12-01T15:10:47+00:00",
+    "expires_at": "2026-12-01T16:10:47+00:00",
     "count": null,
     "count_approx": false
   },
@@ -86,6 +76,26 @@
     "channel": "locatorru",
     "updated_at": "2026-12-01T14:26:12+00:00",
     "expires_at": "2026-12-01T15:26:12+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Каховка и близлежащие\nБПЛА разведчик\nХерсонская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-01T15:02:29+00:00",
+    "expires_at": "2026-12-01T16:02:29+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "запорожск": {
+    "display_name": "Запорожская область",
+    "type": "drone",
+    "text": "Трасса Р-280 \nЛуначарское-Осипенко-Червоно Поле \nВысокая активность БПЛА \nБердянский район \nЗапорожская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-01T15:05:33+00:00",
+    "expires_at": "2026-12-01T16:05:33+00:00",
     "count": null,
     "count_approx": false
   }
