@@ -2,10 +2,10 @@
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
-    "text": "Брянская область \nКурская область \nОрловская область \nопасность по БПЛА",
+    "text": "Почеп и близлежащие \nТревога по БПЛА \nБрянская область",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-01T11:51:13+00:00",
-    "expires_at": "2026-12-01T12:51:13+00:00",
+    "updated_at": "2026-12-01T12:03:52+00:00",
+    "expires_at": "2026-12-01T13:03:52+00:00",
     "count": null,
     "count_approx": false
   },
@@ -66,6 +66,36 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-01T11:51:13+00:00",
     "expires_at": "2026-12-01T12:51:13+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Каланчак и близлежащие \nОпасность по БПЛА \nХерсонская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-01T12:02:48+00:00",
+    "expires_at": "2026-12-01T13:02:48+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "краснодарск": {
+    "display_name": "Краснодарский край",
+    "type": "drone",
+    "text": "Темрюкский, Крымский, Абинский район \nКраснодарский край \n\nОпасность по БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-01T12:15:07+00:00",
+    "expires_at": "2026-12-01T13:15:07+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "запорожск": {
+    "display_name": "Запорожская область",
+    "type": "drone",
+    "text": "Дорога Токмак - Мелитополь \nопасность по БПЛА\nЗапорожская область РФ",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-01T12:12:52+00:00",
+    "expires_at": "2026-12-01T13:12:52+00:00",
     "count": null,
     "count_approx": false
   }
