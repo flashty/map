@@ -1,30 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "type": "drone",
-        "started_at": "2026-12-01T01:48:56+00:00",
-        "last_updated": "2026-12-01T02:39:33+00:00",
-        "path_labels": [
-          "Чудовский (Новгородская область)",
-          "Киришский (Ленинградская область)"
-        ]
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            31.9038706,
-            59.1192613
-          ],
-          [
-            32.0789469,
-            59.4859357
-          ]
-        ]
-      }
-    }
-  ]
+  "features": []
 }
