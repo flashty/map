@@ -1,27 +1,5 @@
 [
   {
-    "id": "LPRalarm_268075",
-    "channel": "LPRalarm",
-    "date": "2026-11-29T12:59:20+00:00",
-    "text": "Горловка и близлежащие \nТревога по БПЛА и ФПВ сохраняется, ещё множественные фиксации \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_157366",
-    "channel": "kupolrussia",
-    "date": "2026-11-29T12:59:36+00:00",
-    "text": "Горловка и близлежащие \nТревога по БПЛА и ФПВ сохраняется, ещё множественные фиксации \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_268076",
     "channel": "LPRalarm",
     "date": "2026-11-29T13:06:27+00:00",
@@ -21998,5 +21976,27 @@
     "region": "Ленинградская область",
     "lat": 60.3572197,
     "lon": 30.6742956
+  },
+  {
+    "id": "vrv_radar_111909",
+    "channel": "vrv_radar",
+    "date": "2026-12-01T03:49:51+00:00",
+    "text": "Тульская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Тульская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_157827",
+    "channel": "kupolrussia",
+    "date": "2026-12-01T04:01:19+00:00",
+    "text": "Тульская область \nЛипецкая область \nРязанская область\n745) ( ОТБОЙ (7)\nУ ` ОПАСНОСТИ ПО БПЛА\n’ 4 ’ т т бб хХ",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Тульская область",
+    "lat": null,
+    "lon": null
   }
 ]
