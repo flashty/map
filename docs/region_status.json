@@ -12,10 +12,10 @@
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
-    "text": "Приазовское и близлежащие \nБПЛА разведчик\nЗапорожская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-02T09:43:24+00:00",
-    "expires_at": "2026-12-02T10:43:24+00:00",
+    "text": "Мелитополь \nАкимовка и близлежащие \nЗапорожская область РФ \nопасность по ударным БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-02T09:53:05+00:00",
+    "expires_at": "2026-12-02T10:53:05+00:00",
     "count": null,
     "count_approx": false
   },
@@ -29,23 +29,13 @@
     "count": null,
     "count_approx": false
   },
-  "белгородск": {
-    "display_name": "Белгородская область",
-    "type": "missile",
-    "text": "Ивнянском, Краснояружском, Ракитянском МО\nракетная опасность \nБелгородская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T09:46:03+00:00",
-    "expires_at": "2026-12-02T10:46:03+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
-    "text": "Стародуб тревога по БПЛА Дартс ! Укрытия!\nБрянская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T08:53:01+00:00",
-    "expires_at": "2026-12-02T09:53:01+00:00",
+    "text": "Стародуб и близлежащие \nОпасность по БПЛА Дартс\nБрянская область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-02T09:55:13+00:00",
+    "expires_at": "2026-12-02T10:55:13+00:00",
     "count": null,
     "count_approx": false
   },
@@ -56,16 +46,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-02T09:17:08+00:00",
     "expires_at": "2026-12-02T10:17:08+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "курск": {
-    "display_name": "Курская область",
-    "type": "missile",
-    "text": "Курская область \nРакетная опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-02T09:42:29+00:00",
-    "expires_at": "2026-12-02T10:42:29+00:00",
     "count": null,
     "count_approx": false
   },
