@@ -1,49 +1,5 @@
 [
   {
-    "id": "locatorru_97206_Коккорево",
-    "channel": "locatorru",
-    "date": "2026-12-01T01:20:54+00:00",
-    "text": "От Ладожского озера, Коккорево, Ленинградская область - опасность по БПЛА и в направлении пос. имени Морозова.\n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Коккорево",
-    "region": "Ленинградская область",
-    "lat": 60.074535,
-    "lon": 31.064098
-  },
-  {
-    "id": "LPRalarm_268614",
-    "channel": "LPRalarm",
-    "date": "2026-12-01T01:21:52+00:00",
-    "text": "Осипенко северо-восток тревога по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_157826",
-    "channel": "kupolrussia",
-    "date": "2026-12-01T01:21:57+00:00",
-    "text": "Осипенко северо-восток тревога по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_111873_Кировск",
-    "channel": "vrv_radar",
-    "date": "2026-12-01T01:21:59+00:00",
-    "text": "Кировск\nЛенинградская область\nЕщё фиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Кировск",
-    "region": "Ленинградская область",
-    "lat": 59.8813954,
-    "lon": 30.9855331
-  },
-  {
     "id": "vrv_radar_111874",
     "channel": "vrv_radar",
     "date": "2026-12-01T01:23:10+00:00",
@@ -21996,6 +21952,50 @@
     "type": "drone",
     "location_name": null,
     "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269174",
+    "channel": "LPRalarm",
+    "date": "2026-12-02T11:52:45+00:00",
+    "text": "Трасса Р - 280\nМелитополь и близлижащие \nАктивность БПЛА противника \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_158321",
+    "channel": "kupolrussia",
+    "date": "2026-12-02T11:52:49+00:00",
+    "text": "Трасса Р - 280\nМелитополь и близлижащие \nАктивность БПЛА противника \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269175",
+    "channel": "LPRalarm",
+    "date": "2026-12-02T12:00:23+00:00",
+    "text": "Новоторецкое Полтавка ДНР ракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_158322",
+    "channel": "kupolrussia",
+    "date": "2026-12-02T12:00:25+00:00",
+    "text": "Новоторецкое Полтавка ДНР\nракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
     "lat": null,
     "lon": null
   }
