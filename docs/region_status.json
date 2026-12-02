@@ -9,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "ростовск": {
-    "display_name": "Ростовская область",
-    "type": "missile",
-    "text": "Ростовская область \nКраснодарский край \nАвиационно ракетно бомбовая опасность",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T04:36:30+00:00",
-    "expires_at": "2026-12-02T05:36:30+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "краснодарск": {
     "display_name": "Краснодарский край",
     "type": "missile",
@@ -31,11 +21,21 @@
   },
   "запорожск": {
     "display_name": "Запорожская область",
-    "type": "missile",
-    "text": "ЛДНР, Запорожская область РФ \nАвиационная ракетная бомбовая опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-02T04:37:05+00:00",
-    "expires_at": "2026-12-02T05:37:05+00:00",
+    "type": "drone",
+    "text": "Светлодолинское \nЗапорожская область РФ \nВнимание по БПЛА разведке",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-02T05:08:51+00:00",
+    "expires_at": "2026-12-02T06:08:51+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "татарст": {
+    "display_name": "Республика Татарстан",
+    "type": "drone",
+    "text": "Республика Татарстан\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-02T05:12:24+00:00",
+    "expires_at": "2026-12-02T06:12:24+00:00",
     "count": null,
     "count_approx": false
   }
