@@ -1,14 +1,4 @@
 {
-  "брянск": {
-    "display_name": "Брянская область",
-    "type": "missile",
-    "text": "Брянская область \nИ далее в тыловые регионы тревога по фламинго",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T12:59:54+00:00",
-    "expires_at": "2026-12-02T13:59:54+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
@@ -19,76 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "курск": {
-    "display_name": "Курская область",
-    "type": "missile",
-    "text": "Курская область \nРакетная опасность",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T12:52:31+00:00",
-    "expires_at": "2026-12-02T13:52:31+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "drone",
-    "text": "Горловка и близлежащие \nТревога по БПЛА и ФПВ сохраняется, фиксации не прекращаются \nДНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T12:10:45+00:00",
-    "expires_at": "2026-12-02T13:10:45+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "орловск": {
-    "display_name": "Орловская область",
-    "type": "missile",
-    "text": "Орловская область\nРакетная опасность",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-02T12:51:36+00:00",
-    "expires_at": "2026-12-02T13:51:36+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "калужск": {
-    "display_name": "Калужская область",
-    "type": "missile",
-    "text": "Мосальский район, Мещовский район, Бабынинский район, Юхновский район, Дзержинский район, Ферзиковский район, г.Калуга, Малоярославецкий район, Жуковский район, Калужская область - ракетная опасность! \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-02T13:00:30+00:00",
-    "expires_at": "2026-12-02T14:00:30+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "тульск": {
-    "display_name": "Тульская область",
-    "type": "missile",
-    "text": "Тульская область\n= ВНИМАНИЕ! |)\nис РАКЕТНАЯ /* \\\n> ГаьХ\nОПАСНОСТЬ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-02T12:53:53+00:00",
-    "expires_at": "2026-12-02T13:53:53+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "московск": {
-    "display_name": "Московская область",
-    "type": "missile",
-    "text": "Рязанская область \nМосковская область\n= ВНИМАНИЕ!!! №.\nзако РАКЕТНАЯ !* \\\n> ТаьХ\nОПАСНОСТЬ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-02T12:55:38+00:00",
-    "expires_at": "2026-12-02T13:55:38+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "липецк": {
-    "display_name": "Липецкая область",
-    "type": "missile",
-    "text": "Липецкая область\n= ВНИМАНИЕ! |)\nис РАКЕТНАЯ /* \\\n> ГаьХ\nОПАСНОСТЬ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-02T12:54:01+00:00",
-    "expires_at": "2026-12-02T13:54:01+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "рязанск": {
     "display_name": "Рязанская область",
     "type": "missile",
@@ -96,6 +16,26 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-02T12:55:38+00:00",
     "expires_at": "2026-12-02T13:55:38+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Скадовск и близлежащие \nОпасность по БПЛА Хорнет \nХерсонская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-02T13:12:37+00:00",
+    "expires_at": "2026-12-02T14:12:37+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Валуйки в направлении  Алексеевки\nОпасность по БПЛА \nБелгородская область",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-02T13:13:32+00:00",
+    "expires_at": "2026-12-02T14:13:32+00:00",
     "count": null,
     "count_approx": false
   }
