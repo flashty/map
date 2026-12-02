@@ -62,10 +62,10 @@
   "пензенск": {
     "display_name": "Пензенская область",
     "type": "drone",
-    "text": "Неверкинский район\nПензенская область\nЕщё фиксация БПЛА",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-02T21:59:28+00:00",
-    "expires_at": "2026-12-02T22:59:28+00:00",
+    "text": "Кузнецк, Пензенская область - продолжается пролёт БПЛА. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-02T22:13:20+00:00",
+    "expires_at": "2026-12-02T23:13:20+00:00",
     "count": null,
     "count_approx": false
   },
@@ -92,20 +92,10 @@
   "ульяновск": {
     "display_name": "Ульяновская область",
     "type": "drone",
-    "text": "Николаевский район \nУльяновская область \nФиксация БПЛА",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-02T21:56:20+00:00",
-    "expires_at": "2026-12-02T22:56:20+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "владимирск": {
-    "display_name": "Владимирская область",
-    "type": "alert",
-    "text": "Рязанская область \nВладимирская область \nНижегородская область \nПринять безопасности",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T21:06:34+00:00",
-    "expires_at": "2026-12-02T22:06:34+00:00",
+    "text": "Инза, Ульяновская область - группа БПЛА в направлении примерно Сызрань или на северо-восток. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-02T22:13:39+00:00",
+    "expires_at": "2026-12-02T23:13:39+00:00",
     "count": null,
     "count_approx": false
   },
@@ -169,16 +159,6 @@
     "count": null,
     "count_approx": false
   },
-  "краснодарск": {
-    "display_name": "Краснодарский край",
-    "type": "drone",
-    "text": "Все Приазовское Краснодарский край опасность по БПЛА с Азовского моря",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T21:02:47+00:00",
-    "expires_at": "2026-12-02T22:02:47+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "рязанск": {
     "display_name": "Рязанская область",
     "type": "drone",
@@ -186,16 +166,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-02T21:43:14+00:00",
     "expires_at": "2026-12-02T22:43:14+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "нижегородск": {
-    "display_name": "Нижегородская область",
-    "type": "alert",
-    "text": "Рязанская область \nВладимирская область \nНижегородская область \nПринять безопасности",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T21:06:34+00:00",
-    "expires_at": "2026-12-02T22:06:34+00:00",
     "count": null,
     "count_approx": false
   },
@@ -232,10 +202,10 @@
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
-    "text": "Оленевка \nТарханкут и близлежащие \nТревога по БПЛА с моря \nРеспублика Крым",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-02T21:34:26+00:00",
-    "expires_at": "2026-12-02T22:34:26+00:00",
+    "text": "Джанкой\nДжанкойский район и близлежащие тревога по БПЛА с севера \nРеспублика Крым",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-02T22:12:56+00:00",
+    "expires_at": "2026-12-02T23:12:56+00:00",
     "count": null,
     "count_approx": false
   },
@@ -276,6 +246,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-02T21:58:33+00:00",
     "expires_at": "2026-12-02T22:58:33+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Горловка Калиновка и близлежащие \nОпасность по БПЛА Баба Яга\nДНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-02T22:11:49+00:00",
+    "expires_at": "2026-12-02T23:11:49+00:00",
     "count": null,
     "count_approx": false
   }
