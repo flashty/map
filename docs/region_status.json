@@ -39,16 +39,6 @@
     "count": null,
     "count_approx": false
   },
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "drone",
-    "text": "Донецк и близлежащие\nТревога по БПЛА \nДНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T01:02:43+00:00",
-    "expires_at": "2026-12-02T02:02:43+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "московск": {
     "display_name": "Московская область",
     "type": "drone",
@@ -82,10 +72,70 @@
   "тамбовск": {
     "display_name": "Тамбовская область",
     "type": "drone",
-    "text": "Сатинка, Сампурский район, Тамбовская область - пролёты БПЛА в направлении Котовск. \n\n📡Локатор России - @locatorru",
+    "text": "Котовск\nТамбов\nРассказовский район\nЗнаменский район\nТамбовская область\nФиксации групп БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-02T02:10:36+00:00",
+    "expires_at": "2026-12-02T03:10:36+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "чуваш": {
+    "display_name": "Республика Чувашия",
+    "type": "drone",
+    "text": "Республика Чувашия\nОпасность по БПЛА\n\n✈️ Наш ТГ",
+    "channel": "radar_plus_bpla",
+    "updated_at": "2026-12-02T02:05:03+00:00",
+    "expires_at": "2026-12-02T03:05:03+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "-": {
+    "display_name": "Республика -",
+    "type": "drone",
+    "text": "Чувашская Республика - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
     "channel": "locatorru",
-    "updated_at": "2026-12-02T01:53:52+00:00",
-    "expires_at": "2026-12-02T02:53:52+00:00",
+    "updated_at": "2026-12-02T02:04:29+00:00",
+    "expires_at": "2026-12-02T03:04:29+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "липецк": {
+    "display_name": "Липецкая область",
+    "type": "drone",
+    "text": "Кашары, Задонский округ, Липецкая область - прошёл БПЛА в направлении примерно Липецк. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-02T02:14:53+00:00",
+    "expires_at": "2026-12-02T03:14:53+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "орловск": {
+    "display_name": "Орловская область",
+    "type": "drone",
+    "text": "Хотынецкий район\nОрловская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-02T02:10:23+00:00",
+    "expires_at": "2026-12-02T03:10:23+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "воронежск": {
+    "display_name": "Воронежская область",
+    "type": "drone",
+    "text": "Павловский район\nПоворинский район\nВоронежская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-02T02:10:24+00:00",
+    "expires_at": "2026-12-02T03:10:24+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "рязанск": {
+    "display_name": "Рязанская область",
+    "type": "drone",
+    "text": "Рязанский район\nРязанская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-02T02:10:24+00:00",
+    "expires_at": "2026-12-02T03:10:24+00:00",
     "count": null,
     "count_approx": false
   }
