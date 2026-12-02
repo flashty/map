@@ -2,10 +2,10 @@
   "донецк": {
     "display_name": "Донецкая область",
     "type": "missile",
-    "text": "Донецк, Макеевка ДНР ракетная опасность",
+    "text": "Шевченко, Селидово ДНР ракетная опасность",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-02T07:52:30+00:00",
-    "expires_at": "2026-12-02T08:52:30+00:00",
+    "updated_at": "2026-12-02T08:06:38+00:00",
+    "expires_at": "2026-12-02T09:06:38+00:00",
     "count": null,
     "count_approx": false
   },
@@ -26,6 +26,36 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-02T07:17:28+00:00",
     "expires_at": "2026-12-02T08:17:28+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "николаевск": {
+    "display_name": "Николаевская область",
+    "type": "aviation",
+    "text": "Николаевская область севернее Николаев авиация противника",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-02T08:09:03+00:00",
+    "expires_at": "2026-12-02T09:09:03+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Ракитянский район\nОпасность по БПЛА \nБелгородская область",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-02T08:09:52+00:00",
+    "expires_at": "2026-12-02T09:09:52+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "брянск": {
+    "display_name": "Брянская область",
+    "type": "shelling",
+    "text": "Белая Берёзка меры безопасности, обстрел\nБрянская область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-02T08:15:38+00:00",
+    "expires_at": "2026-12-02T09:15:38+00:00",
     "count": null,
     "count_approx": false
   }
