@@ -1,49 +1,5 @@
 [
   {
-    "id": "radarrussiia_103982_Волотовский",
-    "channel": "radarrussiia",
-    "date": "2026-12-01T00:56:57+00:00",
-    "text": "Батецкий район\nСолецкий район\nВолотовский район\nНовгородская область\nФиксации БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "type": "drone",
-    "location_name": "Волотовский",
-    "region": "Новгородская область",
-    "lat": 57.8542359,
-    "lon": 30.7136917
-  },
-  {
-    "id": "vrv_radar_111866",
-    "channel": "vrv_radar",
-    "date": "2026-12-01T01:04:18+00:00",
-    "text": "Список отдельных каналов оповещений по городам, существует риск блокировки основного канала, советуем подписаться на свой город:\n\nСписок в TG\nСписок в MAX",
-    "type": "unknown",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_111867_Всеволожский",
-    "channel": "vrv_radar",
-    "date": "2026-12-01T01:04:46+00:00",
-    "text": "Всеволожский район\nЛенинградская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Всеволожский",
-    "region": "Ленинградская область",
-    "lat": 60.3572197,
-    "lon": 30.6742956
-  },
-  {
-    "id": "vrv_radar_111868_Всеволожский",
-    "channel": "vrv_radar",
-    "date": "2026-12-01T01:06:00+00:00",
-    "text": "Всеволожский район\nЛенинградская область\nРабота ПВО по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Всеволожский",
-    "region": "Ленинградская область",
-    "lat": 60.3572197,
-    "lon": 30.6742956
-  },
-  {
     "id": "radar_plus_bpla_16289_Всеволожский",
     "channel": "radar_plus_bpla",
     "date": "2026-12-01T01:06:09+00:00",
@@ -21996,6 +21952,50 @@
     "type": "drone",
     "location_name": null,
     "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269167",
+    "channel": "LPRalarm",
+    "date": "2026-12-02T11:19:37+00:00",
+    "text": "Р-280\nАкимовка и близлежащие \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_158312",
+    "channel": "kupolrussia",
+    "date": "2026-12-02T11:19:42+00:00",
+    "text": "Р-280\nАкимовка и близлежащие \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269168",
+    "channel": "LPRalarm",
+    "date": "2026-12-02T11:19:55+00:00",
+    "text": "Воронежская область \nотбой опасности по БПЛА \nпереходим в режим повышенного внимания",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Воронежская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_158313",
+    "channel": "kupolrussia",
+    "date": "2026-12-02T11:20:00+00:00",
+    "text": "Воронежская область \nотбой опасности по БПЛА \nпереходим в режим повышенного внимания",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Воронежская область",
     "lat": null,
     "lon": null
   }
