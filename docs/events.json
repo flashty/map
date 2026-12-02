@@ -1,71 +1,5 @@
 [
   {
-    "id": "LPRalarm_268600",
-    "channel": "LPRalarm",
-    "date": "2026-11-30T23:45:28+00:00",
-    "text": "Брянская область, продолжаются фиксации БПЛА от Гг. Тревога сохраняется",
-    "type": "drone",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_157813",
-    "channel": "kupolrussia",
-    "date": "2026-11-30T23:45:33+00:00",
-    "text": "Брянская область, продолжаются фиксации БПЛА от Гг. Тревога сохраняется",
-    "type": "drone",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_97184",
-    "channel": "locatorru",
-    "date": "2026-11-30T23:52:38+00:00",
-    "text": "Рязанская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Рязанская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_97185",
-    "channel": "locatorru",
-    "date": "2026-11-30T23:53:04+00:00",
-    "text": "Смоленская область, Псковская область, Тверская область, Новгородская область - опасность по БПЛА сохраняется. \n\nЕщё фиксации БПЛА от Брянской области. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Смоленская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_268601_Крыма",
-    "channel": "LPRalarm",
-    "date": "2026-11-30T23:55:12+00:00",
-    "text": "Западное побережье Крыма, Севастополь, отбой ракетной опасности",
-    "type": "all_clear",
-    "location_name": "Крыма",
-    "region": null,
-    "lat": 54.9683122,
-    "lon": 48.3030779
-  },
-  {
-    "id": "LPRalarm_268601_Севастополь",
-    "channel": "LPRalarm",
-    "date": "2026-11-30T23:55:12+00:00",
-    "text": "Западное побережье Крыма, Севастополь, отбой ракетной опасности",
-    "type": "all_clear",
-    "location_name": "Севастополь",
-    "region": null,
-    "lat": 53.456383,
-    "lon": 35.186371
-  },
-  {
     "id": "kupolrussia_157814_Крыма",
     "channel": "kupolrussia",
     "date": "2026-11-30T23:55:17+00:00",
@@ -21996,6 +21930,72 @@
     "type": "alert",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269080",
+    "channel": "LPRalarm",
+    "date": "2026-12-02T07:08:08+00:00",
+    "text": "Черниговка Черниговский район Запорожская область РФ \nТревога по БПЛА и близлежащие",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_158241",
+    "channel": "kupolrussia",
+    "date": "2026-12-02T07:08:52+00:00",
+    "text": "Черниговка Черниговский район Запорожская область РФ \nТревога по БПЛА и близлежащие",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269081",
+    "channel": "LPRalarm",
+    "date": "2026-12-02T07:09:44+00:00",
+    "text": "Полтавка ДНР ракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269082",
+    "channel": "LPRalarm",
+    "date": "2026-12-02T07:10:42+00:00",
+    "text": "Токмак \nТокмакский район \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269083",
+    "channel": "LPRalarm",
+    "date": "2026-12-02T07:13:06+00:00",
+    "text": "Курская область, Белгородская область \nАвиационная ракетная бомбовая опасность \n\nМиргород самолёты противника",
+    "type": "missile",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_158242",
+    "channel": "kupolrussia",
+    "date": "2026-12-02T07:13:13+00:00",
+    "text": "Курская область, Белгородская область \nАвиационная ракетная бомбовая опасность \n\nМиргород самолёты противника",
+    "type": "missile",
+    "location_name": null,
+    "region": "Курская область",
     "lat": null,
     "lon": null
   }
