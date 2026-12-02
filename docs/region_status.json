@@ -1,14 +1,4 @@
 {
-  "луганск": {
-    "display_name": "Луганская область",
-    "type": "drone",
-    "text": "Станица Луганская \nИ далее в направлении \nЛуганск, Краснодон\nТревога по БПЛА \nЛНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T22:18:30+00:00",
-    "expires_at": "2026-12-02T23:18:30+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
@@ -16,36 +6,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-02T22:39:37+00:00",
     "expires_at": "2026-12-02T23:39:37+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "воронежск": {
-    "display_name": "Воронежская область",
-    "type": "drone",
-    "text": "Калачеевский район\nВоронежская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-02T22:18:59+00:00",
-    "expires_at": "2026-12-02T23:18:59+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "пензенск": {
-    "display_name": "Пензенская область",
-    "type": "drone",
-    "text": "Колышлейский район\nПензенская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-02T22:18:01+00:00",
-    "expires_at": "2026-12-02T23:18:01+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "липецк": {
-    "display_name": "Липецкая область",
-    "type": "drone",
-    "text": "Елецкий район\nЛипецкая область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-02T22:19:19+00:00",
-    "expires_at": "2026-12-02T23:19:19+00:00",
     "count": null,
     "count_approx": false
   },
@@ -59,23 +19,13 @@
     "count": null,
     "count_approx": false
   },
-  "саратовск": {
-    "display_name": "Саратовская область",
-    "type": "drone",
-    "text": "Красноармейский район\nСаратовская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-02T22:18:41+00:00",
-    "expires_at": "2026-12-02T23:18:41+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "орловск": {
     "display_name": "Орловская область",
     "type": "drone",
-    "text": "Болховский район\nОрловская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "text": "Урицкий район\nОрловская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
     "channel": "vrv_radar",
-    "updated_at": "2026-12-02T22:20:17+00:00",
-    "expires_at": "2026-12-02T23:20:17+00:00",
+    "updated_at": "2026-12-02T23:22:02+00:00",
+    "expires_at": "2026-12-03T00:22:02+00:00",
     "count": null,
     "count_approx": false
   },
@@ -102,30 +52,30 @@
   "калужск": {
     "display_name": "Калужская область",
     "type": "drone",
-    "text": "Дятьковский район\nБрянская область в направлении Калужская область \nОпасность по БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T22:39:37+00:00",
-    "expires_at": "2026-12-02T23:39:37+00:00",
+    "text": "Людиновский район\nКалужская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-02T23:22:27+00:00",
+    "expires_at": "2026-12-03T00:22:27+00:00",
     "count": null,
     "count_approx": false
   },
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
-    "text": "Фрунзе, Новофедоровка, \nСаки, Николаевка \nИ близлежащие \nОпасность по БПЛА с моря\nРеспублика Крым",
+    "text": "Гвардейское и близлежащие\nТревога по БПЛА\nРеспублика Крым",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-02T23:13:01+00:00",
-    "expires_at": "2026-12-03T00:13:01+00:00",
+    "updated_at": "2026-12-02T23:16:57+00:00",
+    "expires_at": "2026-12-03T00:16:57+00:00",
     "count": null,
     "count_approx": false
   },
   "смоленск": {
     "display_name": "Смоленская область",
     "type": "drone",
-    "text": "Вяземский район\nСмоленская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "text": "Дорогобужский район\nСмоленская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
     "channel": "vrv_radar",
-    "updated_at": "2026-12-02T22:27:46+00:00",
-    "expires_at": "2026-12-02T23:27:46+00:00",
+    "updated_at": "2026-12-02T23:19:51+00:00",
+    "expires_at": "2026-12-03T00:19:51+00:00",
     "count": null,
     "count_approx": false
   },
@@ -140,12 +90,12 @@
     "count_approx": false
   },
   "татарст": {
-    "display_name": "Республики Татарстан",
+    "display_name": "Республика Татарстан",
     "type": "drone",
-    "text": "Тиинск, Ульяновская область - пролёты БПЛА в направлении Республики Татарстан. \n\n📡Локатор России - @locatorru",
+    "text": "Никольское, Спасский район, Республика Татарстан - группы БПЛА в сторону Базарные Матаки. \n\n📡Локатор России - @locatorru",
     "channel": "locatorru",
-    "updated_at": "2026-12-02T23:02:23+00:00",
-    "expires_at": "2026-12-03T00:02:23+00:00",
+    "updated_at": "2026-12-02T23:29:13+00:00",
+    "expires_at": "2026-12-03T00:29:13+00:00",
     "count": null,
     "count_approx": false
   },
@@ -163,19 +113,39 @@
     "display_name": "Запорожская область",
     "type": "drone",
     "text": "Осипенко, Бердянск и близлежащие тревога по БПЛА сохраняется\nЗапорожская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-02T23:15:45+00:00",
-    "expires_at": "2026-12-03T00:15:45+00:00",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-02T23:15:57+00:00",
+    "expires_at": "2026-12-03T00:15:57+00:00",
     "count": null,
     "count_approx": false
   },
   "чуваш": {
     "display_name": "Республика Чувашия",
     "type": "drone",
-    "text": "Порецкий район\nРеспублика Чувашия\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "text": "Алатырский район\nРеспублика Чувашия\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
     "channel": "vrv_radar",
-    "updated_at": "2026-12-02T23:15:45+00:00",
-    "expires_at": "2026-12-03T00:15:45+00:00",
+    "updated_at": "2026-12-02T23:16:11+00:00",
+    "expires_at": "2026-12-03T00:16:11+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "башкортост": {
+    "display_name": "Республика Башкортостан",
+    "type": "drone",
+    "text": "Республика Башкортостан\nОпасность по БПЛА\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "channel": "radar_plus_bpla",
+    "updated_at": "2026-12-02T23:28:00+00:00",
+    "expires_at": "2026-12-03T00:28:00+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "удмурт": {
+    "display_name": "Республика Удмуртия",
+    "type": "drone",
+    "text": "Республика Удмуртия\nОпасность по БПЛА\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "channel": "radar_plus_bpla",
+    "updated_at": "2026-12-02T23:29:49+00:00",
+    "expires_at": "2026-12-03T00:29:49+00:00",
     "count": null,
     "count_approx": false
   }
