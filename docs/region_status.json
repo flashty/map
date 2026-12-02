@@ -9,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "запорожск": {
-    "display_name": "Запорожская область",
-    "type": "drone",
-    "text": "Богдановка и далее на юго-восток \nОпасность по ударным БПЛА \nЗапорожская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T10:30:45+00:00",
-    "expires_at": "2026-12-02T11:30:45+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
@@ -32,10 +22,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Юг\nЛНР \nОпасность по БПЛА \nЕдиничные фиксации \nОсобое внимание трассы",
+    "text": "Трехизбенка курсом на Луганск \nОпасность по БПЛА Хорнет \nЛНР",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-02T10:11:35+00:00",
-    "expires_at": "2026-12-02T11:11:35+00:00",
+    "updated_at": "2026-12-02T11:13:34+00:00",
+    "expires_at": "2026-12-02T12:13:34+00:00",
     "count": null,
     "count_approx": false
   },
@@ -46,16 +36,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-02T10:20:31+00:00",
     "expires_at": "2026-12-02T11:20:31+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "воронежск": {
-    "display_name": "Воронежская область",
-    "type": "drone",
-    "text": "Курская область \nВоронежская область \nОпасность по БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T10:13:24+00:00",
-    "expires_at": "2026-12-02T11:13:24+00:00",
     "count": null,
     "count_approx": false
   },
@@ -76,6 +56,26 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-02T10:42:23+00:00",
     "expires_at": "2026-12-02T11:42:23+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "тамбовск": {
+    "display_name": "Тамбовская область",
+    "type": "drone",
+    "text": "Тамбовская область \nопасность по БПЛА (Рсчс)",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-02T11:06:35+00:00",
+    "expires_at": "2026-12-02T12:06:35+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "запорожск": {
+    "display_name": "Запорожская область",
+    "type": "drone",
+    "text": "Мелитопольский район \nЗапорожская область РФ \nопасность по БПЛА сохраняется",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-02T11:11:06+00:00",
+    "expires_at": "2026-12-02T12:11:06+00:00",
     "count": null,
     "count_approx": false
   }
