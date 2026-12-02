@@ -1,21 +1,41 @@
 {
-  "ростовск": {
-    "display_name": "Ростовская область",
-    "type": "drone",
-    "text": "Ростовская область \nЮжная часть \nОпасность по БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T04:31:23+00:00",
-    "expires_at": "2026-12-02T05:31:23+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "ДНР \nКрасноармейск и далее в тыл опасность по БПЛА",
+    "text": "Донецк и близлежащие \nОпасность по БПЛА \nДНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-02T04:43:26+00:00",
+    "expires_at": "2026-12-02T05:43:26+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "ростовск": {
+    "display_name": "Ростовская область",
+    "type": "missile",
+    "text": "Ростовская область \nКраснодарский край \nАвиационно ракетно бомбовая опасность",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-02T04:30:12+00:00",
-    "expires_at": "2026-12-02T05:30:12+00:00",
+    "updated_at": "2026-12-02T04:36:30+00:00",
+    "expires_at": "2026-12-02T05:36:30+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "краснодарск": {
+    "display_name": "Краснодарский край",
+    "type": "missile",
+    "text": "Ростовская область \nКраснодарский край \nАвиационно ракетно бомбовая опасность",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-02T04:36:30+00:00",
+    "expires_at": "2026-12-02T05:36:30+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "запорожск": {
+    "display_name": "Запорожская область",
+    "type": "missile",
+    "text": "ЛДНР, Запорожская область РФ \nАвиационная ракетная бомбовая опасность",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-02T04:37:05+00:00",
+    "expires_at": "2026-12-02T05:37:05+00:00",
     "count": null,
     "count_approx": false
   }
