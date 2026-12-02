@@ -1,71 +1,5 @@
 [
   {
-    "id": "locatorru_97201_Отрадное",
-    "channel": "locatorru",
-    "date": "2026-12-01T00:50:05+00:00",
-    "text": "Сиверский, Вырица, Гатчина, Тосно, Отрадное, Мга и близлежащие, Ленинградская область - опасность по БПЛА от Приозерный, Радофинниково.\n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Отрадное",
-    "region": "Ленинградская область",
-    "lat": 59.772663,
-    "lon": 30.802027
-  },
-  {
-    "id": "locatorru_97202",
-    "channel": "locatorru",
-    "date": "2026-12-01T00:51:19+00:00",
-    "text": "Южная часть, юго-восточная часть, восточная часть Ленинградской области - опасность по БПЛА от Приозёрный, Радофинниково. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Ленинградской области",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_268613",
-    "channel": "LPRalarm",
-    "date": "2026-12-01T00:53:43+00:00",
-    "text": "Рыково \nНовоалексеевка \nГеническ \nАрабатская стрелка \nОпасность по БПЛА\nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_157825",
-    "channel": "kupolrussia",
-    "date": "2026-12-01T00:53:48+00:00",
-    "text": "Рыково \nНовоалексеевка \nГеническ \nАрабатская стрелка \nОпасность по БПЛА\nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_111865_Порховский",
-    "channel": "vrv_radar",
-    "date": "2026-12-01T00:55:41+00:00",
-    "text": "Порховский район\nПсковская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Порховский",
-    "region": "Псковская область",
-    "lat": 57.7119457,
-    "lon": 29.3977883
-  },
-  {
-    "id": "vrv_radar_111864_Батецкий",
-    "channel": "vrv_radar",
-    "date": "2026-12-01T00:55:41+00:00",
-    "text": "Батецкий район\nСолецкий район\nВолотовский район\nНовгородская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Батецкий",
-    "region": "Новгородская область",
-    "lat": 58.647774,
-    "lon": 30.299807
-  },
-  {
     "id": "vrv_radar_111864_Солецкий",
     "channel": "vrv_radar",
     "date": "2026-12-01T00:55:41+00:00",
@@ -21996,6 +21930,72 @@
     "type": "alert",
     "location_name": null,
     "region": "Смоленская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269160",
+    "channel": "LPRalarm",
+    "date": "2026-12-02T10:49:35+00:00",
+    "text": "Брянская область опасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_158305",
+    "channel": "kupolrussia",
+    "date": "2026-12-02T10:49:45+00:00",
+    "text": "Брянская область опасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269161",
+    "channel": "LPRalarm",
+    "date": "2026-12-02T10:52:40+00:00",
+    "text": "Стародуб и близлежащие \nОпасность по БПЛА Дартс\nПовторно \nБрянская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_158306",
+    "channel": "kupolrussia",
+    "date": "2026-12-02T10:52:47+00:00",
+    "text": "Стародуб и близлежащие \nОпасность по БПЛА Дартс\nПовторно \nБрянская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269162",
+    "channel": "LPRalarm",
+    "date": "2026-12-02T10:55:47+00:00",
+    "text": "Курская область и близлежащие \nОтбой авиационной ракетно бомбовой опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_158307",
+    "channel": "kupolrussia",
+    "date": "2026-12-02T10:55:52+00:00",
+    "text": "Курская область и близлежащие \nОтбой авиационной ракетно бомбовой опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Курская область",
     "lat": null,
     "lon": null
   }
