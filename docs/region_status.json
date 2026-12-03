@@ -1,14 +1,4 @@
 {
-  "ульяновск": {
-    "display_name": "Ульяновская область",
-    "type": "drone",
-    "text": "Ульяновск\nУльяновская область\nРабота ПВО по БПЛА",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-02T23:13:19+00:00",
-    "expires_at": "2026-12-03T00:13:19+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "орловск": {
     "display_name": "Орловская область",
     "type": "drone",
@@ -22,30 +12,30 @@
   "калужск": {
     "display_name": "Калужская область",
     "type": "drone",
-    "text": "Людиновский район\nКалужская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-02T23:22:27+00:00",
-    "expires_at": "2026-12-03T00:22:27+00:00",
+    "text": "Бетлица, Киров, Спас-Деменск и близлежащие, Калужская область - ещё фиксации БПЛА в направлении Московской области. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-03T00:07:51+00:00",
+    "expires_at": "2026-12-03T01:07:51+00:00",
     "count": null,
     "count_approx": false
   },
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
-    "text": "Первомайский район\nОпасность по БПЛА\nРеспублика Крым",
+    "text": "Новофедоровка, Фрунзе\nСаки, Николаевка \nИ близлежащие \nЕщё фиксации БПЛА с моря\nРеспублика Крым",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-02T23:51:24+00:00",
-    "expires_at": "2026-12-03T00:51:24+00:00",
+    "updated_at": "2026-12-03T00:07:46+00:00",
+    "expires_at": "2026-12-03T01:07:46+00:00",
     "count": null,
     "count_approx": false
   },
   "смоленск": {
     "display_name": "Смоленская область",
     "type": "drone",
-    "text": "Дорогобужский район\nСмоленская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "text": "Угранский район\nСмоленская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
     "channel": "vrv_radar",
-    "updated_at": "2026-12-02T23:19:51+00:00",
-    "expires_at": "2026-12-03T00:19:51+00:00",
+    "updated_at": "2026-12-03T00:03:59+00:00",
+    "expires_at": "2026-12-03T01:03:59+00:00",
     "count": null,
     "count_approx": false
   },
@@ -59,16 +49,6 @@
     "count": null,
     "count_approx": false
   },
-  "татарст": {
-    "display_name": "Республика Татарстан",
-    "type": "drone",
-    "text": "Рыбно-Слободский район\nРеспублика Татарстан\nФиксация БПЛА",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-03T00:01:16+00:00",
-    "expires_at": "2026-12-03T01:01:16+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
@@ -76,16 +56,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-02T23:47:07+00:00",
     "expires_at": "2026-12-03T00:47:07+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "чуваш": {
-    "display_name": "Республика Чувашия",
-    "type": "drone",
-    "text": "Алатырский район\nРеспублика Чувашия\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-02T23:16:11+00:00",
-    "expires_at": "2026-12-03T00:16:11+00:00",
     "count": null,
     "count_approx": false
   },
@@ -126,6 +96,26 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-02T23:45:49+00:00",
     "expires_at": "2026-12-03T00:45:49+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "московск": {
+    "display_name": "Московской области",
+    "type": "drone",
+    "text": "Бетлица, Киров, Спас-Деменск и близлежащие, Калужская область - ещё фиксации БПЛА в направлении Московской области. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-03T00:07:51+00:00",
+    "expires_at": "2026-12-03T01:07:51+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "татарст": {
+    "display_name": "Республика Татарстан",
+    "type": "drone",
+    "text": "Нижнекамск\nРеспублика Татарстан\nЕщё фиксация БПЛА",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-03T00:16:00+00:00",
+    "expires_at": "2026-12-03T01:16:00+00:00",
     "count": null,
     "count_approx": false
   }
