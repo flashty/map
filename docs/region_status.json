@@ -29,16 +29,6 @@
     "count": null,
     "count_approx": false
   },
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "drone",
-    "text": "Горловка Калиновка и близлежащие \nОпасность по БПЛА \nДНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T23:44:37+00:00",
-    "expires_at": "2026-12-03T00:44:37+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
@@ -59,16 +49,6 @@
     "count": null,
     "count_approx": false
   },
-  "луганск": {
-    "display_name": "Луганская область",
-    "type": "drone",
-    "text": "Старобельск и близлежащие \nОпасность по БПЛА \nЛНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-02T23:39:13+00:00",
-    "expires_at": "2026-12-03T00:39:13+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "херсонск": {
     "display_name": "Херсонская область",
     "type": "drone",
@@ -86,6 +66,26 @@
     "channel": "locatorru",
     "updated_at": "2026-12-03T00:07:51+00:00",
     "expires_at": "2026-12-03T01:07:51+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "брянск": {
+    "display_name": "Брянская область",
+    "type": "drone",
+    "text": "Бежица, Брянск и близлежащие \nОпасность по БПЛА \nБрянская область",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-03T00:41:06+00:00",
+    "expires_at": "2026-12-03T01:41:06+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "татарст": {
+    "display_name": "Республика Татарстан",
+    "type": "drone",
+    "text": "Со стороны Борок, Республика Татарстан пролёты БПЛА на Нижнекамск, НПЗ. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-03T00:45:05+00:00",
+    "expires_at": "2026-12-03T01:45:05+00:00",
     "count": null,
     "count_approx": false
   }
