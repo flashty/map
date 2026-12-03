@@ -1,93 +1,5 @@
 [
   {
-    "id": "vrv_radar_112201",
-    "channel": "vrv_radar",
-    "date": "2026-12-02T00:31:44+00:00",
-    "text": "Рязанская область\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Рязанская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_112202_Котовск",
-    "channel": "vrv_radar",
-    "date": "2026-12-02T00:31:51+00:00",
-    "text": "Котовск\nТамбовская область\nРабота ПВО по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Котовск",
-    "region": "Тамбовская область",
-    "lat": 52.5870419,
-    "lon": 41.4994249
-  },
-  {
-    "id": "LPRalarm_269013",
-    "channel": "LPRalarm",
-    "date": "2026-12-02T00:35:24+00:00",
-    "text": "Керченский полуостров\nЧелядиново\nКрым\nТревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158186",
-    "channel": "kupolrussia",
-    "date": "2026-12-02T00:35:30+00:00",
-    "text": "Керченский полуостров\nЧелядиново\nКрым\nТревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_97360",
-    "channel": "locatorru",
-    "date": "2026-12-02T00:36:35+00:00",
-    "text": "Котовск и близлежащие, Тамбовская область - предварительно вы цель БПЛА которые идут от Воронежской области. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Тамбовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_112203_Котовск",
-    "channel": "vrv_radar",
-    "date": "2026-12-02T00:38:08+00:00",
-    "text": "Котовск\nТамбовская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Котовск",
-    "region": "Тамбовская область",
-    "lat": 52.5870419,
-    "lon": 41.4994249
-  },
-  {
-    "id": "locatorru_97361",
-    "channel": "locatorru",
-    "date": "2026-12-02T00:50:41+00:00",
-    "text": "Пролёты БПЛА через Жердевка, Тамбовской области в направлении Уварово. \n\nТакже пролёты через Жердевка, Тамбовской области в направлении Котовск со стороны Терновка. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Тамбовской области",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_97362",
-    "channel": "locatorru",
-    "date": "2026-12-02T00:54:52+00:00",
-    "text": "Саполга, Чунаки, Даниловка, Майское, Лопатино, Пензенская область - опасность по БПЛА со стороны Саратовской области и на северо-восток. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Пензенская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "locatorru_97363",
     "channel": "locatorru",
     "date": "2026-12-02T00:57:55+00:00",
@@ -21998,5 +21910,93 @@
     "region": "Херсонская область",
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "LPRalarm_269552",
+    "channel": "LPRalarm",
+    "date": "2026-12-03T04:50:58+00:00",
+    "text": "Трасса \nТокмак-Мелитополь \nМелитопольский район \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_158655",
+    "channel": "kupolrussia",
+    "date": "2026-12-03T04:51:06+00:00",
+    "text": "Трасса \nТокмак-Мелитополь \nМелитопольский район \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269553",
+    "channel": "LPRalarm",
+    "date": "2026-12-03T04:51:39+00:00",
+    "text": "Трасса Мелитополь-  Приморск \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_158656",
+    "channel": "kupolrussia",
+    "date": "2026-12-03T04:51:46+00:00",
+    "text": "Трасса Мелитополь-  Приморск \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269554",
+    "channel": "LPRalarm",
+    "date": "2026-12-03T04:54:14+00:00",
+    "text": "Севастополь \nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_158657",
+    "channel": "kupolrussia",
+    "date": "2026-12-03T04:54:23+00:00",
+    "text": "Севастополь \nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269555",
+    "channel": "LPRalarm",
+    "date": "2026-12-03T04:54:32+00:00",
+    "text": "Шахтёрск, Торез, Снежное и близлежащие \nОпасность по БПЛА \nДНР \n\nОсобое внимание на дорогах!",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_269556_Кача",
+    "channel": "LPRalarm",
+    "date": "2026-12-03T04:56:07+00:00",
+    "text": "Кача, Бельбек и близлежащие с моря с запада тревога по БПЛА",
+    "type": "drone",
+    "location_name": "Кача",
+    "region": null,
+    "lat": 56.1972669,
+    "lon": 92.5363666
   }
 ]
