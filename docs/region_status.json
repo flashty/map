@@ -43,9 +43,9 @@
     "display_name": "Республика Крым",
     "type": "missile",
     "text": "Республика Крым, Херсонская область РФ \nАвиационная ракетная бомбовая опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-03T06:06:57+00:00",
-    "expires_at": "2026-12-03T07:06:57+00:00",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-03T06:28:29+00:00",
+    "expires_at": "2026-12-03T07:28:29+00:00",
     "count": null,
     "count_approx": false
   },
@@ -53,9 +53,9 @@
     "display_name": "Херсонская область",
     "type": "missile",
     "text": "Республика Крым, Херсонская область РФ \nАвиационная ракетная бомбовая опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-03T06:06:57+00:00",
-    "expires_at": "2026-12-03T07:06:57+00:00",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-03T06:28:29+00:00",
+    "expires_at": "2026-12-03T07:28:29+00:00",
     "count": null,
     "count_approx": false
   },
@@ -63,9 +63,29 @@
     "display_name": "Курская область",
     "type": "missile",
     "text": "Курская область и близлежащие \nАвиационно ракетно бомбовая опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-03T06:07:01+00:00",
-    "expires_at": "2026-12-03T07:07:01+00:00",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-03T06:28:29+00:00",
+    "expires_at": "2026-12-03T07:28:29+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "запорожск": {
+    "display_name": "Запорожская область",
+    "type": "drone",
+    "text": "Мелитополь \nМелитопольский район \nВсе а/ дороги и дорожные направления \nОпасность по БПЛА \nЗапорожская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-03T06:28:29+00:00",
+    "expires_at": "2026-12-03T07:28:29+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "орловск": {
+    "display_name": "Орловская область",
+    "type": "drone",
+    "text": "Орловская область \nОпасность по БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-03T06:28:29+00:00",
+    "expires_at": "2026-12-03T07:28:29+00:00",
     "count": null,
     "count_approx": false
   }
