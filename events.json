@@ -1,93 +1,5 @@
 [
   {
-    "id": "vrv_radar_112704",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T03:05:44+00:00",
-    "text": "Республика Башкортостан\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Башкортостан",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_112705",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T03:06:40+00:00",
-    "text": "Ульяновская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Ульяновская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_112707",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T03:12:45+00:00",
-    "text": "Московская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Московская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_112706",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T03:12:45+00:00",
-    "text": "Тверская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Тверская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_269540",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T03:15:51+00:00",
-    "text": "Заозёрное, Евпатория, Саки, Новофёдоровка и близлежащие\nОпасность по БПЛА с моря \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158645",
-    "channel": "kupolrussia",
-    "date": "2026-12-03T03:17:47+00:00",
-    "text": "Заозёрное, Евпатория, Саки, Новофёдоровка и близлежащие\nОпасность по БПЛА с моря \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_112708",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T03:22:04+00:00",
-    "text": "Республика Башкортостан\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Республика Башкортостан",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_112709",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T03:22:44+00:00",
-    "text": "Ярославская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Ярославская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_269541",
     "channel": "LPRalarm",
     "date": "2026-12-03T03:25:06+00:00",
@@ -21996,6 +21908,94 @@
     "type": "drone",
     "location_name": null,
     "region": "Белгородской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270237",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T11:16:34+00:00",
+    "text": "Очень многие, даже курирующие нас службы, задают вопросы: почему LPR, что означает эта аббревиатура?\n\nЧтобы понять, необходимо немного раскрыть историю нашего проекта.\n\nЧасть нынешних админов в 2013 году были действующими сотрудниками ОПМБР (пмбр и т.д.) Беркут. У нас было много друзей, которые поддерживали нас, и когда начался в октябре-ноябре очередной майдан, нам влиятельные друзья объяснили, что Януковича снесут, майданутое быдло захватит власть в Киеве, со всеми вытекающими. Так как большая",
+    "type": "shelling",
+    "location_name": null,
+    "region": "Республики нами",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270238",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T11:16:53+00:00",
+    "text": "Белая Берёзка опасность по БПЛА Дартс\nБрянская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270239",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T11:17:31+00:00",
+    "text": "Червоное Поле \nОсипенко и близлежащие \nОсобое внимание трассы \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159287",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T11:17:32+00:00",
+    "text": "Белая Берёзка опасность по БПЛА Дартс\nБрянская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159288",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T11:17:44+00:00",
+    "text": "Червоное Поле \nОсипенко и близлежащие \nОсобое внимание трассы \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270240",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T11:24:22+00:00",
+    "text": "Херсонская область РФ \nЗапорожская область РФ \nЛДНР \nОтбой Авиационной Ракетной бомбовой опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159289",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T11:24:51+00:00",
+    "text": "Херсонская область РФ \nЗапорожская область РФ \nЛДНР \nОтбой Авиационной Ракетной бомбовой опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270241",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T11:28:40+00:00",
+    "text": "Дорожное направление \nТокмак - Мелитополь рн Молочанска активность Фпв \nЗапорожская область РФ",
+    "type": "unknown",
+    "location_name": null,
+    "region": "Запорожская область",
     "lat": null,
     "lon": null
   }
