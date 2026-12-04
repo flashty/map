@@ -1,60 +1,5 @@
 [
   {
-    "id": "vrv_radar_112617_Алексеевский",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T00:04:45+00:00",
-    "text": "Алексеевский район\nРеспублика Татарстан\nЕщё фиксации БПЛА",
-    "type": "drone",
-    "location_name": "Алексеевский",
-    "region": "Республика Татарстан",
-    "lat": 55.4429495,
-    "lon": 49.4480583
-  },
-  {
-    "id": "vrv_radar_112618_Спас-Деменский",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T00:05:33+00:00",
-    "text": "Спас-Деменский район\nКалужская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Спас-Деменский",
-    "region": "Калужская область",
-    "lat": 54.3959568,
-    "lon": 33.9346202
-  },
-  {
-    "id": "vrv_radar_112619_Мещовский",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T00:06:02+00:00",
-    "text": "Мещовский район\nКалужская область\nФиксация групп БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Мещовский",
-    "region": "Калужская область",
-    "lat": 54.3627077,
-    "lon": 35.2706268
-  },
-  {
-    "id": "vrv_radar_112620_Нижнекамский",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T00:07:15+00:00",
-    "text": "Нижнекамск\nНижнекамский район\nМеры безопасности",
-    "type": "alert",
-    "location_name": "Нижнекамский",
-    "region": null,
-    "lat": 55.4292502,
-    "lon": 51.5392344
-  },
-  {
-    "id": "LPRalarm_269523",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T00:07:29+00:00",
-    "text": "Новофедоровка, Фрунзе\nСаки, Николаевка \nИ близлежащие \nЕщё фиксации БПЛА с моря\nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_158628",
     "channel": "kupolrussia",
     "date": "2026-12-03T00:07:46+00:00",
@@ -21996,6 +21941,61 @@
     "type": "drone",
     "location_name": null,
     "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270174",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T07:07:43+00:00",
+    "text": "Чаплинка и близлежащие опасность по  БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159222",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T07:07:48+00:00",
+    "text": "Чаплинка и близлежащие опасность по  БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270175",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T07:09:17+00:00",
+    "text": "Весёлая Тарасовка и далее на Луганск \nОпасность по ударным БПЛА \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159224",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T07:09:27+00:00",
+    "text": "Весёлая Тарасовка и далее на Луганск \nОпасность по ударным БПЛА \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159223",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T07:09:27+00:00",
+    "text": "Весёлая Тарасовка и далее на Луганск \nОпасность по ударным БПЛА \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
     "lat": null,
     "lon": null
   }
