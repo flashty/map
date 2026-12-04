@@ -1,38 +1,5 @@
 [
   {
-    "id": "LPRalarm_269509",
-    "channel": "LPRalarm",
-    "date": "2026-12-02T22:59:16+00:00",
-    "text": "Заветное, Советский район и близлежащие\nОпасность по БПЛА\nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158614",
-    "channel": "kupolrussia",
-    "date": "2026-12-02T22:59:24+00:00",
-    "text": "Заветное, Советский район и близлежащие\nОпасность по БПЛА\nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_269510_Валуйский",
-    "channel": "LPRalarm",
-    "date": "2026-12-02T23:00:02+00:00",
-    "text": "Валуйский район\nОпасность по БПЛА\nБелгородская область",
-    "type": "drone",
-    "location_name": "Валуйский",
-    "region": "Белгородская область",
-    "lat": 50.1632256,
-    "lon": 37.9638901
-  },
-  {
     "id": "kupolrussia_158615_Валуйский",
     "channel": "kupolrussia",
     "date": "2026-12-02T23:00:09+00:00",
@@ -21993,6 +21960,39 @@
     "channel": "vrv_radar",
     "date": "2026-12-04T02:52:59+00:00",
     "text": "Рязанская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Рязанская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_112901",
+    "channel": "vrv_radar",
+    "date": "2026-12-04T03:17:21+00:00",
+    "text": "Краснодарский край\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_112902",
+    "channel": "vrv_radar",
+    "date": "2026-12-04T03:17:25+00:00",
+    "text": "Республика Адыгея\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Адыгея",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_97661",
+    "channel": "locatorru",
+    "date": "2026-12-04T03:31:59+00:00",
+    "text": "Рязанская область, Краснодарский край - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
     "type": "all_clear",
     "location_name": null,
     "region": "Рязанская область",
