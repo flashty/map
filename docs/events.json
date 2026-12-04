@@ -1,71 +1,5 @@
 [
   {
-    "id": "LPRalarm_269503",
-    "channel": "LPRalarm",
-    "date": "2026-12-02T22:39:29+00:00",
-    "text": "Дятьковский район\nБрянская область в направлении Калужская область \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158611",
-    "channel": "kupolrussia",
-    "date": "2026-12-02T22:39:37+00:00",
-    "text": "Дятьковский район\nБрянская область в направлении Калужская область \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_112576_Подольск",
-    "channel": "vrv_radar",
-    "date": "2026-12-02T22:40:09+00:00",
-    "text": "ГО Подольск\nМосковская область\nРабота ПВО по БПЛА",
-    "type": "drone",
-    "location_name": "Подольск",
-    "region": "Московская область",
-    "lat": 55.4308841,
-    "lon": 37.5453056
-  },
-  {
-    "id": "LPRalarm_269504",
-    "channel": "LPRalarm",
-    "date": "2026-12-02T22:42:07+00:00",
-    "text": "Херсонская область РФ\nЗапорожская область РФ\nОтбой ракетной опасности",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158612",
-    "channel": "kupolrussia",
-    "date": "2026-12-02T22:42:16+00:00",
-    "text": "Херсонская область РФ\nЗапорожская область РФ\nОтбой ракетной опасности",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_97510_Станция Кучуры",
-    "channel": "locatorru",
-    "date": "2026-12-02T22:43:57+00:00",
-    "text": "Станция Кучуры, Ульяновская область - пролёт от 6 БПЛА в сторону примерно Самара. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Станция Кучуры",
-    "region": "Ульяновская область",
-    "lat": 53.9748137,
-    "lon": 48.3449296
-  },
-  {
     "id": "LPRalarm_269505",
     "channel": "LPRalarm",
     "date": "2026-12-02T22:46:08+00:00",
@@ -21998,5 +21932,71 @@
     "region": "Нижегородская область",
     "lat": 55.039116,
     "lon": 43.2428216
+  },
+  {
+    "id": "vrv_radar_112895",
+    "channel": "vrv_radar",
+    "date": "2026-12-04T01:46:47+00:00",
+    "text": "Ульяновская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ульяновская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_97660",
+    "channel": "locatorru",
+    "date": "2026-12-04T01:46:58+00:00",
+    "text": "Чувашская Республика, Ульяновская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ульяновская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159191",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T01:47:57+00:00",
+    "text": "Республика Чувашия\n'453>@ ( ОТБОЙ (<)\n‚7 № / опасности ПО БПЛА\n’ д ’ т т бб ’хХ",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Чувашия",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270140",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T01:48:02+00:00",
+    "text": "Республика Чувашия\n'453>@ ( ОТБОЙ (<)\n‚7 № / опасности ПО БПЛА\n’ д ’ т т бб ’хХ",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Чувашия",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270141",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T01:56:15+00:00",
+    "text": "Приазовское Запорожская область РФ \nИ далее на восток  пролет ракеты\nВ направлении \nКраснодарский край",
+    "type": "missile",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159192",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T01:57:21+00:00",
+    "text": "Приазовское Запорожская область РФ \nИ далее на восток  пролет ракеты\nВ направлении \nКраснодарский край",
+    "type": "missile",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
   }
 ]
