@@ -1,21 +1,11 @@
 {
-  "херсонск": {
-    "display_name": "Херсонская область",
-    "type": "shelling",
-    "text": "Каховка артобстрел\nХерсонская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-04T13:47:02+00:00",
-    "expires_at": "2026-12-04T14:47:02+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
-    "text": "Джанкой и близлежащие, тревога по БПЛА\nСоблюдаем меры безопасности.\nРеспублика Крым.",
+    "text": "Столбовое в направлении Стрелкового, тревога по БПЛА\nРеспублика Крым",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-04T14:44:42+00:00",
-    "expires_at": "2026-12-04T15:44:42+00:00",
+    "updated_at": "2026-12-04T14:49:34+00:00",
+    "expires_at": "2026-12-04T15:49:34+00:00",
     "count": null,
     "count_approx": false
   },
@@ -36,6 +26,26 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-04T14:33:53+00:00",
     "expires_at": "2026-12-04T15:33:53+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "краснодарск": {
+    "display_name": "Краснодарский край",
+    "type": "drone",
+    "text": "Краснодарский край\nРеспублика Адыгея\nОпасность по БПЛА\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "channel": "radar_plus_bpla",
+    "updated_at": "2026-12-04T14:58:40+00:00",
+    "expires_at": "2026-12-04T15:58:40+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "адыгея": {
+    "display_name": "Республика Адыгея",
+    "type": "drone",
+    "text": "Краснодарский край\nРеспублика Адыгея\nОпасность по БПЛА\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "channel": "radar_plus_bpla",
+    "updated_at": "2026-12-04T14:58:40+00:00",
+    "expires_at": "2026-12-04T15:58:40+00:00",
     "count": null,
     "count_approx": false
   }
