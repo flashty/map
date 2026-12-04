@@ -1,71 +1,5 @@
 [
   {
-    "id": "vrv_radar_112601_Нурлатский",
-    "channel": "vrv_radar",
-    "date": "2026-12-02T23:41:11+00:00",
-    "text": "Нурлатский район\nРеспублика Татарстан\nФиксация БПЛА",
-    "type": "drone",
-    "location_name": "Нурлатский",
-    "region": "Республика Татарстан",
-    "lat": 54.427187,
-    "lon": 50.8090429
-  },
-  {
-    "id": "locatorru_97518_Спасский",
-    "channel": "locatorru",
-    "date": "2026-12-02T23:41:46+00:00",
-    "text": "Никольское, Спасский район, Республика Татарстан - продолжаются пролёты БПЛА в сторону Базарные Матаки. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Спасский",
-    "region": "Республика Татарстан",
-    "lat": 54.9000391,
-    "lon": 49.2356487
-  },
-  {
-    "id": "locatorru_97518_Никольское",
-    "channel": "locatorru",
-    "date": "2026-12-02T23:41:46+00:00",
-    "text": "Никольское, Спасский район, Республика Татарстан - продолжаются пролёты БПЛА в сторону Базарные Матаки. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Никольское",
-    "region": "Республика Татарстан",
-    "lat": 55.5363071,
-    "lon": 49.1938036
-  },
-  {
-    "id": "vrv_radar_112602",
-    "channel": "vrv_radar",
-    "date": "2026-12-02T23:43:15+00:00",
-    "text": "Саратовская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Саратовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_269519",
-    "channel": "LPRalarm",
-    "date": "2026-12-02T23:44:27+00:00",
-    "text": "Горловка Калиновка и близлежащие \nОпасность по БПЛА \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158624",
-    "channel": "kupolrussia",
-    "date": "2026-12-02T23:44:37+00:00",
-    "text": "Горловка Калиновка и близлежащие \nОпасность по БПЛА \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_269520",
     "channel": "LPRalarm",
     "date": "2026-12-02T23:45:42+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270161",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T06:09:37+00:00",
+    "text": "Трасса Р280\nПриазовское Приморск Луначарское Осипенко\nОпасность по БПЛА\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159209",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T06:10:18+00:00",
+    "text": "Трасса Р280\nПриазовское Приморск Луначарское Осипенко\nОпасность по БПЛА\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270162_Белгороде",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T06:13:18+00:00",
+    "text": "РАКЕТНАЯ ОПАСНОСТЬ в г. Белгороде, Белгородском и Шебекинском МО",
+    "type": "missile",
+    "location_name": "Белгороде",
+    "region": null,
+    "lat": 54.3958901,
+    "lon": 38.5279843
+  },
+  {
+    "id": "kupolrussia_159210_Белгороде",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T06:13:35+00:00",
+    "text": "РАКЕТНАЯ ОПАСНОСТЬ в г. Белгороде, Белгородском и Шебекинском МО",
+    "type": "missile",
+    "location_name": "Белгороде",
+    "region": null,
+    "lat": 54.3958901,
+    "lon": 38.5279843
+  },
+  {
+    "id": "LPRalarm_270163",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T06:14:58+00:00",
+    "text": "Горловка, Углегорск и близлежащие\nТревога по БПЛА и возможным ФПВ \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159211",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T06:15:01+00:00",
+    "text": "Горловка, Углегорск и близлежащие\nТревога по БПЛА и возможным ФПВ \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
     "lat": null,
     "lon": null
   }
