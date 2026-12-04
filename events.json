@@ -1,93 +1,5 @@
 [
   {
-    "id": "kupolrussia_158720_Белгородский",
-    "channel": "kupolrussia",
-    "date": "2026-12-03T09:11:52+00:00",
-    "text": "Белгородский район \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": "Белгородский",
-    "region": null,
-    "lat": 54.3750277,
-    "lon": 38.5167643
-  },
-  {
-    "id": "LPRalarm_269622",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T09:11:58+00:00",
-    "text": "Армянск - Красноперекопск трасса от Армянск тревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158721",
-    "channel": "kupolrussia",
-    "date": "2026-12-03T09:11:58+00:00",
-    "text": "Армянск - Красноперекопск трасса от Армянск тревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_269623",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T09:13:36+00:00",
-    "text": "Белгород\nТревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158722",
-    "channel": "kupolrussia",
-    "date": "2026-12-03T09:13:48+00:00",
-    "text": "Белгород\nТревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_269624_Черноморский",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T09:20:45+00:00",
-    "text": "Межводное и близлежащие с моря тревога по БПЛА \nЧерноморский район Крым",
-    "type": "drone",
-    "location_name": "Черноморский",
-    "region": null,
-    "lat": 44.849996,
-    "lon": 38.4944065
-  },
-  {
-    "id": "LPRalarm_269624_Крым",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T09:20:45+00:00",
-    "text": "Межводное и близлежащие с моря тревога по БПЛА \nЧерноморский район Крым",
-    "type": "drone",
-    "location_name": "Крым",
-    "region": null,
-    "lat": 47.303017,
-    "lon": 39.51408
-  },
-  {
-    "id": "LPRalarm_269625",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T09:21:00+00:00",
-    "text": "Красноперекопск с северо-востока тревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_158723_Черноморский",
     "channel": "kupolrussia",
     "date": "2026-12-03T09:21:00+00:00",
@@ -21998,5 +21910,93 @@
     "region": "Республика Крым",
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "LPRalarm_270327",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T19:31:18+00:00",
+    "text": "Севастополь \nОпасность по МРШ со сбросами",
+    "type": "alert",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159358",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T19:31:28+00:00",
+    "text": "Севастополь \nОпасность по МРШ со сбросами",
+    "type": "alert",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270328",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T19:33:53+00:00",
+    "text": "ЛНР. Угроза атаки БПЛА. \nВ границах муниципальных округов: Станично-Луганский, Новоайдарский, Старобельский, Сватовский.\n\nРСЧС 22:31",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159359",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T19:34:05+00:00",
+    "text": "ЛНР. Угроза атаки БПЛА. \nВ границах муниципальных округов: Станично-Луганский, Новоайдарский, Старобельский, Сватовский.\n\nРСЧС 22:31",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270329",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T19:39:34+00:00",
+    "text": "Стельки\nВасильевский МО \nИ далее на юг \nВ направлении Ордынское\nФиксация БПЛА сохраняется \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270330_Красноперекопский",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T19:40:16+00:00",
+    "text": "Каланчак \nАрмянск\nКрасноперекопский район и близлежащие \nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": "Красноперекопский",
+    "region": null,
+    "lat": 57.5794386,
+    "lon": 39.8183464
+  },
+  {
+    "id": "kupolrussia_159360",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T19:40:18+00:00",
+    "text": "Стельки\nВасильевский МО \nИ далее на юг \nВ направлении Ордынское\nФиксация БПЛА сохраняется \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159361_Красноперекопский",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T19:40:25+00:00",
+    "text": "Каланчак \nАрмянск\nКрасноперекопский район и близлежащие \nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": "Красноперекопский",
+    "region": null,
+    "lat": 57.5794386,
+    "lon": 39.8183464
   }
 ]
