@@ -1,71 +1,5 @@
 [
   {
-    "id": "LPRalarm_269715",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T10:57:36+00:00",
-    "text": "ДКАД, Донецк, Макеевка и близлежащие \nОпасность по БПЛА сохраняется, ещё фиксации \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_269716",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T10:59:07+00:00",
-    "text": "Горловка и близлежащие \nОпасность по БПЛА и ФПВ повторно \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158800",
-    "channel": "kupolrussia",
-    "date": "2026-12-03T10:59:10+00:00",
-    "text": "ДКАД, Донецк, Макеевка и близлежащие \nОпасность по БПЛА сохраняется, ещё фиксации \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158801",
-    "channel": "kupolrussia",
-    "date": "2026-12-03T10:59:38+00:00",
-    "text": "Горловка и близлежащие \nОпасность по БПЛА и ФПВ повторно \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_269717_Окунёвка",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T11:00:00+00:00",
-    "text": "Окунёвка, Тарханкут, Оленевка и близлежащие с востока по морю множественные фиксации БПЛА",
-    "type": "drone",
-    "location_name": "Окунёвка",
-    "region": null,
-    "lat": 55.711296,
-    "lon": 64.681213
-  },
-  {
-    "id": "kupolrussia_158802_Окунёвка",
-    "channel": "kupolrussia",
-    "date": "2026-12-03T11:00:15+00:00",
-    "text": "Окунёвка, Тарханкут, Оленевка и близлежащие с востока по морю множественные фиксации БПЛА",
-    "type": "drone",
-    "location_name": "Окунёвка",
-    "region": null,
-    "lat": 55.711296,
-    "lon": 64.681213
-  },
-  {
     "id": "LPRalarm_269718_Раздольненский",
     "channel": "LPRalarm",
     "date": "2026-12-03T11:05:03+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Московская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270426",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T22:47:11+00:00",
+    "text": "Витино\nМолочное и близлежащие \nОпасность по БПЛА \nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159421",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T22:53:28+00:00",
+    "text": "Можайский МО\nМосковская область",
+    "type": "unknown",
+    "location_name": null,
+    "region": "Московская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270427",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T22:53:33+00:00",
+    "text": "Можайский МО\nМосковская область",
+    "type": "unknown",
+    "location_name": null,
+    "region": "Московская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159422",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T22:54:24+00:00",
+    "text": "❗️❗️❗️Дорогие друзья,  мы будем стараться расширить наши возможности, чтоб приносить больше пользы. На случай если кто то захочет угостить нас кофе мы оставим тут ссылку, чтоб реализовать такую возможность.\n\n‼️‼️Сказать спасибо‼️‼️\n\nhttps://pay.cloudtips.ru/p/991df385",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_112951",
+    "channel": "vrv_radar",
+    "date": "2026-12-04T23:00:29+00:00",
+    "text": "Список отдельных каналов оповещений по городам, существует риск блокировки основного канала, советуем подписаться на свой город:\n\nСписок в TG\nСписок в MAX",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270428",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T23:00:45+00:00",
+    "text": "Евпатория\nРеспублика Крым\nТревога по БПЛА сохраняется!",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
     "lat": null,
     "lon": null
   }
