@@ -1,93 +1,5 @@
 [
   {
-    "id": "vrv_radar_112580_Ульяновск",
-    "channel": "vrv_radar",
-    "date": "2026-12-02T23:06:58+00:00",
-    "text": "Ульяновск\nУльяновская область\nМеры безопасности",
-    "type": "alert",
-    "location_name": "Ульяновск",
-    "region": "Ульяновская область",
-    "lat": 54.3150278,
-    "lon": 48.403373
-  },
-  {
-    "id": "LPRalarm_269513_Белгородский",
-    "channel": "LPRalarm",
-    "date": "2026-12-02T23:07:40+00:00",
-    "text": "Белгородский район артобстрел",
-    "type": "shelling",
-    "location_name": "Белгородский",
-    "region": null,
-    "lat": 54.3750277,
-    "lon": 38.5167643
-  },
-  {
-    "id": "kupolrussia_158618_Белгородский",
-    "channel": "kupolrussia",
-    "date": "2026-12-02T23:07:50+00:00",
-    "text": "Белгородский район артобстрел",
-    "type": "shelling",
-    "location_name": "Белгородский",
-    "region": null,
-    "lat": 54.3750277,
-    "lon": 38.5167643
-  },
-  {
-    "id": "LPRalarm_269514",
-    "channel": "LPRalarm",
-    "date": "2026-12-02T23:12:50+00:00",
-    "text": "Фрунзе, Новофедоровка, \nСаки, Николаевка \nИ близлежащие \nОпасность по БПЛА с моря\nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158619",
-    "channel": "kupolrussia",
-    "date": "2026-12-02T23:13:01+00:00",
-    "text": "Фрунзе, Новофедоровка, \nСаки, Николаевка \nИ близлежащие \nОпасность по БПЛА с моря\nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_112581_Ульяновск",
-    "channel": "vrv_radar",
-    "date": "2026-12-02T23:13:19+00:00",
-    "text": "Ульяновск\nУльяновская область\nРабота ПВО по БПЛА",
-    "type": "drone",
-    "location_name": "Ульяновск",
-    "region": "Ульяновская область",
-    "lat": 54.3150278,
-    "lon": 48.403373
-  },
-  {
-    "id": "LPRalarm_269515",
-    "channel": "LPRalarm",
-    "date": "2026-12-02T23:15:45+00:00",
-    "text": "Осипенко, Бердянск и близлежащие тревога по БПЛА сохраняется\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_112582_Порецкий",
-    "channel": "vrv_radar",
-    "date": "2026-12-02T23:15:45+00:00",
-    "text": "Порецкий район\nРеспублика Чувашия\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Порецкий",
-    "region": "Республика Чувашия",
-    "lat": 55.1763758,
-    "lon": 46.3976877
-  },
-  {
     "id": "kupolrussia_158620",
     "channel": "kupolrussia",
     "date": "2026-12-02T23:15:57+00:00",
@@ -21996,6 +21908,94 @@
     "type": "unknown",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_112904",
+    "channel": "vrv_radar",
+    "date": "2026-12-04T05:10:21+00:00",
+    "text": "Калужская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Калужская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_112905",
+    "channel": "vrv_radar",
+    "date": "2026-12-04T05:10:24+00:00",
+    "text": "Воронежская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Воронежская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_112906",
+    "channel": "vrv_radar",
+    "date": "2026-12-04T05:10:30+00:00",
+    "text": "Нижегородская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Нижегородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270148",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T05:10:53+00:00",
+    "text": "Воронежская область\nОтбой опасности БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Воронежская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159198",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T05:11:03+00:00",
+    "text": "Воронежская область\nОтбой опасности БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Воронежская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_112907",
+    "channel": "vrv_radar",
+    "date": "2026-12-04T05:11:24+00:00",
+    "text": "Тамбовская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Тамбовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159199",
+    "channel": "kupolrussia",
+    "date": "2026-12-04T05:11:54+00:00",
+    "text": "Калужская область\nТамбовская область\n9 (ОТБОЙ >\n27 № / ОПАСНОСТИ ПО БПЛА\n’ д У 9’ Я’ Я’ в’ Я’ 7 7’ в’,",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Калужская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270149",
+    "channel": "LPRalarm",
+    "date": "2026-12-04T05:11:59+00:00",
+    "text": "Калужская область\nТамбовская область\n9 (ОТБОЙ >\n27 № / ОПАСНОСТИ ПО БПЛА\n’ д У 9’ Я’ Я’ в’ Я’ 7 7’ в’,",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Калужская область",
     "lat": null,
     "lon": null
   }
