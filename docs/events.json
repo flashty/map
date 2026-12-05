@@ -1,60 +1,5 @@
 [
   {
-    "id": "vrv_radar_112735_Знаменский",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T15:42:27+00:00",
-    "text": "Знаменский район\nОрловская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Знаменский",
-    "region": "Орловская область",
-    "lat": 52.9974809,
-    "lon": 36.066136
-  },
-  {
-    "id": "LPRalarm_269778",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T15:46:55+00:00",
-    "text": "Авдеевка, Донецк, Ясиноватая и близлежащие \nТревога по БПЛА повторно \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158863",
-    "channel": "kupolrussia",
-    "date": "2026-12-03T15:46:59+00:00",
-    "text": "Авдеевка, Донецк, Ясиноватая и близлежащие \nТревога по БПЛА повторно \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_269779",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T15:52:33+00:00",
-    "text": "Шебекино \nШебенский МО \nОпасность по БПЛА и ФПВ \nБелгородская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158864",
-    "channel": "kupolrussia",
-    "date": "2026-12-03T15:52:40+00:00",
-    "text": "Шебекино \nШебенский МО \nОпасность по БПЛА и ФПВ \nБелгородская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_269780",
     "channel": "LPRalarm",
     "date": "2026-12-03T15:53:21+00:00",
@@ -21998,5 +21943,60 @@
     "region": null,
     "lat": 50.6807961,
     "lon": 41.7588405
+  },
+  {
+    "id": "LPRalarm_270472",
+    "channel": "LPRalarm",
+    "date": "2026-12-05T06:18:35+00:00",
+    "text": "Мглин\nБрянской области \nОпасность по БПЛА и далее в направлении Брянска",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159453_Выгоничского",
+    "channel": "kupolrussia",
+    "date": "2026-12-05T06:18:37+00:00",
+    "text": "От Выгоничского района \nДалее Брянск\nСельцо\nБрянский район \nПовышенное внимание по реактивному БПЛА",
+    "type": "drone",
+    "location_name": "Выгоничского",
+    "region": null,
+    "lat": 53.1045124,
+    "lon": 34.062687
+  },
+  {
+    "id": "kupolrussia_159453_Брянский",
+    "channel": "kupolrussia",
+    "date": "2026-12-05T06:18:37+00:00",
+    "text": "От Выгоничского района \nДалее Брянск\nСельцо\nБрянский район \nПовышенное внимание по реактивному БПЛА",
+    "type": "drone",
+    "location_name": "Брянский",
+    "region": null,
+    "lat": 50.6807961,
+    "lon": 41.7588405
+  },
+  {
+    "id": "kupolrussia_159454",
+    "channel": "kupolrussia",
+    "date": "2026-12-05T06:18:46+00:00",
+    "text": "Мглин\nБрянской области \nОпасность по БПЛА и далее в направлении Брянска",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270473",
+    "channel": "LPRalarm",
+    "date": "2026-12-05T06:27:30+00:00",
+    "text": "А/ дорога \nТокмак - Мелитополь \nОпасность по БПЛА\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
   }
 ]
