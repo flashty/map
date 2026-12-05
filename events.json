@@ -1,38 +1,5 @@
 [
   {
-    "id": "vrv_radar_112737_Свердловский",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T17:17:03+00:00",
-    "text": "Свердловский район\nОрловская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Свердловский",
-    "region": "Орловская область",
-    "lat": 52.6765295,
-    "lon": 36.2815763
-  },
-  {
-    "id": "vrv_radar_112738_Знаменский",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T17:17:21+00:00",
-    "text": "Знаменский район\nОрловская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Знаменский",
-    "region": "Орловская область",
-    "lat": 52.9974809,
-    "lon": 36.066136
-  },
-  {
-    "id": "vrv_radar_112739",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T17:19:06+00:00",
-    "text": "Липецкая область\nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Липецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_269807",
     "channel": "LPRalarm",
     "date": "2026-12-03T17:20:57+00:00",
@@ -21998,5 +21965,38 @@
     "region": null,
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "LPRalarm_270497",
+    "channel": "LPRalarm",
+    "date": "2026-12-05T09:12:13+00:00",
+    "text": "Горловка и близлежащие \nТревога по БПЛА, в том числе и на электротяге \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159470",
+    "channel": "kupolrussia",
+    "date": "2026-12-05T09:12:49+00:00",
+    "text": "Горловка и близлежащие \nТревога по БПЛА, в том числе и на электротяге \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_112998_Рославльский",
+    "channel": "vrv_radar",
+    "date": "2026-12-05T09:15:54+00:00",
+    "text": "Рославльский район\nСмоленская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Рославльский",
+    "region": "Смоленская область",
+    "lat": 54.0413396,
+    "lon": 33.0399211
   }
 ]
