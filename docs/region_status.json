@@ -1,51 +1,21 @@
 {
-  "смоленск": {
-    "display_name": "Смоленская область",
-    "type": "drone",
-    "text": "Рославльский район\nСмоленская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-05T16:09:15+00:00",
-    "expires_at": "2026-12-05T17:09:15+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "курск": {
-    "display_name": "Курская область",
-    "type": "drone",
-    "text": "Халино\nКурск и близлежащие \nОпасность по БПЛА \nКурская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-05T16:13:15+00:00",
-    "expires_at": "2026-12-05T17:13:15+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "запорожск": {
-    "display_name": "Запорожской области",
+    "display_name": "Запорожская область",
     "type": "drone",
-    "text": "Мариуполь и близлежащие \nТревога по БПЛА \nИ далее на запад\nВ направлении \nЗапорожской области РФ \nОсобое внимание трассы!!!",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-05T16:44:23+00:00",
-    "expires_at": "2026-12-05T17:44:23+00:00",
+    "text": "Луначарское \nБердянский МО \nИ близлежащие \nТревога по БПЛА \nЗапорожская область РФ",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-05T17:15:30+00:00",
+    "expires_at": "2026-12-05T18:15:30+00:00",
     "count": null,
     "count_approx": false
   },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
-    "text": "Рохманово и близлежащие \nТревога по БПЛА \nИ далее в направлении \nСеверо-Восток \nБрянская область",
+    "text": "Унеча\nМглин \nКлетня \nИ близлежащие \nТревога по БПЛА \nБрянская область",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-05T16:50:06+00:00",
-    "expires_at": "2026-12-05T17:50:06+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "тверск": {
-    "display_name": "Тверская область",
-    "type": "drone",
-    "text": "Зубцовский район\nТверская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-05T16:08:21+00:00",
-    "expires_at": "2026-12-05T17:08:21+00:00",
+    "updated_at": "2026-12-05T17:13:09+00:00",
+    "expires_at": "2026-12-05T18:13:09+00:00",
     "count": null,
     "count_approx": false
   },
@@ -59,16 +29,6 @@
     "count": null,
     "count_approx": false
   },
-  "калужск": {
-    "display_name": "Калужская область",
-    "type": "drone",
-    "text": "Калужская область \nЕщё фиксации БПЛА \nПринять меры безопасности",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-05T16:12:26+00:00",
-    "expires_at": "2026-12-05T17:12:26+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "ярославск": {
     "display_name": "Ярославская область",
     "type": "drone",
@@ -76,16 +36,6 @@
     "channel": "radar_plus_bpla",
     "updated_at": "2026-12-05T16:23:32+00:00",
     "expires_at": "2026-12-05T17:23:32+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "тульск": {
-    "display_name": "Тульская область",
-    "type": "drone",
-    "text": "Алексин\nТульская область \nТревога по БПЛА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-05T16:07:14+00:00",
-    "expires_at": "2026-12-05T17:07:14+00:00",
     "count": null,
     "count_approx": false
   },
