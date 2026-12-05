@@ -10,12 +10,12 @@
     "count_approx": false
   },
   "брянск": {
-    "display_name": "Брянская область",
+    "display_name": "Брянской области",
     "type": "drone",
-    "text": "Брянская область \nОпасность по БПЛА сохраняется",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-05T04:25:42+00:00",
-    "expires_at": "2026-12-05T05:25:42+00:00",
+    "text": "Клетня и близлежащие \nБрянской области \nТревога по БПЛА сохраняется",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-05T04:38:34+00:00",
+    "expires_at": "2026-12-05T05:38:34+00:00",
     "count": null,
     "count_approx": false
   },
@@ -36,6 +36,26 @@
     "channel": "vrv_radar",
     "updated_at": "2026-12-05T04:29:34+00:00",
     "expires_at": "2026-12-05T05:29:34+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "курск": {
+    "display_name": "Курская область",
+    "type": "missile",
+    "text": "Курская область и близлежащие \nАвиационно ракетно бомбовая опасность",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-05T04:32:54+00:00",
+    "expires_at": "2026-12-05T05:32:54+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "ЛНР. Угроза атаки БПЛА. \nВ границах муниципальных округов: Краснодонский, Лутугинский, Славяносербский, и городов Луганск, Брянка, Кировск, Стаханов, Первомайск",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-05T04:42:26+00:00",
+    "expires_at": "2026-12-05T05:42:26+00:00",
     "count": null,
     "count_approx": false
   }
