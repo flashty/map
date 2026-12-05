@@ -75,6 +75,156 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-05T11:18:03+00:00",
+        "last_updated": "2026-12-05T11:53:56+00:00",
+        "path_labels": [
+          "Клетня",
+          "Сеща (Брянская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            33.215599,
+            53.385601
+          ],
+          [
+            33.335701,
+            53.732101
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-05T11:18:03+00:00",
+        "last_updated": "2026-12-05T11:53:56+00:00",
+        "path_labels": [
+          "Почеп",
+          "Сельцо (Брянская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            33.4544207,
+            52.9287784
+          ],
+          [
+            34.1065866,
+            53.3709842
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-05T11:18:03+00:00",
+        "last_updated": "2026-12-05T11:53:56+00:00",
+        "path_labels": [
+          "Выгоничи",
+          "Жирятино (Брянская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.0683,
+            53.0978
+          ],
+          [
+            33.724644,
+            53.22504
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-05T11:18:03+00:00",
+        "last_updated": "2026-12-05T11:53:56+00:00",
+        "path_labels": [
+          "Сельцо",
+          "Жуковка (Брянская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.1065866,
+            53.3709842
+          ],
+          [
+            33.7320863,
+            53.5329608
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-05T11:18:03+00:00",
+        "last_updated": "2026-12-05T11:53:56+00:00",
+        "path_labels": [
+          "Брянск",
+          "Ржаница (Брянская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.3668288,
+            53.2423778
+          ],
+          [
+            33.915012,
+            53.430862
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-05T11:47:42+00:00",
+        "last_updated": "2026-12-05T11:47:42+00:00",
+        "path_labels": [
+          "Белгородская область",
+          "Курскую область"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.54641255419135,
+            50.672051273603756
+          ],
+          [
+            36.12588265476281,
+            51.70340320764268
+          ]
+        ]
+      }
     }
   ]
 }
