@@ -1,38 +1,5 @@
 [
   {
-    "id": "LPRalarm_269753",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T13:18:24+00:00",
-    "text": "Север\nРеспублика Крым \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158838",
-    "channel": "kupolrussia",
-    "date": "2026-12-03T13:18:34+00:00",
-    "text": "Север\nРеспублика Крым \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_269754",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T13:27:16+00:00",
-    "text": "ЛДНР \nЗапорожская область РФ \nАвиационная ракетно бомбовая опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_158839",
     "channel": "kupolrussia",
     "date": "2026-12-03T13:27:17+00:00",
@@ -21996,6 +21963,39 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270442",
+    "channel": "LPRalarm",
+    "date": "2026-12-05T03:16:18+00:00",
+    "text": "Клетня и близлежащие\nТревога по БПЛА \nБрянская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159433",
+    "channel": "kupolrussia",
+    "date": "2026-12-05T03:16:26+00:00",
+    "text": "Клетня и близлежащие\nТревога по БПЛА \nБрянская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_97725",
+    "channel": "locatorru",
+    "date": "2026-12-05T03:18:24+00:00",
+    "text": "Новокемский, Вашкинский район, Вологодская область - пролёты БПЛА от 15 БПЛА на север. \n\nАрхангельская область, Республика Карелия, Мурманская область - внимание по БПЛА с данного направления. \n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Вологодская область",
     "lat": null,
     "lon": null
   }
