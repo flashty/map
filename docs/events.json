@@ -1,71 +1,5 @@
 [
   {
-    "id": "LPRalarm_269732",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T11:43:39+00:00",
-    "text": "ДКАД, Донецк, Макеевка и близлежащие \nОпасность по БПЛА, в том числе и по БПЛА Хорнет сохраняется, ещё фиксации \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158817",
-    "channel": "kupolrussia",
-    "date": "2026-12-03T11:43:55+00:00",
-    "text": "ДКАД, Донецк, Макеевка и близлежащие \nОпасность по БПЛА, в том числе и по БПЛА Хорнет сохраняется, ещё фиксации \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_112725_Хотынецкий",
-    "channel": "vrv_radar",
-    "date": "2026-12-03T11:46:14+00:00",
-    "text": "Хотынецкий район\nОрловская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Хотынецкий",
-    "region": "Орловская область",
-    "lat": 53.1360589,
-    "lon": 35.3773008
-  },
-  {
-    "id": "LPRalarm_269733",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T11:48:06+00:00",
-    "text": "Новокиевка и далее в направлении Каланчак \nХерсонская область РФ \nопасность по БПЛА Хорнет",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158818",
-    "channel": "kupolrussia",
-    "date": "2026-12-03T11:48:15+00:00",
-    "text": "Новокиевка и далее в направлении Каланчак \nХерсонская область РФ \nопасность по БПЛА Хорнет",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_269734",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T11:53:40+00:00",
-    "text": "Задорное и близлежащие \nКировский район \nРеспублика Крым \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_158819",
     "channel": "kupolrussia",
     "date": "2026-12-03T11:53:51+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Вологодская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_97717",
+    "channel": "locatorru",
+    "date": "2026-12-05T00:35:03+00:00",
+    "text": "Вологодская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Вологодская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_112957",
+    "channel": "vrv_radar",
+    "date": "2026-12-05T00:35:56+00:00",
+    "text": "Ставропольский край \nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Ставропольский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_97718_Ржевский",
+    "channel": "locatorru",
+    "date": "2026-12-05T00:36:23+00:00",
+    "text": "Варатово, Ржевский район, Тверская область - пролёты БПЛА на север. От 6.\n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": "Ржевский",
+    "region": "Тверская область",
+    "lat": 56.2185525,
+    "lon": 34.2626974
+  },
+  {
+    "id": "locatorru_97718_Варатово",
+    "channel": "locatorru",
+    "date": "2026-12-05T00:36:23+00:00",
+    "text": "Варатово, Ржевский район, Тверская область - пролёты БПЛА на север. От 6.\n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": "Варатово",
+    "region": "Тверская область",
+    "lat": 56.51718,
+    "lon": 34.0523525
+  },
+  {
+    "id": "radarrussiia_104084",
+    "channel": "radarrussiia",
+    "date": "2026-12-05T00:36:48+00:00",
+    "text": "Ставропольский край \nВологодская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "type": "drone",
+    "location_name": null,
+    "region": "Ставропольский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "radar_plus_bpla_16413",
+    "channel": "radar_plus_bpla",
+    "date": "2026-12-05T00:39:08+00:00",
+    "text": "Ставропольский край \nВологодская область\nОпасность по БПЛА\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "type": "drone",
+    "location_name": null,
+    "region": "Ставропольский край",
     "lat": null,
     "lon": null
   }
