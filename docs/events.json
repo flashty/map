@@ -1,38 +1,5 @@
 [
   {
-    "id": "kupolrussia_158815",
-    "channel": "kupolrussia",
-    "date": "2026-12-03T11:34:55+00:00",
-    "text": "трасса Новороссия \nтрасса Р - 280\nопасность по БПЛА \nпринять меры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_158816",
-    "channel": "kupolrussia",
-    "date": "2026-12-03T11:38:42+00:00",
-    "text": "Калужская область\nТульская область \nотбой опасности по реактивным БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Калужская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_269731",
-    "channel": "LPRalarm",
-    "date": "2026-12-03T11:39:06+00:00",
-    "text": "Калужская область\nТульская область \nотбой опасности по реактивным БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Калужская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_269732",
     "channel": "LPRalarm",
     "date": "2026-12-03T11:43:39+00:00",
@@ -21996,6 +21963,39 @@
     "type": "drone",
     "location_name": null,
     "region": "Ярославская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_270439",
+    "channel": "LPRalarm",
+    "date": "2026-12-05T00:18:28+00:00",
+    "text": "Мелитополь и близлежащие\nТревога по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_159430",
+    "channel": "kupolrussia",
+    "date": "2026-12-05T00:18:35+00:00",
+    "text": "Мелитополь и близлежащие\nТревога по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_112956",
+    "channel": "vrv_radar",
+    "date": "2026-12-05T00:30:22+00:00",
+    "text": "Вологодская область\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Вологодская область",
     "lat": null,
     "lon": null
   }
