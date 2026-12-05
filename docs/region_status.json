@@ -29,23 +29,13 @@
     "count": null,
     "count_approx": false
   },
-  "луганск": {
-    "display_name": "Луганская область",
-    "type": "drone",
-    "text": "Старобельск и близлежащие \nОпасность по БПЛА \nЛНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-05T15:53:18+00:00",
-    "expires_at": "2026-12-05T16:53:18+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
     "text": "Рохманово и близлежащие \nТревога по БПЛА \nИ далее в направлении \nСеверо-Восток \nБрянская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-05T16:45:11+00:00",
-    "expires_at": "2026-12-05T17:45:11+00:00",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-05T16:50:06+00:00",
+    "expires_at": "2026-12-05T17:50:06+00:00",
     "count": null,
     "count_approx": false
   },
@@ -89,16 +79,6 @@
     "count": null,
     "count_approx": false
   },
-  "рязанск": {
-    "display_name": "Рязанская область",
-    "type": "drone",
-    "text": "Рязанская область\nОпасность по БПЛА\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2026-12-05T15:55:58+00:00",
-    "expires_at": "2026-12-05T16:55:58+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "тульск": {
     "display_name": "Тульская область",
     "type": "drone",
@@ -116,6 +96,26 @@
     "channel": "vrv_radar",
     "updated_at": "2026-12-05T16:23:42+00:00",
     "expires_at": "2026-12-05T17:23:42+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "ивановск": {
+    "display_name": "Ивановская область",
+    "type": "drone",
+    "text": "Ивановская область \nВладимирская область \nОпасность по БПЛА\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "channel": "radar_plus_bpla",
+    "updated_at": "2026-12-05T16:56:59+00:00",
+    "expires_at": "2026-12-05T17:56:59+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "владимирск": {
+    "display_name": "Владимирская область",
+    "type": "drone",
+    "text": "Ивановская область \nВладимирская область \nОпасность по БПЛА\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "channel": "radar_plus_bpla",
+    "updated_at": "2026-12-05T16:56:59+00:00",
+    "expires_at": "2026-12-05T17:56:59+00:00",
     "count": null,
     "count_approx": false
   }
