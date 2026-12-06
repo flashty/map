@@ -1,16 +1,5 @@
 [
   {
-    "id": "vrv_radar_112922",
-    "channel": "vrv_radar",
-    "date": "2026-12-04T12:31:21+00:00",
-    "text": "Орловская область\nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Орловская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_270253",
     "channel": "LPRalarm",
     "date": "2026-12-04T12:33:36+00:00",
@@ -21998,5 +21987,16 @@
     "region": null,
     "lat": 55.7020859,
     "lon": 49.1449216
+  },
+  {
+    "id": "locatorru_97840",
+    "channel": "locatorru",
+    "date": "2026-12-06T00:34:27+00:00",
+    "text": "Массовость БПЛА снизилась над регионами, пока единичные группы или единицы.\n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
   }
 ]
