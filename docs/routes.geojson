@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-06T14:13:30+00:00",
+        "last_updated": "2026-12-06T14:26:53+00:00",
+        "path_labels": [
+          "Корочанский (Белгородская область)",
+          "Большетроицкое (Белгородская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.1914961,
+            50.8026787
+          ],
+          [
+            37.290577,
+            50.542103
+          ]
+        ]
+      }
+    }
+  ]
 }
