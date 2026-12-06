@@ -1,27 +1,5 @@
 [
   {
-    "id": "kupolrussia_159299",
-    "channel": "kupolrussia",
-    "date": "2026-12-04T12:33:37+00:00",
-    "text": "Курская область,\nБелгородская область, Харьковская область РФ \n\nАвиационная ракетная бомбовая тревога. От Черкассы самолёты противника в направлении",
-    "type": "missile",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_270254",
-    "channel": "LPRalarm",
-    "date": "2026-12-04T12:35:04+00:00",
-    "text": "Орловская область опасность по БПЛА (РСЧС)",
-    "type": "drone",
-    "location_name": null,
-    "region": "Орловская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_159300",
     "channel": "kupolrussia",
     "date": "2026-12-04T12:35:14+00:00",
@@ -21998,5 +21976,27 @@
     "region": "Московская область",
     "lat": 55.9145993,
     "lon": 36.8595482
+  },
+  {
+    "id": "vrv_radar_113326",
+    "channel": "vrv_radar",
+    "date": "2026-12-06T01:01:38+00:00",
+    "text": "Список отдельных каналов оповещений по городам, существует риск блокировки основного канала, советуем подписаться на свой город:\n\nСписок в TG\nСписок в MAX",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_113327",
+    "channel": "vrv_radar",
+    "date": "2026-12-06T01:08:44+00:00",
+    "text": "Тверская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Тверская область",
+    "lat": null,
+    "lon": null
   }
 ]
