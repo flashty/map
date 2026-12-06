@@ -19,26 +19,6 @@
     "count": null,
     "count_approx": false
   },
-  "рязанск": {
-    "display_name": "Рязанская область",
-    "type": "drone",
-    "text": "Клепиковский район\nКасимовский район\nРязанская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-05T22:50:42+00:00",
-    "expires_at": "2026-12-05T23:50:42+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "тульск": {
-    "display_name": "Тульская область",
-    "type": "drone",
-    "text": "Алексин\nДубенский район\nТульская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-05T22:50:42+00:00",
-    "expires_at": "2026-12-05T23:50:42+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
@@ -69,33 +49,13 @@
     "count": null,
     "count_approx": false
   },
-  "калужск": {
-    "display_name": "Калужская область",
-    "type": "drone",
-    "text": "Ферзиковский район\nКалужская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-05T22:50:42+00:00",
-    "expires_at": "2026-12-05T23:50:42+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "тверск": {
-    "display_name": "Тверской области",
-    "type": "drone",
-    "text": "В направлении Бурашево, Тверской области фиксации БПЛА, возможно подвернут на Редкино. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-05T23:43:04+00:00",
-    "expires_at": "2026-12-06T00:43:04+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "нижегородск": {
-    "display_name": "Нижегородская область",
-    "type": "drone",
-    "text": "Нижегородская область\nСЕР (ВНИМАНИЕ\n3 ОБЪЯВЛЕН а\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’ ОПАСНОСТИ\n_@ ПО БПЛА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-05T23:19:54+00:00",
-    "expires_at": "2026-12-06T00:19:54+00:00",
+    "display_name": "Тверская область",
+    "type": "alert",
+    "text": "Редкино\nТверская область\nМеры безопасности!\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-05T23:57:32+00:00",
+    "expires_at": "2026-12-06T00:57:32+00:00",
     "count": null,
     "count_approx": false
   },
@@ -132,10 +92,20 @@
   "ивановск": {
     "display_name": "Ивановская область",
     "type": "drone",
-    "text": "От Ковров, Владимирской области группа БПЛА в направлении Шуя, Ивановская область. \n\n📡Локатор России - @locatorru",
+    "text": "БПЛА от Савино, Ивановская область в сторону Шуя.\n\n📡Локатор России - @locatorru",
     "channel": "locatorru",
-    "updated_at": "2026-12-05T23:45:50+00:00",
-    "expires_at": "2026-12-06T00:45:50+00:00",
+    "updated_at": "2026-12-05T23:54:18+00:00",
+    "expires_at": "2026-12-06T00:54:18+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "нижегородск": {
+    "display_name": "Нижегородская область",
+    "type": "drone",
+    "text": "Дзержинск, Нижегородская область - ещё БПЛА от Желнино.\n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-05T23:57:22+00:00",
+    "expires_at": "2026-12-06T00:57:22+00:00",
     "count": null,
     "count_approx": false
   }
