@@ -1,27 +1,5 @@
 [
   {
-    "id": "LPRalarm_270271_Джанкойский",
-    "channel": "LPRalarm",
-    "date": "2026-12-04T14:35:01+00:00",
-    "text": "Джанкойский район \nДжанкой и близлежащие \nТревога по БПЛА сохраняется \nПринять меры безопасности",
-    "type": "drone",
-    "location_name": "Джанкойский",
-    "region": null,
-    "lat": 55.5394245,
-    "lon": 37.5744389
-  },
-  {
-    "id": "LPRalarm_270272",
-    "channel": "LPRalarm",
-    "date": "2026-12-04T14:38:16+00:00",
-    "text": "Октябрьское \nАмурское \nГвардейское и близлежащие \nОпасность по БПЛА \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_270273",
     "channel": "LPRalarm",
     "date": "2026-12-04T14:40:25+00:00",
@@ -21996,6 +21974,28 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Калужская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_113341",
+    "channel": "vrv_radar",
+    "date": "2026-12-06T04:45:58+00:00",
+    "text": "Московская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Московская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_113342",
+    "channel": "vrv_radar",
+    "date": "2026-12-06T04:47:18+00:00",
+    "text": "Отбой опасности и внимания по БПЛА по ранее объявленным регионам\nСпасибо ПВО 🤍",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
