@@ -11,11 +11,11 @@
   },
   "донецк": {
     "display_name": "Донецкая область",
-    "type": "missile",
-    "text": "Новая Полтавка ДНР ракетная опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-06T07:04:45+00:00",
-    "expires_at": "2026-12-06T08:04:45+00:00",
+    "type": "drone",
+    "text": "Очеретино и близлежащие \nОпасность по БПЛА Хорнет \nДНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-06T07:19:03+00:00",
+    "expires_at": "2026-12-06T08:19:03+00:00",
     "count": null,
     "count_approx": false
   },
@@ -26,16 +26,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-06T06:37:36+00:00",
     "expires_at": "2026-12-06T07:37:36+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "белгородск": {
-    "display_name": "Белгородская область",
-    "type": "drone",
-    "text": "Майский на Белгород БПЛА \n\nСтрелецкое БПЛА ищет цели\n\nКороча и ШБК БПЛА \n\nБелгородская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-06T07:05:04+00:00",
-    "expires_at": "2026-12-06T08:05:04+00:00",
     "count": null,
     "count_approx": false
   },
@@ -56,6 +46,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-06T07:08:11+00:00",
     "expires_at": "2026-12-06T08:08:11+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "missile",
+    "text": "Херсонская область РФ авиационная ракетная бомбовая тревога. Возможны также пуски крылатых ракет.\n\nВ направлении Каховка, Новая Каховка и близлежащие и далее в тыл",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-06T07:19:52+00:00",
+    "expires_at": "2026-12-06T08:19:52+00:00",
     "count": null,
     "count_approx": false
   }
