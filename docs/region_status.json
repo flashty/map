@@ -1,24 +1,4 @@
 {
-  "запорожск": {
-    "display_name": "Запорожская область",
-    "type": "drone",
-    "text": "Луначарское \nЛуначарское кольцо \nОсипенко \nИ далее в направлении \nБердянск \nТревога по БПЛА \nЗапорожская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-07T21:09:53+00:00",
-    "expires_at": "2026-12-07T22:09:53+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "воронежск": {
-    "display_name": "Воронежская область",
-    "type": "drone",
-    "text": "Калач\nВоробьева \nИ близлежащие \nТревога по БПЛА \nВоронежская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-07T21:14:26+00:00",
-    "expires_at": "2026-12-07T22:14:26+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "ростовск": {
     "display_name": "Ростовская область",
     "type": "drone",
@@ -99,16 +79,6 @@
     "count": null,
     "count_approx": false
   },
-  "адыгея": {
-    "display_name": "Республика Адыгея",
-    "type": "drone",
-    "text": "Краснодарский край\nРеспублика Адыгея\nОпасность по БПЛА\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2026-12-07T21:07:03+00:00",
-    "expires_at": "2026-12-07T22:07:03+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "липецк": {
     "display_name": "Липецкая область",
     "type": "drone",
@@ -122,10 +92,10 @@
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
-    "text": "Мирный \nШтормовое \nИ близлежащие \nОпасность по БПЛА \nРеспублика Крым",
+    "text": "Витино \nЗаозёрное \nЕвпатория \nИ близлежащие населенные пункты \nТревога по БПЛА с моря \nРеспублика Крым",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-07T21:54:55+00:00",
-    "expires_at": "2026-12-07T22:54:55+00:00",
+    "updated_at": "2026-12-07T22:05:13+00:00",
+    "expires_at": "2026-12-07T23:05:13+00:00",
     "count": null,
     "count_approx": false
   },
@@ -166,6 +136,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-07T21:58:28+00:00",
     "expires_at": "2026-12-07T22:58:28+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Луганск \nСтаница Луганская \nИ близлежащие \nТревога по БПЛА на электротяге \nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-07T22:02:48+00:00",
+    "expires_at": "2026-12-07T23:02:48+00:00",
     "count": null,
     "count_approx": false
   }
