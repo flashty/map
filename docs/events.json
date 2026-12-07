@@ -1,38 +1,5 @@
 [
   {
-    "id": "kupolrussia_159646",
-    "channel": "kupolrussia",
-    "date": "2026-12-05T18:39:32+00:00",
-    "text": "Верхнеторецкое, Пантелеймоновка, Криничная, Макеевка, Харцызск, Зугрэс и близлежащие \nТревога по БПЛА \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_113123_Одинцово",
-    "channel": "vrv_radar",
-    "date": "2026-12-05T18:40:23+00:00",
-    "text": "ГО Одинцово\nМосковская область\nЕщё фиксация БПЛА",
-    "type": "drone",
-    "location_name": "Одинцово",
-    "region": "Московская область",
-    "lat": 55.678223,
-    "lon": 37.2668096
-  },
-  {
-    "id": "LPRalarm_270688_Сураж",
-    "channel": "LPRalarm",
-    "date": "2026-12-05T18:40:41+00:00",
-    "text": "Сураж, Клетня \nИ далее в тыл \nТревога по БПЛА сохраняется \nБрянская область",
-    "type": "drone",
-    "location_name": "Сураж",
-    "region": "Брянская область",
-    "lat": 53.0131501,
-    "lon": 32.3931633
-  },
-  {
     "id": "kupolrussia_159647_Сураж",
     "channel": "kupolrussia",
     "date": "2026-12-05T18:41:02+00:00",
@@ -21996,6 +21963,39 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Воронежская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_113471_Неверкинский",
+    "channel": "vrv_radar",
+    "date": "2026-12-07T02:01:34+00:00",
+    "text": "Неверкинский район\nПензенская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Неверкинский",
+    "region": "Пензенская область",
+    "lat": 52.7787253,
+    "lon": 46.690152
+  },
+  {
+    "id": "LPRalarm_271246",
+    "channel": "LPRalarm",
+    "date": "2026-12-07T02:08:15+00:00",
+    "text": "Трасса\nМелитополь - Новоалексеевка из района Акимовка \nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_160150",
+    "channel": "kupolrussia",
+    "date": "2026-12-07T02:08:24+00:00",
+    "text": "Трасса\nМелитополь - Новоалексеевка из района Акимовка \nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
