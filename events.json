@@ -1,93 +1,5 @@
 [
   {
-    "id": "locatorru_97822_Тверь",
-    "channel": "locatorru",
-    "date": "2026-12-05T22:54:55+00:00",
-    "text": "г.Тверь, опасность по БПЛА с запада. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Тверь",
-    "region": null,
-    "lat": 56.858675,
-    "lon": 35.9208284
-  },
-  {
-    "id": "vrv_radar_113306",
-    "channel": "vrv_radar",
-    "date": "2026-12-05T23:00:14+00:00",
-    "text": "Список отдельных каналов оповещений по городам, существует риск блокировки основного канала, советуем подписаться на свой город:\n\nСписок в TG\nСписок в MAX",
-    "type": "unknown",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_113307_Редкино",
-    "channel": "vrv_radar",
-    "date": "2026-12-05T23:00:30+00:00",
-    "text": "Редкино\nТверская область\nСбитие БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": "Редкино",
-    "region": "Тверская область",
-    "lat": 56.645784,
-    "lon": 36.2909911
-  },
-  {
-    "id": "kupolrussia_159735",
-    "channel": "kupolrussia",
-    "date": "2026-12-05T23:01:24+00:00",
-    "text": "Смоленская область\nПовторно\nСЕР (ВНИМАНИЕ\n3 ОБЪЯВЛЕН а\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’ ОПАСНОСТИ\n_@ ПО БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Смоленская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_270789",
-    "channel": "LPRalarm",
-    "date": "2026-12-05T23:01:27+00:00",
-    "text": "Смоленская область\nПовторно\nСЕР (ВНИМАНИЕ\n3 ОБЪЯВЛЕН а\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’ ОПАСНОСТИ\n_@ ПО БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Смоленская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_113308_Редкино",
-    "channel": "vrv_radar",
-    "date": "2026-12-05T23:02:24+00:00",
-    "text": "Редкино\nТверская область\nБольшое количество фиксаций в вашем направлении\nМеры безопасности!!!\n\nКарта опасностей - radar-vrv.ru",
-    "type": "alert",
-    "location_name": "Редкино",
-    "region": "Тверская область",
-    "lat": 56.645784,
-    "lon": 36.2909911
-  },
-  {
-    "id": "LPRalarm_270790",
-    "channel": "LPRalarm",
-    "date": "2026-12-05T23:03:02+00:00",
-    "text": "Запорожская область РФ, тревога по БПЛА\nМеры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_159736",
-    "channel": "kupolrussia",
-    "date": "2026-12-05T23:03:06+00:00",
-    "text": "Запорожская область РФ, тревога по БПЛА\nМеры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "vrv_radar_113309_Кулебаки",
     "channel": "vrv_radar",
     "date": "2026-12-05T23:04:48+00:00",
@@ -21996,6 +21908,94 @@
     "type": "unknown",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_271421",
+    "channel": "LPRalarm",
+    "date": "2026-12-07T18:16:44+00:00",
+    "text": "Скадовск и близлежащие опасность по БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_160314",
+    "channel": "kupolrussia",
+    "date": "2026-12-07T18:17:01+00:00",
+    "text": "Скадовск и близлежащие\nопасность по БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_271422",
+    "channel": "LPRalarm",
+    "date": "2026-12-07T18:26:44+00:00",
+    "text": "Каланчак и близлежащие \nОпасность по БПЛА Хорнет \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_160315",
+    "channel": "kupolrussia",
+    "date": "2026-12-07T18:26:52+00:00",
+    "text": "Каланчак и близлежащие \nОпасность по БПЛА Хорнет \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_271423",
+    "channel": "LPRalarm",
+    "date": "2026-12-07T18:28:54+00:00",
+    "text": "Богатырь, Курахово группа БПЛА на юг, ю-в \n\nДонецк, Еленовка, Докучаевск, Угледар, Волноваха и близлежащие \nОпасность по БПЛА \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_160316",
+    "channel": "kupolrussia",
+    "date": "2026-12-07T18:29:14+00:00",
+    "text": "Богатырь, Курахово группа БПЛА на юг, ю-в \n\nДонецк, Еленовка, Докучаевск, Угледар, Волноваха и близлежащие \nОпасность по БПЛА \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_271424",
+    "channel": "LPRalarm",
+    "date": "2026-12-07T18:30:29+00:00",
+    "text": "Трасса Приазовское - Приморск от восточнее Приазовское опасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_160317",
+    "channel": "kupolrussia",
+    "date": "2026-12-07T18:30:46+00:00",
+    "text": "Трасса Приазовское - Приморск от восточнее Приазовское\nопасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
     "lat": null,
     "lon": null
   }
