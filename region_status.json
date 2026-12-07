@@ -19,33 +19,13 @@
     "count": null,
     "count_approx": false
   },
-  "пермск": {
-    "display_name": "Пермский край",
-    "type": "drone",
-    "text": "Октябрьский район\nПермский край\nФиксация БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "channel": "radarrussiia",
-    "updated_at": "2026-12-07T06:02:42+00:00",
-    "expires_at": "2026-12-07T07:02:42+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "самарск": {
-    "display_name": "Самарская область",
-    "type": "drone",
-    "text": "Алексеевка, Борский район, Самарская область - ещё БПЛА в сторону Бузулук, Оренбургской области. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-07T06:11:33+00:00",
-    "expires_at": "2026-12-07T07:11:33+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "башкортост": {
-    "display_name": "Республики Башкортостан",
-    "type": "drone",
-    "text": "Артемьевка, Абдулинский район, Оренбургская область - пролёт 5  БПЛА в сторону Республики Башкортостан, скорее всего на Стерлитамак, Салават.\n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-07T06:38:33+00:00",
-    "expires_at": "2026-12-07T07:38:33+00:00",
+    "display_name": "Республика Башкортостан",
+    "type": "alert",
+    "text": "Уфа\nРеспублика Башкортостан\nМеры безопасности!",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-07T07:03:21+00:00",
+    "expires_at": "2026-12-07T08:03:21+00:00",
     "count": null,
     "count_approx": false
   },
@@ -59,16 +39,6 @@
     "count": null,
     "count_approx": false
   },
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "drone",
-    "text": "Новоазовск ДНР и близлежащие \nА/дороги \nОпасность по БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-07T06:14:20+00:00",
-    "expires_at": "2026-12-07T07:14:20+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "белгородск": {
     "display_name": "Белгородская область",
     "type": "drone",
@@ -76,6 +46,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-07T06:41:21+00:00",
     "expires_at": "2026-12-07T07:41:21+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "челябинск": {
+    "display_name": "Челябинская область",
+    "type": "drone",
+    "text": "Челябинская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-07T07:05:03+00:00",
+    "expires_at": "2026-12-07T08:05:03+00:00",
     "count": null,
     "count_approx": false
   }
