@@ -9,23 +9,33 @@
     "count": null,
     "count_approx": false
   },
-  "луганск": {
-    "display_name": "Луганская область",
-    "type": "drone",
-    "text": "Старобельск и близлежащие\nТревога по БПЛА\nЛНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-07T14:39:51+00:00",
-    "expires_at": "2026-12-07T15:39:51+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Авдеевка, Ясиноватая, Донецк и близлежащие \nОпасность по БПЛА и ФПВ повторно, ещё фиксации \nДНР\n\nОсобое внимание на дорогах!",
+    "text": "Макеевка, Харцызск и близлежащие \nОпасность по БПЛА \nДНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-07T15:32:51+00:00",
+    "expires_at": "2026-12-07T16:32:51+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Чаплинка и близлежащие \nХерсонская область РФ \nОпасность по БПЛА",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-07T15:19:45+00:00",
-    "expires_at": "2026-12-07T16:19:45+00:00",
+    "updated_at": "2026-12-07T15:33:57+00:00",
+    "expires_at": "2026-12-07T16:33:57+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "крым": {
+    "display_name": "Республика Крым",
+    "type": "drone",
+    "text": "Раздольненский район \nЧерноморский район \nВнимание по БПЛА с моря\nРеспублика Крым",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-07T15:44:23+00:00",
+    "expires_at": "2026-12-07T16:44:23+00:00",
     "count": null,
     "count_approx": false
   }
