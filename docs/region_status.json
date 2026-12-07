@@ -1,14 +1,4 @@
 {
-  "херсонск": {
-    "display_name": "Херсонская область",
-    "type": "drone",
-    "text": "От перекресток Корчма в направлении Каланчак фиксация БПЛА Хорнет \nХерсонская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-07T10:40:56+00:00",
-    "expires_at": "2026-12-07T11:40:56+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
@@ -19,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "drone",
-    "text": "Горловка, Карло, Енакиево и близлежащие \nОпасность по БПЛА сохраняется \nДНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-07T10:45:00+00:00",
-    "expires_at": "2026-12-07T11:45:00+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "тюменск": {
     "display_name": "Тюменская область",
     "type": "alert",
@@ -36,6 +16,16 @@
     "channel": "radarrussiia",
     "updated_at": "2026-12-07T11:19:40+00:00",
     "expires_at": "2026-12-07T12:19:40+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "запорожск": {
+    "display_name": "Запорожская область",
+    "type": "drone",
+    "text": "Мелитополь \nМелитопольский район \nОпасность по ударным БПЛА \nОсобое внимание трасса \nЗапорожская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-07T11:40:43+00:00",
+    "expires_at": "2026-12-07T12:40:43+00:00",
     "count": null,
     "count_approx": false
   }
