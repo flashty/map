@@ -1,71 +1,5 @@
 [
   {
-    "id": "vrv_radar_113112_Вяземский",
-    "channel": "vrv_radar",
-    "date": "2026-12-05T18:18:51+00:00",
-    "text": "Вяземский район\nСмоленская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Вяземский",
-    "region": "Смоленская область",
-    "lat": 55.23521,
-    "lon": 34.171403
-  },
-  {
-    "id": "LPRalarm_270673_Суражский",
-    "channel": "LPRalarm",
-    "date": "2026-12-05T18:19:25+00:00",
-    "text": "Сураж \nСуражский район \nИ близлежащие \nТревога по БПЛА \nБрянская область",
-    "type": "drone",
-    "location_name": "Суражский",
-    "region": "Брянская область",
-    "lat": 53.1022036,
-    "lon": 32.418926
-  },
-  {
-    "id": "LPRalarm_270674",
-    "channel": "LPRalarm",
-    "date": "2026-12-05T18:19:26+00:00",
-    "text": "Бердянск и близлежащие действует опасность по БПЛА. Ориентируемся на звуки. Соблюдаем меры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_113113_Тула",
-    "channel": "vrv_radar",
-    "date": "2026-12-05T18:19:39+00:00",
-    "text": "Тула\nТульская область\nСбитие БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": "Тула",
-    "region": "Тульская область",
-    "lat": 54.1930321,
-    "lon": 37.61754
-  },
-  {
-    "id": "LPRalarm_270675",
-    "channel": "LPRalarm",
-    "date": "2026-12-05T18:19:56+00:00",
-    "text": "Рохманово и близлежащие \nТревога по БПЛА сохраняется \nИ далее в тыл \nБрянская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_270676",
-    "channel": "LPRalarm",
-    "date": "2026-12-05T18:20:10+00:00",
-    "text": "Западные районы Брянская область тревога по БПЛА от ГГ по всей протяженности до Смоленской области и Калужской области",
-    "type": "drone",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "vrv_radar_113114_Мосальский",
     "channel": "vrv_radar",
     "date": "2026-12-05T18:20:28+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Пензенская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_113454_Кузнецкий",
+    "channel": "vrv_radar",
+    "date": "2026-12-07T00:20:40+00:00",
+    "text": "Кузнецкий район\nПензенская область\nЕщё фиксация БПЛА",
+    "type": "drone",
+    "location_name": "Кузнецкий",
+    "region": "Пензенская область",
+    "lat": 53.1878064,
+    "lon": 44.9796903
+  },
+  {
+    "id": "LPRalarm_271241",
+    "channel": "LPRalarm",
+    "date": "2026-12-07T00:23:21+00:00",
+    "text": "Скадовск и близлежащие\nОпасность по БПЛА\nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_160145",
+    "channel": "kupolrussia",
+    "date": "2026-12-07T00:23:30+00:00",
+    "text": "Скадовск и близлежащие\nОпасность по БПЛА\nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_113455",
+    "channel": "vrv_radar",
+    "date": "2026-12-07T00:23:58+00:00",
+    "text": "Уфа \nРеспублика Башкортостан \nСбитие БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Башкортостан",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "radar_plus_bpla_16469",
+    "channel": "radar_plus_bpla",
+    "date": "2026-12-07T00:24:31+00:00",
+    "text": "Уфа \nРеспублика Башкортостан \nСбитие БПЛА\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Башкортостан",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_113456",
+    "channel": "vrv_radar",
+    "date": "2026-12-07T00:24:38+00:00",
+    "text": "Уфа \nРеспублика Башкортостан \nМеры безопасности",
+    "type": "alert",
+    "location_name": null,
+    "region": "Республика Башкортостан",
     "lat": null,
     "lon": null
   }

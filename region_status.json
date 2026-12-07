@@ -59,16 +59,6 @@
     "count": null,
     "count_approx": false
   },
-  "башкортост": {
-    "display_name": "Республика Башкортостан",
-    "type": "drone",
-    "text": "Уфа \nРеспублика Башкортостан \nФиксации БПЛА",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-07T00:12:16+00:00",
-    "expires_at": "2026-12-07T01:12:16+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "тамбовск": {
     "display_name": "Тамбовская область",
     "type": "drone",
@@ -89,23 +79,13 @@
     "count": null,
     "count_approx": false
   },
-  "оренбургск": {
-    "display_name": "Оренбургская область",
-    "type": "alert",
-    "text": "Оренбургская область\nРеспублика Башкортостан\n7 нопол `` ВНИМАНИЕ::*/\nее „ОБЪЯВЛЕН 1!\"\nу Е УРОВЕНЬ» /\n`- го ОПАСНОСТИ ``\n\nРоссии << ПО ь п И] А\nр РР в",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-06T23:28:53+00:00",
-    "expires_at": "2026-12-07T00:28:53+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "пензенск": {
     "display_name": "Пензенская область",
     "type": "drone",
-    "text": "Кузнецк, Пензенская область - продолжается пролёт БПЛА на Ульяновскую область. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-07T00:15:44+00:00",
-    "expires_at": "2026-12-07T01:15:44+00:00",
+    "text": "Кузнецкий район\nПензенская область\nЕщё фиксация БПЛА",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-07T00:20:40+00:00",
+    "expires_at": "2026-12-07T01:20:40+00:00",
     "count": null,
     "count_approx": false
   },
@@ -156,6 +136,26 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-06T23:53:00+00:00",
     "expires_at": "2026-12-07T00:53:00+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Скадовск и близлежащие\nОпасность по БПЛА\nХерсонская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-07T00:23:30+00:00",
+    "expires_at": "2026-12-07T01:23:30+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "башкортост": {
+    "display_name": "Республика Башкортостан",
+    "type": "alert",
+    "text": "Уфа \nРеспублика Башкортостан \nМеры безопасности",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-07T00:24:38+00:00",
+    "expires_at": "2026-12-07T01:24:38+00:00",
     "count": null,
     "count_approx": false
   }
