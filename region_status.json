@@ -19,36 +19,6 @@
     "count": null,
     "count_approx": false
   },
-  "саратовск": {
-    "display_name": "Саратовская область",
-    "type": "drone",
-    "text": "Саратовская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-07T21:41:57+00:00",
-    "expires_at": "2026-12-07T22:41:57+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "тамбовск": {
-    "display_name": "Тамбовская область",
-    "type": "drone",
-    "text": "Юг Рязанская область в направлении Тамбовская область тревога по БПЛА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-07T21:35:31+00:00",
-    "expires_at": "2026-12-07T22:35:31+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "пензенск": {
-    "display_name": "Пензенская область",
-    "type": "drone",
-    "text": "Пензенская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-07T21:39:32+00:00",
-    "expires_at": "2026-12-07T22:39:32+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "рязанск": {
     "display_name": "Рязанской области",
     "type": "drone",
@@ -56,16 +26,6 @@
     "channel": "locatorru",
     "updated_at": "2026-12-07T22:26:57+00:00",
     "expires_at": "2026-12-07T23:26:57+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "краснодарск": {
-    "display_name": "Краснодарский край",
-    "type": "drone",
-    "text": "Геленджик и близлежащие \nКраснодарский край\nОпасность по БПЛА",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-07T21:51:46+00:00",
-    "expires_at": "2026-12-07T22:51:46+00:00",
     "count": null,
     "count_approx": false
   },
@@ -82,20 +42,20 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Луганск \nСтаница Луганская \nИ близлежащие \nТревога по БПЛА на электротяге \nЛНР",
+    "text": "Краснодон и близлежащие\nТревога по БПЛА \nЛНР",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-07T22:02:48+00:00",
-    "expires_at": "2026-12-07T23:02:48+00:00",
+    "updated_at": "2026-12-07T22:42:36+00:00",
+    "expires_at": "2026-12-07T23:42:36+00:00",
     "count": null,
     "count_approx": false
   },
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Авдеевка, Ясиноватая, Донецк, Еленовка, Докучаевск и близлежащие \nОпасность по БПЛА сохраняется \nДНР",
+    "text": "Горловка \nСветлодарск \nДебальцево \nИ близлежащие \nТревога по БПЛА \nДНР",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-07T22:16:06+00:00",
-    "expires_at": "2026-12-07T23:16:06+00:00",
+    "updated_at": "2026-12-07T22:45:42+00:00",
+    "expires_at": "2026-12-07T23:45:42+00:00",
     "count": null,
     "count_approx": false
   },
@@ -136,6 +96,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-07T22:30:41+00:00",
     "expires_at": "2026-12-07T23:30:41+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "запорожск": {
+    "display_name": "Запорожская область",
+    "type": "drone",
+    "text": "Акимовка \nИ близлежащие \nТревога по БПЛА \nЗапорожская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-07T22:38:10+00:00",
+    "expires_at": "2026-12-07T23:38:10+00:00",
     "count": null,
     "count_approx": false
   }
