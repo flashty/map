@@ -2,20 +2,20 @@
   "пензенск": {
     "display_name": "Пензенская область",
     "type": "drone",
-    "text": "Неверкинский район\nПензенская область\nЕщё фиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "text": "Неверкинский район\nПензенская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
     "channel": "vrv_radar",
-    "updated_at": "2026-12-07T02:29:47+00:00",
-    "expires_at": "2026-12-07T03:29:47+00:00",
+    "updated_at": "2026-12-07T03:00:52+00:00",
+    "expires_at": "2026-12-07T04:00:52+00:00",
     "count": null,
     "count_approx": false
   },
   "чуваш": {
     "display_name": "Республика Чувашия",
     "type": "drone",
-    "text": "Республика Чувашия\nОпасность по БПЛА\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2026-12-07T02:28:56+00:00",
-    "expires_at": "2026-12-07T03:28:56+00:00",
+    "text": "Красночетайский район\nРеспублика Чувашия\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-07T02:47:51+00:00",
+    "expires_at": "2026-12-07T03:47:51+00:00",
     "count": null,
     "count_approx": false
   },
@@ -36,6 +36,66 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-07T02:30:22+00:00",
     "expires_at": "2026-12-07T03:30:22+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "ростовск": {
+    "display_name": "Ростовская область",
+    "type": "drone",
+    "text": "Кашарский район\nРостовская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-07T02:46:58+00:00",
+    "expires_at": "2026-12-07T03:46:58+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "волгоградск": {
+    "display_name": "Волгоградская область",
+    "type": "drone",
+    "text": "Клетский район\nВолгоградская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-07T02:48:56+00:00",
+    "expires_at": "2026-12-07T03:48:56+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "саратовск": {
+    "display_name": "Саратовская область",
+    "type": "drone",
+    "text": "Екатериновский район\nСаратовская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-07T02:49:18+00:00",
+    "expires_at": "2026-12-07T03:49:18+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "ульяновск": {
+    "display_name": "Ульяновская область",
+    "type": "drone",
+    "text": "Николаевский район\nУльяновская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-07T02:50:45+00:00",
+    "expires_at": "2026-12-07T03:50:45+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "татарст": {
+    "display_name": "Республика Татарстан",
+    "type": "drone",
+    "text": "Республика Татарстан\nРеспублика Башкортостан \nОпасность по БПЛА сохраняется",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-07T03:00:09+00:00",
+    "expires_at": "2026-12-07T04:00:09+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "башкортост": {
+    "display_name": "Республика Башкортостан",
+    "type": "drone",
+    "text": "Республика Татарстан\nРеспублика Башкортостан \nОпасность по БПЛА сохраняется",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-07T03:00:09+00:00",
+    "expires_at": "2026-12-07T04:00:09+00:00",
     "count": null,
     "count_approx": false
   }
