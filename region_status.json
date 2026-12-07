@@ -1,21 +1,11 @@
 {
-  "кировск": {
-    "display_name": "Кировская область",
-    "type": "drone",
-    "text": "Яранский район \nСоветский район\nКировская область\nФиксации БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "channel": "radarrussiia",
-    "updated_at": "2026-12-07T05:27:06+00:00",
-    "expires_at": "2026-12-07T06:27:06+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "запорожск": {
     "display_name": "Запорожская область",
-    "type": "missile",
-    "text": "ЛДНР Запорожская область РФ \nАвиационно ракетно бомбовая опасность",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-07T05:44:26+00:00",
-    "expires_at": "2026-12-07T06:44:26+00:00",
+    "type": "drone",
+    "text": "Трасса Р 280\nМелитополь - Приазовское \nОпасность по БПЛА \nЗапорожская область РФ",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-07T06:30:31+00:00",
+    "expires_at": "2026-12-07T07:30:31+00:00",
     "count": null,
     "count_approx": false
   },
@@ -59,16 +49,6 @@
     "count": null,
     "count_approx": false
   },
-  "-": {
-    "display_name": "Республика -",
-    "type": "drone",
-    "text": "Удмуртская Республика - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-07T05:22:17+00:00",
-    "expires_at": "2026-12-07T06:22:17+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "самарск": {
     "display_name": "Самарская область",
     "type": "drone",
@@ -82,10 +62,10 @@
   "башкортост": {
     "display_name": "Республика Башкортостан",
     "type": "drone",
-    "text": "Балтачевский район\nРеспублика Башкортостан\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-07T05:57:30+00:00",
-    "expires_at": "2026-12-07T06:57:30+00:00",
+    "text": "Республика Башкортостан \nопасность по БПЛА сохраняется",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-07T06:28:21+00:00",
+    "expires_at": "2026-12-07T07:28:21+00:00",
     "count": null,
     "count_approx": false
   },
@@ -100,12 +80,12 @@
     "count_approx": false
   },
   "свердловск": {
-    "display_name": "Свердловская область",
+    "display_name": "Свердловской области",
     "type": "drone",
-    "text": "Свердловская область\nРеспублика Коми\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "channel": "radarrussiia",
-    "updated_at": "2026-12-07T06:07:30+00:00",
-    "expires_at": "2026-12-07T07:07:30+00:00",
+    "text": "Буздяк, Республика Башкортостан - ещё 3 БПЛА в сторону Уфы, скорее всего подвернут в направлении Свердловской области.\n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-07T06:18:42+00:00",
+    "expires_at": "2026-12-07T07:18:42+00:00",
     "count": null,
     "count_approx": false
   },
@@ -116,6 +96,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-07T06:14:20+00:00",
     "expires_at": "2026-12-07T07:14:20+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Маслова Пристань,Крутой лог\nУдарный БПЛА в направлении \nБелгородская область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-07T06:31:14+00:00",
+    "expires_at": "2026-12-07T07:31:14+00:00",
     "count": null,
     "count_approx": false
   }
