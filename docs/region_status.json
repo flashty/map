@@ -1,21 +1,11 @@
 {
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "С Азовского моря Щёлкино и близлежащие\nТревога по БПЛА\nРеспублика Крым",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-07T10:48:37+00:00",
-    "expires_at": "2026-12-07T11:48:37+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "тюменск": {
     "display_name": "Тюменская область",
-    "type": "alert",
-    "text": "Ялуторовский район\nТюменская область\nМеры безопасности\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "channel": "radarrussiia",
-    "updated_at": "2026-12-07T11:19:40+00:00",
-    "expires_at": "2026-12-07T12:19:40+00:00",
+    "type": "drone",
+    "text": "Свердловская область, Тюменская область, Челябинская область, Курганская область - опасность по БПЛА сохраняется. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-07T11:50:36+00:00",
+    "expires_at": "2026-12-07T12:50:36+00:00",
     "count": null,
     "count_approx": false
   },
@@ -26,6 +16,56 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-07T11:40:43+00:00",
     "expires_at": "2026-12-07T12:40:43+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "воронежск": {
+    "display_name": "Воронежская область",
+    "type": "drone",
+    "text": "Воронежская область \nОпасность по БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-07T11:46:58+00:00",
+    "expires_at": "2026-12-07T12:46:58+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Горловка и близлежащие \nОпасность по БПЛА сохраняется, ещё фиксации \nДНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-07T11:49:48+00:00",
+    "expires_at": "2026-12-07T12:49:48+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "свердловск": {
+    "display_name": "Свердловская область",
+    "type": "drone",
+    "text": "Свердловская область, Тюменская область, Челябинская область, Курганская область - опасность по БПЛА сохраняется. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-07T11:50:36+00:00",
+    "expires_at": "2026-12-07T12:50:36+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "курганск": {
+    "display_name": "Курганская область",
+    "type": "drone",
+    "text": "Свердловская область, Тюменская область, Челябинская область, Курганская область - опасность по БПЛА сохраняется. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-07T11:50:36+00:00",
+    "expires_at": "2026-12-07T12:50:36+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "ЛНР \nОпасность по БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-07T12:00:01+00:00",
+    "expires_at": "2026-12-07T13:00:01+00:00",
     "count": null,
     "count_approx": false
   }
