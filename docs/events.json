@@ -1,82 +1,5 @@
 [
   {
-    "id": "LPRalarm_270684",
-    "channel": "LPRalarm",
-    "date": "2026-12-05T18:36:49+00:00",
-    "text": "ЛНР \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_159642",
-    "channel": "kupolrussia",
-    "date": "2026-12-05T18:36:49+00:00",
-    "text": "Орел и близлежащие \nТревога по БПЛА \nИ далее в тыл \nОрловская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Орловская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_159643",
-    "channel": "kupolrussia",
-    "date": "2026-12-05T18:36:59+00:00",
-    "text": "ЛНР \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_113122_Одинцово",
-    "channel": "vrv_radar",
-    "date": "2026-12-05T18:37:22+00:00",
-    "text": "ГО Одинцово\nМосковская область\nФиксация БПЛА",
-    "type": "drone",
-    "location_name": "Одинцово",
-    "region": "Московская область",
-    "lat": 55.678223,
-    "lon": 37.2668096
-  },
-  {
-    "id": "LPRalarm_270685",
-    "channel": "LPRalarm",
-    "date": "2026-12-05T18:37:26+00:00",
-    "text": "ДНР \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_159644",
-    "channel": "kupolrussia",
-    "date": "2026-12-05T18:37:46+00:00",
-    "text": "ДНР \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_270686",
-    "channel": "LPRalarm",
-    "date": "2026-12-05T18:38:46+00:00",
-    "text": "Харцызск \nЗугрэс \nИ близлежащие \nТревога по БПЛА \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_270687",
     "channel": "LPRalarm",
     "date": "2026-12-05T18:39:11+00:00",
@@ -21998,5 +21921,82 @@
     "region": "Республика Башкортостан",
     "lat": 54.7261409,
     "lon": 55.947499
+  },
+  {
+    "id": "vrv_radar_113467_Уфа",
+    "channel": "vrv_radar",
+    "date": "2026-12-07T01:16:35+00:00",
+    "text": "Уфа\nРеспублика Башкортостан\nПродолжаются фиксации БПЛА",
+    "type": "drone",
+    "location_name": "Уфа",
+    "region": "Республика Башкортостан",
+    "lat": 54.7261409,
+    "lon": 55.947499
+  },
+  {
+    "id": "vrv_radar_113468_Уфа",
+    "channel": "vrv_radar",
+    "date": "2026-12-07T01:20:52+00:00",
+    "text": "Уфа\nРеспублика Башкортостан\nМеры безопасности",
+    "type": "alert",
+    "location_name": "Уфа",
+    "region": "Республика Башкортостан",
+    "lat": 54.7261409,
+    "lon": 55.947499
+  },
+  {
+    "id": "radar_plus_bpla_16472_Уфа",
+    "channel": "radar_plus_bpla",
+    "date": "2026-12-07T01:22:41+00:00",
+    "text": "Уфа\nРеспублика Башкортостан\nПродолжаются фиксации БПЛА\nПродолжается работа ПВО по БПЛА\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "type": "drone",
+    "location_name": "Уфа",
+    "region": "Республика Башкортостан",
+    "lat": 54.7261409,
+    "lon": 55.947499
+  },
+  {
+    "id": "locatorru_97950_Стерлитамак",
+    "channel": "locatorru",
+    "date": "2026-12-07T01:24:04+00:00",
+    "text": "Стерлитамак, Салават, Республика Башкортостан - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": "Стерлитамак",
+    "region": "Республика Башкортостан",
+    "lat": 53.6194416,
+    "lon": 55.9616172
+  },
+  {
+    "id": "locatorru_97950_Салават",
+    "channel": "locatorru",
+    "date": "2026-12-07T01:24:04+00:00",
+    "text": "Стерлитамак, Салават, Республика Башкортостан - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": "Салават",
+    "region": "Республика Башкортостан",
+    "lat": 53.361687,
+    "lon": 55.924641
+  },
+  {
+    "id": "kupolrussia_160149",
+    "channel": "kupolrussia",
+    "date": "2026-12-07T01:24:47+00:00",
+    "text": "Оренбургская область\nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Оренбургская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_271245",
+    "channel": "LPRalarm",
+    "date": "2026-12-07T01:24:51+00:00",
+    "text": "Оренбургская область\nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Оренбургская область",
+    "lat": null,
+    "lon": null
   }
 ]

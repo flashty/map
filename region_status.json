@@ -29,16 +29,6 @@
     "count": null,
     "count_approx": false
   },
-  "херсонск": {
-    "display_name": "Херсонская область",
-    "type": "drone",
-    "text": "Скадовск и близлежащие\nОпасность по БПЛА\nХерсонская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-07T00:23:30+00:00",
-    "expires_at": "2026-12-07T01:23:30+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "самарск": {
     "display_name": "Самарская область",
     "type": "drone",
@@ -72,10 +62,20 @@
   "башкортост": {
     "display_name": "Республика Башкортостан",
     "type": "drone",
-    "text": "Уфа\nРеспублика Башкортостан\nПродолжается работа ПВО по БПЛА",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-07T01:14:16+00:00",
-    "expires_at": "2026-12-07T02:14:16+00:00",
+    "text": "Стерлитамак, Салават, Республика Башкортостан - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-07T01:24:04+00:00",
+    "expires_at": "2026-12-07T02:24:04+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "оренбургск": {
+    "display_name": "Оренбургская область",
+    "type": "drone",
+    "text": "Оренбургская область\nОпасность по БПЛА",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-07T01:24:51+00:00",
+    "expires_at": "2026-12-07T02:24:51+00:00",
     "count": null,
     "count_approx": false
   }
