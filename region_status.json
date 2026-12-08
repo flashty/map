@@ -28,5 +28,25 @@
     "expires_at": "2026-12-08T06:05:56+00:00",
     "count": null,
     "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Артёмовск ДНР и близлежащие \nТревога по БПЛА Хорнет",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-08T05:17:22+00:00",
+    "expires_at": "2026-12-08T06:17:22+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "alert",
+    "text": "Трасса Шебекино-Маслова Пристань -Разумное \nУгроза атаки ФПВ \nБелгородская область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-08T05:22:28+00:00",
+    "expires_at": "2026-12-08T06:22:28+00:00",
+    "count": null,
+    "count_approx": false
   }
 }
