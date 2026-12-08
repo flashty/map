@@ -1,49 +1,5 @@
 [
   {
-    "id": "kupolrussia_159926",
-    "channel": "kupolrussia",
-    "date": "2026-12-06T14:38:08+00:00",
-    "text": "ЛДНР \nПриготовиться к пускам Уаб \nСамолётами противника",
-    "type": "unknown",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_271001",
-    "channel": "LPRalarm",
-    "date": "2026-12-06T14:38:32+00:00",
-    "text": "Васильевка - Михайловка - \nТокмак -Черниговка\nАвиационная ракетно-бомбовая опасность \nЗапорожская область РФ",
-    "type": "missile",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_159927",
-    "channel": "kupolrussia",
-    "date": "2026-12-06T14:38:49+00:00",
-    "text": "Васильевка - Михайловка - \nТокмак -Черниговка\nАвиационная ракетно-бомбовая опасность \nЗапорожская область РФ",
-    "type": "missile",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_271002_Волоконовский",
-    "channel": "LPRalarm",
-    "date": "2026-12-06T14:39:39+00:00",
-    "text": "Волоконовский район \nВалуйском МО \nТревога по БПЛА \nОт ГГ \nБелгородская область",
-    "type": "drone",
-    "location_name": "Волоконовский",
-    "region": "Белгородская область",
-    "lat": 50.4498919,
-    "lon": 37.7986348
-  },
-  {
     "id": "kupolrussia_159929_Волоконовский",
     "channel": "kupolrussia",
     "date": "2026-12-06T14:39:46+00:00",
@@ -21996,6 +21952,50 @@
     "type": "unknown",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_271607",
+    "channel": "LPRalarm",
+    "date": "2026-12-08T01:04:10+00:00",
+    "text": "Острая Могила \nИ далее в направлении \nХрящеватое \nТревога по БПЛА \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_160461",
+    "channel": "kupolrussia",
+    "date": "2026-12-08T01:04:17+00:00",
+    "text": "Острая Могила \nИ далее в направлении \nХрящеватое \nТревога по БПЛА \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_113641",
+    "channel": "vrv_radar",
+    "date": "2026-12-08T01:06:56+00:00",
+    "text": "Саратовская область\nПензенская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Саратовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_98074",
+    "channel": "locatorru",
+    "date": "2026-12-08T01:12:50+00:00",
+    "text": "Пензенская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Пензенская область",
     "lat": null,
     "lon": null
   }
