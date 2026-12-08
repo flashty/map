@@ -9,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "белгородск": {
-    "display_name": "Белгородская область",
-    "type": "alert",
-    "text": "Трасса 14к-3 \nУчасток \nВознесеновка - Бондари\nУгроза атаки ФПВ \nШебекинский район \nБелгородская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-08T06:33:39+00:00",
-    "expires_at": "2026-12-08T07:33:39+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
@@ -42,10 +32,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Луганск -Екатериновка \nТревога по БПЛА Хорнет \nЛНР",
+    "text": "Луганск \nОпасность по БПЛА \nЛНР",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-08T07:12:37+00:00",
-    "expires_at": "2026-12-08T08:12:37+00:00",
+    "updated_at": "2026-12-08T07:36:19+00:00",
+    "expires_at": "2026-12-08T08:36:19+00:00",
     "count": null,
     "count_approx": false
   },
@@ -83,9 +73,9 @@
     "display_name": "Донецкая область",
     "type": "drone",
     "text": "Горловка и близлежащие \nОпасность по БПЛА и ФПВ \nДНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-08T07:30:42+00:00",
-    "expires_at": "2026-12-08T08:30:42+00:00",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-08T07:32:13+00:00",
+    "expires_at": "2026-12-08T08:32:13+00:00",
     "count": null,
     "count_approx": false
   }
