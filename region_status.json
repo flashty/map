@@ -22,30 +22,20 @@
   "волгоградск": {
     "display_name": "Волгоградская область",
     "type": "drone",
-    "text": "Новониколаевский район\nВолгоградская область\nФиксация группы БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-08T21:01:22+00:00",
-    "expires_at": "2026-12-08T22:01:22+00:00",
+    "text": "Хутор Суляевский \nКамылженский район и далее в направлении Михайловки\nВолгоградская область\nСЕ, (ВНИМАНИЕ!\n3 ОБЪЯВЛЕН +\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’ ОПАСНОСТИ\n_@ ПО БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-08T21:08:01+00:00",
+    "expires_at": "2026-12-08T22:08:01+00:00",
     "count": null,
     "count_approx": false
   },
   "саратовск": {
     "display_name": "Саратовская область",
     "type": "drone",
-    "text": "Самойловский район\nСаратовская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "text": "Самойловский район\nСаратовская область\nФиксации групп БПЛА\n\nКарта опасностей - radar-vrv.ru",
     "channel": "vrv_radar",
-    "updated_at": "2026-12-08T21:01:35+00:00",
-    "expires_at": "2026-12-08T22:01:35+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "drone",
-    "text": "Горловка и близлежащие на восток \nОпасность по БПЛА \nДНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-08T20:09:46+00:00",
-    "expires_at": "2026-12-08T21:09:46+00:00",
+    "updated_at": "2026-12-08T21:11:58+00:00",
+    "expires_at": "2026-12-08T22:11:58+00:00",
     "count": null,
     "count_approx": false
   },
@@ -59,23 +49,13 @@
     "count": null,
     "count_approx": false
   },
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "Тарханкут \nОленевка и близлежащие \nОпасность по БПЛА \nРеспублика Крым",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-08T20:16:00+00:00",
-    "expires_at": "2026-12-08T21:16:00+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
-    "text": "Унечский район \nБрянская область \nТревога по БПЛА сохраняется",
+    "text": "Суражский район\nБрянская область \nтревога по БПЛА",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-08T20:56:55+00:00",
-    "expires_at": "2026-12-08T21:56:55+00:00",
+    "updated_at": "2026-12-08T21:13:02+00:00",
+    "expires_at": "2026-12-08T22:13:02+00:00",
     "count": null,
     "count_approx": false
   },
@@ -206,6 +186,46 @@
     "channel": "locatorru",
     "updated_at": "2026-12-08T20:55:08+00:00",
     "expires_at": "2026-12-08T21:55:08+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "астраханск": {
+    "display_name": "Астраханская область",
+    "type": "drone",
+    "text": "Астраханская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-08T21:04:22+00:00",
+    "expires_at": "2026-12-08T22:04:22+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "орловск": {
+    "display_name": "Орловская область",
+    "type": "drone",
+    "text": "Орловская область \nОпасность по БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-08T21:09:31+00:00",
+    "expires_at": "2026-12-08T22:09:31+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "самарск": {
+    "display_name": "Самарская область",
+    "type": "drone",
+    "text": "Самарская область \nПовторно\nС ВНИМАНИЕ\"!\nм оБЪЯВЛЕН\n№ <@ («КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’_ ОПАСНОСТИ\n_@ ПО БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-08T21:10:40+00:00",
+    "expires_at": "2026-12-08T22:10:40+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "ульяновск": {
+    "display_name": "Ульяновская область",
+    "type": "drone",
+    "text": "Ульяновская область\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-08T21:15:46+00:00",
+    "expires_at": "2026-12-08T22:15:46+00:00",
     "count": null,
     "count_approx": false
   }
