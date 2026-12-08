@@ -48,5 +48,45 @@
     "expires_at": "2026-12-08T08:12:37+00:00",
     "count": null,
     "count_approx": false
+  },
+  "тамбовск": {
+    "display_name": "Тамбовская область",
+    "type": "missile",
+    "text": "Тамбовская область\n(ФА ГОТБОИ <”\n<, `РАКЕТНОЙ ОПАСНОСТИ\n’ р’",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-08T07:18:12+00:00",
+    "expires_at": "2026-12-08T08:18:12+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "брянск": {
+    "display_name": "Брянская область",
+    "type": "shelling",
+    "text": "Белая Берёзка обстрел\nБрянская область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-08T07:25:17+00:00",
+    "expires_at": "2026-12-08T08:25:17+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "курск": {
+    "display_name": "Курская область",
+    "type": "missile",
+    "text": "Курская область и близлежащие \nАвиационно ракетно бомбовая опасность",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-08T07:28:29+00:00",
+    "expires_at": "2026-12-08T08:28:29+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Горловка и близлежащие \nОпасность по БПЛА и ФПВ \nДНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-08T07:30:42+00:00",
+    "expires_at": "2026-12-08T08:30:42+00:00",
+    "count": null,
+    "count_approx": false
   }
 }
