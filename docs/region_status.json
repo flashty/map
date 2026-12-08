@@ -12,10 +12,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "ЛНР. Угроза атаки БПЛА. \nВ границах муниципальных округов: Краснодонский, Лутугинский, Славяносербский, и городов Луганск, Брянка, Кировск, Стаханов, Первомайск",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-08T11:50:54+00:00",
-    "expires_at": "2026-12-08T12:50:54+00:00",
+    "text": "Роскошное \nИ далее в направлении \nЛуганск \nОпасность по БПЛА \nЛНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-08T12:53:05+00:00",
+    "expires_at": "2026-12-08T13:53:05+00:00",
     "count": null,
     "count_approx": false
   },
@@ -29,26 +29,6 @@
     "count": null,
     "count_approx": false
   },
-  "белгородск": {
-    "display_name": "Белгородская область",
-    "type": "drone",
-    "text": "Ржевка \nШебенский МО \nИ близлежащие \nТревога по БПЛА \nБелгородская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-08T11:50:15+00:00",
-    "expires_at": "2026-12-08T12:50:15+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "запорожск": {
-    "display_name": "Запорожская область",
-    "type": "drone",
-    "text": "Новоивановка \nИ далее в направлении \nПриазовсокое \nОпасность по БПЛА \nЗапорожская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-08T11:57:20+00:00",
-    "expires_at": "2026-12-08T12:57:20+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "николаевск": {
     "display_name": "Николаевская область",
     "type": "drone",
@@ -56,6 +36,36 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-08T12:26:12+00:00",
     "expires_at": "2026-12-08T13:26:12+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "краснодарск": {
+    "display_name": "Краснодарский край",
+    "type": "drone",
+    "text": "Краснодарский край \nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "channel": "radarrussiia",
+    "updated_at": "2026-12-08T12:58:41+00:00",
+    "expires_at": "2026-12-08T13:58:41+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "адыгея": {
+    "display_name": "Республика Адыгея",
+    "type": "drone",
+    "text": "Республика Адыгея \nОпасность по БПЛА",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-08T12:58:58+00:00",
+    "expires_at": "2026-12-08T13:58:58+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "курск": {
+    "display_name": "Курская область",
+    "type": "missile",
+    "text": "Курская область \nРакетная опасность",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-08T12:59:55+00:00",
+    "expires_at": "2026-12-08T13:59:55+00:00",
     "count": null,
     "count_approx": false
   }
