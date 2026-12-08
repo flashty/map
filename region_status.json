@@ -9,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "drone",
-    "text": "Горловка \nДебальцево и близлежащие \nЕщё фиксации БПЛА \nПринять меры безопасности \nДНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-07T23:03:46+00:00",
-    "expires_at": "2026-12-08T00:03:46+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "мордов": {
     "display_name": "Республикой Мордовия",
     "type": "drone",
@@ -42,10 +32,10 @@
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
-    "text": "Луначарское \nЛуначарское кольцо \nИ близлежащие \nТревога по БПЛА \nИ далее в направлении \nБердянск \nЗапорожская область РФ",
+    "text": "Бердянск \nБердянский район \nТревога по БПЛА сохраняется \nЗапорожская область РФ",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-07T23:40:02+00:00",
-    "expires_at": "2026-12-08T00:40:02+00:00",
+    "updated_at": "2026-12-08T00:01:39+00:00",
+    "expires_at": "2026-12-08T01:01:39+00:00",
     "count": null,
     "count_approx": false
   },
@@ -106,6 +96,26 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-07T23:38:50+00:00",
     "expires_at": "2026-12-08T00:38:50+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "чуваш": {
+    "display_name": "Республика Чувашия",
+    "type": "drone",
+    "text": "Республика Чувашия\nОпасность по БПЛА\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "channel": "radar_plus_bpla",
+    "updated_at": "2026-12-08T00:11:05+00:00",
+    "expires_at": "2026-12-08T01:11:05+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "-": {
+    "display_name": "Республика -",
+    "type": "drone",
+    "text": "Чувашская Республика - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-08T00:10:18+00:00",
+    "expires_at": "2026-12-08T01:10:18+00:00",
     "count": null,
     "count_approx": false
   }
