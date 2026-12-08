@@ -19,16 +19,6 @@
     "count": null,
     "count_approx": false
   },
-  "ульяновск": {
-    "display_name": "Ульяновская область",
-    "type": "missile",
-    "text": "Ульяновская область, Самарская область - ракетная опасность! \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-08T13:30:53+00:00",
-    "expires_at": "2026-12-08T14:30:53+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "татарст": {
     "display_name": "Республика Татарстан",
     "type": "missile",
@@ -36,16 +26,6 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-08T13:56:21+00:00",
     "expires_at": "2026-12-08T14:56:21+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "самарск": {
-    "display_name": "Самарская область",
-    "type": "alert",
-    "text": "Самарская область\n= ВНИМАНИЕ! |)\n> ТаьХ\nОПАСНОСТЬ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-08T13:31:31+00:00",
-    "expires_at": "2026-12-08T14:31:31+00:00",
     "count": null,
     "count_approx": false
   },
@@ -62,10 +42,10 @@
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Красноармейск и близлежащие \nТревога по реактивным БПЛА \nДНР",
+    "text": "Донецк и близлежащие \nОпасность по БПЛА повторно \nДНР",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-08T13:59:32+00:00",
-    "expires_at": "2026-12-08T14:59:32+00:00",
+    "updated_at": "2026-12-08T14:23:24+00:00",
+    "expires_at": "2026-12-08T15:23:24+00:00",
     "count": null,
     "count_approx": false
   },
@@ -92,10 +72,10 @@
   "башкортост": {
     "display_name": "Республика Башкортостан",
     "type": "missile",
-    "text": "Республика Башкортостан\nРакетная опасность\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2026-12-08T14:11:56+00:00",
-    "expires_at": "2026-12-08T15:11:56+00:00",
+    "text": "Республика Башкортостан - ракетная опасность! \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-08T14:20:52+00:00",
+    "expires_at": "2026-12-08T15:20:52+00:00",
     "count": null,
     "count_approx": false
   },
@@ -129,16 +109,6 @@
     "count": null,
     "count_approx": false
   },
-  "нижегородск": {
-    "display_name": "Нижегородская область",
-    "type": "missile",
-    "text": "Нижегородская область\n(Её (ОТБОИ ©\n<, `РАКЕТНОЙ ОПАСНОСТИ\n2’ 9’а | р",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-08T14:03:54+00:00",
-    "expires_at": "2026-12-08T15:03:54+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "марий": {
     "display_name": "Республика Марий",
     "type": "missile",
@@ -159,33 +129,23 @@
     "count": null,
     "count_approx": false
   },
-  "мордов": {
-    "display_name": "Республика Мордовия",
-    "type": "missile",
-    "text": "Республика Мордовия\n(Е ГОТБОИ <”\n<, РАКЕТНОЙ ОПАСНОСТИ\n7’ 97 Яд я",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-08T14:09:15+00:00",
-    "expires_at": "2026-12-08T15:09:15+00:00",
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Александровск, Луганск\nТревога по БПЛА типа Хорнет\nЛНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-08T14:23:09+00:00",
+    "expires_at": "2026-12-08T15:23:09+00:00",
     "count": null,
     "count_approx": false
   },
-  "саратовск": {
-    "display_name": "Саратовская область",
+  "ульяновск": {
+    "display_name": "Ульяновская область",
     "type": "missile",
-    "text": "Саратовская область\n(Е ГОТБОИ <”\n<, РАКЕТНОЙ ОПАСНОСТИ\n7’ 97 Яд я",
+    "text": "Ульяновская область\n(Е ГОТБОИ <”\n<, РАКЕТНОЙ ОПАСНОСТИ\n7’ 97 Яд я",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-08T14:14:54+00:00",
-    "expires_at": "2026-12-08T15:14:54+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "пензенск": {
-    "display_name": "Пензенская область",
-    "type": "missile",
-    "text": "Пензенская область\n(Её (ОТБОИ ©\n<, `РАКЕТНОЙ ОПАСНОСТИ\n2’ 9’а | р",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-08T14:15:34+00:00",
-    "expires_at": "2026-12-08T15:15:34+00:00",
+    "updated_at": "2026-12-08T14:26:25+00:00",
+    "expires_at": "2026-12-08T15:26:25+00:00",
     "count": null,
     "count_approx": false
   }
