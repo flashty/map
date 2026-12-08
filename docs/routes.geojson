@@ -1,4 +1,35 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-08T16:29:23+00:00",
+        "last_updated": "2026-12-08T16:30:29+00:00",
+        "path_labels": [
+          "Вейделевском",
+          "Вейделевский (Белгородская область)",
+          "Вейделевском"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            38.4448028,
+            50.1495504
+          ],
+          [
+            38.5862881,
+            50.1834343
+          ],
+          [
+            38.4448028,
+            50.1495504
+          ]
+        ]
+      }
+    }
+  ]
 }
