@@ -1,82 +1,5 @@
 [
   {
-    "id": "LPRalarm_271399",
-    "channel": "LPRalarm",
-    "date": "2026-12-07T15:04:45+00:00",
-    "text": "Запуски БПЛА от Одесской области",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_160294",
-    "channel": "kupolrussia",
-    "date": "2026-12-07T15:06:05+00:00",
-    "text": "Запуски БПЛА от Одесской области",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_271400",
-    "channel": "LPRalarm",
-    "date": "2026-12-07T15:19:37+00:00",
-    "text": "Авдеевка, Ясиноватая, Донецк и близлежащие \nОпасность по БПЛА и ФПВ повторно, ещё фиксации \nДНР\n\nОсобое внимание на дорогах!",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_160295",
-    "channel": "kupolrussia",
-    "date": "2026-12-07T15:19:45+00:00",
-    "text": "Авдеевка, Ясиноватая, Донецк и близлежащие \nОпасность по БПЛА и ФПВ повторно, ещё фиксации \nДНР\n\nОсобое внимание на дорогах!",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_271401",
-    "channel": "LPRalarm",
-    "date": "2026-12-07T15:24:40+00:00",
-    "text": "Бердянск и близлежащие\nТревога по БПЛА высокая активность\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_160296",
-    "channel": "kupolrussia",
-    "date": "2026-12-07T15:24:44+00:00",
-    "text": "Бердянск и близлежащие\nТревога по БПЛА высокая активность\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_271402",
-    "channel": "LPRalarm",
-    "date": "2026-12-07T15:32:51+00:00",
-    "text": "Макеевка, Харцызск и близлежащие \nОпасность по БПЛА \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_271403",
     "channel": "LPRalarm",
     "date": "2026-12-07T15:33:52+00:00",
@@ -21996,6 +21919,83 @@
     "type": "alert",
     "location_name": null,
     "region": "Волгоградская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_98212",
+    "channel": "locatorru",
+    "date": "2026-12-08T22:31:22+00:00",
+    "text": "Со стороны Петровска, Саратовской области - прошла группа БПЛА в сторону Лопатино, Кузнецк, Пензенская область.\n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Саратовской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_113852_Неверкинский",
+    "channel": "vrv_radar",
+    "date": "2026-12-08T22:32:42+00:00",
+    "text": "Неверкинский район\nПензенская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Неверкинский",
+    "region": "Пензенская область",
+    "lat": 52.7787253,
+    "lon": 46.690152
+  },
+  {
+    "id": "vrv_radar_113853_Кузнецкий",
+    "channel": "vrv_radar",
+    "date": "2026-12-08T22:35:30+00:00",
+    "text": "Кузнецкий район\nПензенская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Кузнецкий",
+    "region": "Пензенская область",
+    "lat": 53.1878064,
+    "lon": 44.9796903
+  },
+  {
+    "id": "kupolrussia_160861",
+    "channel": "kupolrussia",
+    "date": "2026-12-08T22:35:58+00:00",
+    "text": "Анновка\nНиколаевка\nЗапорожская область РФ \nИ далее в направлении \nПриморск\nВозможно БПЛА разведчик",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_113854_Неверкинский",
+    "channel": "vrv_radar",
+    "date": "2026-12-08T22:37:01+00:00",
+    "text": "Неверкинский район\nПензенская область\nФиксация группы БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Неверкинский",
+    "region": "Пензенская область",
+    "lat": 52.7787253,
+    "lon": 46.690152
+  },
+  {
+    "id": "vrv_radar_113855",
+    "channel": "vrv_radar",
+    "date": "2026-12-08T22:37:16+00:00",
+    "text": "Волжский \nВолгоградская область \nМеры безопасности\nРабота ПВО по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Волгоградская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_98213",
+    "channel": "locatorru",
+    "date": "2026-12-08T22:41:11+00:00",
+    "text": "Через Саполга, Пензенская область - всё ещё продолжается пролёт БПЛА в сторону Ульяновской области, примерно будут выходить через Неверский район, Кузнецкий район.\n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Пензенская область",
     "lat": null,
     "lon": null
   }
