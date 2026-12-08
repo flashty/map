@@ -1,44 +1,4 @@
 {
-  "запорожск": {
-    "display_name": "Запорожская область",
-    "type": "drone",
-    "text": "Мелитополь \nМелитопольский район \nЗапорожская область РФ\nС ВНИМАНИЕ\"!\nм оБЪЯВЛЕН\n№ <@ («КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’_ ОПАСНОСТИ\n_@ ПО БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-08T13:40:39+00:00",
-    "expires_at": "2026-12-08T14:40:39+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "чуваш": {
-    "display_name": "Республика Чувашия",
-    "type": "missile",
-    "text": "Республика Чувашия \nРакетная опасность",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-08T13:36:40+00:00",
-    "expires_at": "2026-12-08T14:36:40+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "татарст": {
-    "display_name": "Республика Татарстан",
-    "type": "missile",
-    "text": "Альметьевск \nРеспублика Татарстан\n4 А ВНИМАНИЕ!)\nСо _ РАКЕТНАЯ /? \\\n7 > НТаьХ\n\nОПАСНОСТЬ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-08T13:56:21+00:00",
-    "expires_at": "2026-12-08T14:56:21+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "-": {
-    "display_name": "Республика -",
-    "type": "missile",
-    "text": "Чувашская Республика - ракетная опасность! \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-08T13:36:05+00:00",
-    "expires_at": "2026-12-08T14:36:05+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
@@ -49,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "оренбургск": {
-    "display_name": "Оренбургская область",
-    "type": "alert",
-    "text": "Оренбургская область\n= ВНИМАНИЕ! |)\n> ТаьХ\nОПАСНОСТЬ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-08T14:02:51+00:00",
-    "expires_at": "2026-12-08T15:02:51+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "удмурт": {
     "display_name": "Республика Удмуртия",
     "type": "missile",
@@ -66,16 +16,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-08T13:50:57+00:00",
     "expires_at": "2026-12-08T14:50:57+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "башкортост": {
-    "display_name": "Республика Башкортостан",
-    "type": "missile",
-    "text": "Республика Башкортостан - ракетная опасность! \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-08T14:20:52+00:00",
-    "expires_at": "2026-12-08T15:20:52+00:00",
     "count": null,
     "count_approx": false
   },
@@ -119,16 +59,6 @@
     "count": null,
     "count_approx": false
   },
-  "кировск": {
-    "display_name": "Кировская область",
-    "type": "missile",
-    "text": "Киров, Кирово-Чепецк и близлежащие, Кировская область - особое внимание по ракетной опасности! \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-08T14:09:46+00:00",
-    "expires_at": "2026-12-08T15:09:46+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
@@ -146,6 +76,56 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-08T14:26:25+00:00",
     "expires_at": "2026-12-08T15:26:25+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "самарск": {
+    "display_name": "Самарская область",
+    "type": "missile",
+    "text": "Самарская область\n(Её (ОТБОИ ©\n<, `РАКЕТНОЙ ОПАСНОСТИ\n2’ 9’а | р",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-08T14:37:24+00:00",
+    "expires_at": "2026-12-08T15:37:24+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "чуваш": {
+    "display_name": "Республика Чувашия",
+    "type": "missile",
+    "text": "Республика Чувашия \nРеспублика Татарстан\n(ФА ГОТБОИ <”\n<, `РАКЕТНОЙ ОПАСНОСТИ\n’ р’",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-08T14:37:44+00:00",
+    "expires_at": "2026-12-08T15:37:44+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "саратовск": {
+    "display_name": "Саратовская область",
+    "type": "missile",
+    "text": "Саратовская область\n(Её (ОТБОИ ©\n<, `РАКЕТНОЙ ОПАСНОСТИ\n2’ 9’а | р",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-08T14:37:54+00:00",
+    "expires_at": "2026-12-08T15:37:54+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "московск": {
+    "display_name": "Московская область",
+    "type": "missile",
+    "text": "Московская область \nРязанская область\n(ФА ГОТБОИ <”\n<, `РАКЕТНОЙ ОПАСНОСТИ\n’ р’",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-08T14:44:27+00:00",
+    "expires_at": "2026-12-08T15:44:27+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "рязанск": {
+    "display_name": "Рязанская область",
+    "type": "missile",
+    "text": "Московская область \nРязанская область\n(ФА ГОТБОИ <”\n<, `РАКЕТНОЙ ОПАСНОСТИ\n’ р’",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-08T14:44:27+00:00",
+    "expires_at": "2026-12-08T15:44:27+00:00",
     "count": null,
     "count_approx": false
   }
