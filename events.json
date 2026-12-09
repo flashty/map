@@ -1,38 +1,5 @@
 [
   {
-    "id": "locatorru_98021",
-    "channel": "locatorru",
-    "date": "2026-12-07T18:35:38+00:00",
-    "text": "Орловская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Орловская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_271426",
-    "channel": "LPRalarm",
-    "date": "2026-12-07T18:35:41+00:00",
-    "text": "Родаково, Алчевск, Перевальск, трассы и близлежащие населенные пункты от Славяносербск ЛНР \n\nТревога по БПЛА на электротяге",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_271427",
-    "channel": "LPRalarm",
-    "date": "2026-12-07T18:35:42+00:00",
-    "text": "Курская область \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_160319",
     "channel": "kupolrussia",
     "date": "2026-12-07T18:35:56+00:00",
@@ -21998,5 +21965,38 @@
     "region": "Волгоградская область",
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "LPRalarm_271934",
+    "channel": "LPRalarm",
+    "date": "2026-12-09T00:01:47+00:00",
+    "text": "Республика Татарстан\nОренбургская область\nТревога по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Татарстан",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_113877_Большеглушицкий",
+    "channel": "vrv_radar",
+    "date": "2026-12-09T00:03:31+00:00",
+    "text": "Большеглушицкий район\nСамарская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Большеглушицкий",
+    "region": "Самарская область",
+    "lat": 52.4445183,
+    "lon": 50.5480933
+  },
+  {
+    "id": "vrv_radar_113878_Павловский",
+    "channel": "vrv_radar",
+    "date": "2026-12-09T00:03:52+00:00",
+    "text": "Павловский район\nНижегородская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Павловский",
+    "region": "Нижегородская область",
+    "lat": 57.6544444,
+    "lon": 45.8247222
   }
 ]
