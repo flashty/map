@@ -2,20 +2,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Старобельский Сватовский районы ЛНР \nОпасность по БПЛА \nОсобое внимание трассы",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-09T13:54:24+00:00",
-    "expires_at": "2026-12-09T14:54:24+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "курск": {
-    "display_name": "Курская область",
-    "type": "missile",
-    "text": "Курская область и близлежащие \nАвиационно ракетно бомбовая опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-09T13:41:07+00:00",
-    "expires_at": "2026-12-09T14:41:07+00:00",
+    "text": "Сватово и ближайшее \nЛНР \nопасность по БПЛА \nособое внимание трассы",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-09T14:40:53+00:00",
+    "expires_at": "2026-12-09T15:40:53+00:00",
     "count": null,
     "count_approx": false
   },
@@ -36,6 +26,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-09T14:25:29+00:00",
     "expires_at": "2026-12-09T15:25:29+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "запорожск": {
+    "display_name": "Запорожская область",
+    "type": "drone",
+    "text": "Запорожская область РФ \nОпасность по БПЛА",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-09T14:44:05+00:00",
+    "expires_at": "2026-12-09T15:44:05+00:00",
     "count": null,
     "count_approx": false
   }
