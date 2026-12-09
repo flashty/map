@@ -9,26 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "херсонск": {
-    "display_name": "Херсонская область",
-    "type": "missile",
-    "text": "Херсонская область РФ \nАвиационная ракетно бомбовая опасность",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-09T13:09:53+00:00",
-    "expires_at": "2026-12-09T14:09:53+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "белгородск": {
-    "display_name": "Белгородская область",
-    "type": "drone",
-    "text": "Шебекинский район опасность по БПЛА Белгородская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-09T12:30:20+00:00",
-    "expires_at": "2026-12-09T13:30:20+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
@@ -46,6 +26,26 @@
     "channel": "radar_plus_bpla",
     "updated_at": "2026-12-09T13:14:52+00:00",
     "expires_at": "2026-12-09T14:14:52+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "курск": {
+    "display_name": "Курская область",
+    "type": "drone",
+    "text": "Курская область \nОпасность по БПЛА",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-09T13:18:45+00:00",
+    "expires_at": "2026-12-09T14:18:45+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Ханженково \nИ близлежащие \nТревога по БПЛА \nИ далее в направлении Харцызск \nИловайск \nДНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-09T13:30:23+00:00",
+    "expires_at": "2026-12-09T14:30:23+00:00",
     "count": null,
     "count_approx": false
   }
