@@ -41,11 +41,11 @@
   },
   "саратовск": {
     "display_name": "Саратовская область",
-    "type": "missile",
-    "text": "Энгельс Саратовская область меры безопасности \nРакетная тревога",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-09T11:42:00+00:00",
-    "expires_at": "2026-12-09T12:42:00+00:00",
+    "type": "alert",
+    "text": "Красноармейский район\nСаратовская область\nФиксация реактивной цели\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-09T11:50:14+00:00",
+    "expires_at": "2026-12-09T12:50:14+00:00",
     "count": null,
     "count_approx": false
   },
@@ -59,33 +59,13 @@
     "count": null,
     "count_approx": false
   },
-  "запорожск": {
-    "display_name": "Запорожская область",
-    "type": "missile",
-    "text": "ЛДНР \nЗапорожская область РФ \nАвиационная ракетно-бомбовая опасность",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-09T11:32:39+00:00",
-    "expires_at": "2026-12-09T12:32:39+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "херсонск": {
     "display_name": "Херсонская область",
     "type": "drone",
-    "text": "Новая Каховка в направлении Новотроицкий, Чаплынский район тревога по БПЛА \nХерсонская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-09T11:24:13+00:00",
-    "expires_at": "2026-12-09T12:24:13+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "харьковск": {
-    "display_name": "Харьковская область",
-    "type": "missile",
-    "text": "ЛДНР\nЗапорожская область РФ\nХарьковская область РФ\nАвиационная ракетная бомбовая опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-09T11:26:24+00:00",
-    "expires_at": "2026-12-09T12:26:24+00:00",
+    "text": "Каланчак и близлежащие \nОпасность по БПЛА Хорнет \nХерсонская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-09T11:55:11+00:00",
+    "expires_at": "2026-12-09T12:55:11+00:00",
     "count": null,
     "count_approx": false
   },
@@ -106,6 +86,16 @@
     "channel": "radarrussiia",
     "updated_at": "2026-12-09T11:36:37+00:00",
     "expires_at": "2026-12-09T12:36:37+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Яковлевский район \nБелгородская область \nОпасность по БПЛА",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-09T11:58:11+00:00",
+    "expires_at": "2026-12-09T12:58:11+00:00",
     "count": null,
     "count_approx": false
   }
