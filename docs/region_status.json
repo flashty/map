@@ -9,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "запорожск": {
-    "display_name": "Запорожская область",
-    "type": "drone",
-    "text": "Акимовка\nНовоалексеевка\nОсобое внимание трассы \nОпасность по БПЛА \nЗапорожская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-09T07:00:07+00:00",
-    "expires_at": "2026-12-09T08:00:07+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
@@ -39,26 +29,6 @@
     "count": null,
     "count_approx": false
   },
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "Гвардейское и близлежащие \nОпасность по БПЛА сохраняется \nПринять меры безопасности \nРеспублика Крым",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-09T07:42:29+00:00",
-    "expires_at": "2026-12-09T08:42:29+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "белгородск": {
-    "display_name": "Белгородская область",
-    "type": "alert",
-    "text": "Вознесеновке кольцо \nШебекинский район \nТрассы во все направления \nУгроза атаки ФПВ \nБелгородская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-09T07:13:03+00:00",
-    "expires_at": "2026-12-09T08:13:03+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "тюменск": {
     "display_name": "Тюменская область",
     "type": "drone",
@@ -72,10 +42,30 @@
   "омская": {
     "display_name": "Омская область",
     "type": "drone",
-    "text": "Тюменская область\nОмская область \nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "channel": "radarrussiia",
-    "updated_at": "2026-12-09T07:33:52+00:00",
-    "expires_at": "2026-12-09T08:33:52+00:00",
+    "text": "Омская область \nОпасность по БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-09T08:01:02+00:00",
+    "expires_at": "2026-12-09T09:01:02+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "крым": {
+    "display_name": "Республика Крым",
+    "type": "drone",
+    "text": "Симферопольский район \nСимферополь \nОпасность по БПЛА \nСохраняется \nРеспублика Крым",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-09T07:52:34+00:00",
+    "expires_at": "2026-12-09T08:52:34+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "краснодарск": {
+    "display_name": "Краснодарский край",
+    "type": "drone",
+    "text": "Таманский полуостров \nТамань и близлежащие \nМыс Тузла \nОпасность по БПЛА \nКраснодарский край",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-09T08:00:43+00:00",
+    "expires_at": "2026-12-09T09:00:43+00:00",
     "count": null,
     "count_approx": false
   }
