@@ -1,71 +1,5 @@
 [
   {
-    "id": "kupolrussia_160460",
-    "channel": "kupolrussia",
-    "date": "2026-12-08T00:45:20+00:00",
-    "text": "Республика Татарстан\n3 оБЪЯВЛЕН\n\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ `` ОПАСНОСТИ\n_@ ПО БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Татарстан",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_271606",
-    "channel": "LPRalarm",
-    "date": "2026-12-08T00:45:22+00:00",
-    "text": "Республика Татарстан\n3 оБЪЯВЛЕН\n\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ `` ОПАСНОСТИ\n_@ ПО БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Татарстан",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_113640",
-    "channel": "vrv_radar",
-    "date": "2026-12-08T01:00:50+00:00",
-    "text": "Список отдельных каналов оповещений по городам, существует риск блокировки основного канала, советуем подписаться на свой город:\n\nСписок в TG\nСписок в MAX",
-    "type": "unknown",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_271607",
-    "channel": "LPRalarm",
-    "date": "2026-12-08T01:04:10+00:00",
-    "text": "Острая Могила \nИ далее в направлении \nХрящеватое \nТревога по БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_160461",
-    "channel": "kupolrussia",
-    "date": "2026-12-08T01:04:17+00:00",
-    "text": "Острая Могила \nИ далее в направлении \nХрящеватое \nТревога по БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_113641",
-    "channel": "vrv_radar",
-    "date": "2026-12-08T01:06:56+00:00",
-    "text": "Саратовская область\nПензенская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Саратовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "locatorru_98074",
     "channel": "locatorru",
     "date": "2026-12-08T01:12:50+00:00",
@@ -21998,5 +21932,71 @@
     "region": null,
     "lat": 54.3750277,
     "lon": 38.5167643
+  },
+  {
+    "id": "LPRalarm_272123_Белгородский",
+    "channel": "LPRalarm",
+    "date": "2026-12-09T14:04:39+00:00",
+    "text": "Никольское и близлежащие \nТревога по БПЛА Хорнет \nБелгородский район",
+    "type": "drone",
+    "location_name": "Белгородский",
+    "region": null,
+    "lat": 54.3750277,
+    "lon": 38.5167643
+  },
+  {
+    "id": "kupolrussia_161051",
+    "channel": "kupolrussia",
+    "date": "2026-12-09T14:05:05+00:00",
+    "text": "Зарубино\nНикольское\nНовая Нелидовка\nИ близлежащие \nОпасность по БПЛА \nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_272124_Белгородский",
+    "channel": "LPRalarm",
+    "date": "2026-12-09T14:05:44+00:00",
+    "text": "Трасса: Никольское– Таврово, всем стоп движение! В небе два ударных Бпла\nБелгородский район",
+    "type": "drone",
+    "location_name": "Белгородский",
+    "region": null,
+    "lat": 54.3750277,
+    "lon": 38.5167643
+  },
+  {
+    "id": "LPRalarm_272124_Таврово",
+    "channel": "LPRalarm",
+    "date": "2026-12-09T14:05:44+00:00",
+    "text": "Трасса: Никольское– Таврово, всем стоп движение! В небе два ударных Бпла\nБелгородский район",
+    "type": "drone",
+    "location_name": "Таврово",
+    "region": null,
+    "lat": 50.505955,
+    "lon": 36.573505
+  },
+  {
+    "id": "LPRalarm_272124_Бпла",
+    "channel": "LPRalarm",
+    "date": "2026-12-09T14:05:44+00:00",
+    "text": "Трасса: Никольское– Таврово, всем стоп движение! В небе два ударных Бпла\nБелгородский район",
+    "type": "drone",
+    "location_name": "Бпла",
+    "region": null,
+    "lat": 57.6328742,
+    "lon": 39.8309382
+  },
+  {
+    "id": "kupolrussia_161052",
+    "channel": "kupolrussia",
+    "date": "2026-12-09T14:05:52+00:00",
+    "text": "Трасса в направлении Никольское– Таврово\nОпасность по БПЛА \nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
   }
 ]
