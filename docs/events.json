@@ -1,71 +1,5 @@
 [
   {
-    "id": "LPRalarm_271434",
-    "channel": "LPRalarm",
-    "date": "2026-12-07T18:44:10+00:00",
-    "text": "Каланчак и близлежащие тревога по БПЛА \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_160325",
-    "channel": "kupolrussia",
-    "date": "2026-12-07T18:44:14+00:00",
-    "text": "Докучаевск \nСтаробешево\nПопова Балка\nИ близлежащие \nТревога по БПЛА \nИ далее на восток \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_160326",
-    "channel": "kupolrussia",
-    "date": "2026-12-07T18:44:20+00:00",
-    "text": "Брянская область \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_160327",
-    "channel": "kupolrussia",
-    "date": "2026-12-07T18:44:29+00:00",
-    "text": "Каланчак и близлежащие\nтревога по БПЛА \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_271435",
-    "channel": "LPRalarm",
-    "date": "2026-12-07T18:44:42+00:00",
-    "text": "ЛДНР \nОпасность по БПЛА \nПринять меры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_271436",
-    "channel": "LPRalarm",
-    "date": "2026-12-07T18:44:45+00:00",
-    "text": "Луганск с запада тревога по БПЛА на электротяге",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_160328",
     "channel": "kupolrussia",
     "date": "2026-12-07T18:44:52+00:00",
@@ -21998,5 +21932,71 @@
     "region": null,
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "vrv_radar_113888_Борский",
+    "channel": "vrv_radar",
+    "date": "2026-12-09T01:02:56+00:00",
+    "text": "Борский район\nСамарская область\nФиксации БПЛА",
+    "type": "drone",
+    "location_name": "Борский",
+    "region": "Самарская область",
+    "lat": 52.9845388,
+    "lon": 51.7711205
+  },
+  {
+    "id": "locatorru_98227",
+    "channel": "locatorru",
+    "date": "2026-12-09T01:03:03+00:00",
+    "text": "Уфа и близлежащие, Республика Башкортостан - внимание к возможному налёту БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Башкортостан",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_113889",
+    "channel": "vrv_radar",
+    "date": "2026-12-09T01:04:46+00:00",
+    "text": "Республика Башкортостан\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Башкортостан",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_98228",
+    "channel": "locatorru",
+    "date": "2026-12-09T01:08:37+00:00",
+    "text": "Алексеевка, Борский район, Самарская область - пролёты БПЛА в сторону Бузулук, Оренбургской области. Возможно массовый налёт. \n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Самарская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_98229_Оренбург",
+    "channel": "locatorru",
+    "date": "2026-12-09T01:10:15+00:00",
+    "text": "Оренбург, ОГПЗ и близлежащие, Оренбургская область - опасность по БПЛА от Бузулука. \n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": "Оренбург",
+    "region": "Оренбургская область",
+    "lat": 51.7671248,
+    "lon": 55.0978517
+  },
+  {
+    "id": "vrv_radar_113890_Елховский",
+    "channel": "vrv_radar",
+    "date": "2026-12-09T01:13:29+00:00",
+    "text": "Елховский район\nСамарская область\nФиксация БПЛА",
+    "type": "drone",
+    "location_name": "Елховский",
+    "region": "Самарская область",
+    "lat": 53.9129714,
+    "lon": 50.2656856
   }
 ]
