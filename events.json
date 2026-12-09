@@ -1,16 +1,5 @@
 [
   {
-    "id": "LPRalarm_271433",
-    "channel": "LPRalarm",
-    "date": "2026-12-07T18:43:50+00:00",
-    "text": "Брянская область \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_271434",
     "channel": "LPRalarm",
     "date": "2026-12-07T18:44:10+00:00",
@@ -21996,6 +21985,17 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Волгоградская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_113887",
+    "channel": "vrv_radar",
+    "date": "2026-12-09T01:00:58+00:00",
+    "text": "Список отдельных каналов оповещений по городам, существует риск блокировки основного канала, советуем подписаться на свой город:\n\nСписок в TG\nСписок в MAX",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
