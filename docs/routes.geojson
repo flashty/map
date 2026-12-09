@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-09T18:09:31+00:00",
+        "last_updated": "2026-12-09T18:49:06+00:00",
+        "path_labels": [
+          "Тамань (Краснодарский край)",
+          "Крымский (Краснодарский край)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.7191326,
+            45.2158646
+          ],
+          [
+            37.896802,
+            44.9624541
+          ]
+        ]
+      }
+    }
+  ]
 }
