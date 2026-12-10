@@ -1,60 +1,5 @@
 [
   {
-    "id": "kupolrussia_160982",
-    "channel": "kupolrussia",
-    "date": "2026-12-09T10:20:15+00:00",
-    "text": "Ростовская область \nКраснодарский край \nРакетная опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_98264",
-    "channel": "locatorru",
-    "date": "2026-12-09T10:21:21+00:00",
-    "text": "Брянская область, Калужская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_272034",
-    "channel": "LPRalarm",
-    "date": "2026-12-09T10:21:47+00:00",
-    "text": "Брянская область\nОтбой опасности по БПЛА\n(Рсчс)",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_98265",
-    "channel": "locatorru",
-    "date": "2026-12-09T10:23:56+00:00",
-    "text": "Краснодарский край - ракетная опасность от Таганрог, Матвеев Курган. \n\n📡Локатор России - @locatorru",
-    "type": "missile",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_113933",
-    "channel": "vrv_radar",
-    "date": "2026-12-09T10:24:33+00:00",
-    "text": "Краснодарский край\nРеспублика Адыгея\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
-    "type": "missile",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_272035",
     "channel": "LPRalarm",
     "date": "2026-12-09T10:25:18+00:00",
@@ -21993,6 +21938,61 @@
     "channel": "LPRalarm",
     "date": "2026-12-10T16:13:22+00:00",
     "text": "Новотроицкое, Новоалексеевка, Рыково, Геническ и близлежащие\nОпасность по БПЛА\nВнимание трассы\nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_272671",
+    "channel": "LPRalarm",
+    "date": "2026-12-10T16:19:24+00:00",
+    "text": "Новотроицкое, Новоалексеевка и близлежащие с севера \nОпасность по БПЛА на электротяге \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_272672",
+    "channel": "LPRalarm",
+    "date": "2026-12-10T16:19:47+00:00",
+    "text": "Курская область и близлежащие\nОтбой авиационной ракетной бомбовой опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_161708",
+    "channel": "kupolrussia",
+    "date": "2026-12-10T16:20:10+00:00",
+    "text": "Курская область \nИ близлежащие \nОтбой авиационной ракетной бомбовой опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_161709",
+    "channel": "kupolrussia",
+    "date": "2026-12-10T16:20:22+00:00",
+    "text": "Курская область и близлежащие \nОтбой Авиационной Ракетной бомбовой опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_161710",
+    "channel": "kupolrussia",
+    "date": "2026-12-10T16:26:41+00:00",
+    "text": "Новоалексеевка \nРыково \nГеническ \nГеническая Горка \nИ близлежащие \nОпасность по БПЛА \nХерсонская область РФ",
     "type": "drone",
     "location_name": null,
     "region": "Херсонская область",
