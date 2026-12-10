@@ -1,93 +1,5 @@
 [
   {
-    "id": "LPRalarm_271854",
-    "channel": "LPRalarm",
-    "date": "2026-12-08T19:24:07+00:00",
-    "text": "Группа БПЛА в направлении Снежное\nАнтрацит\nРовеньки \nЛДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_160744",
-    "channel": "kupolrussia",
-    "date": "2026-12-08T19:24:10+00:00",
-    "text": "Раздольненский район \nРайон Бакальской косы\nИ близлежащие \nТревога по МРШ со сбросами \nРеспублика Крым",
-    "type": "alert",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_113785_Острогожский",
-    "channel": "vrv_radar",
-    "date": "2026-12-08T19:24:46+00:00",
-    "text": "Острогожский район\nВоронежская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Острогожский",
-    "region": "Воронежская область",
-    "lat": 50.8584609,
-    "lon": 39.0772421
-  },
-  {
-    "id": "kupolrussia_160745",
-    "channel": "kupolrussia",
-    "date": "2026-12-08T19:24:53+00:00",
-    "text": "Новобогдановка и близлежащие\nМелитопольский МО \nТревога по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_160746",
-    "channel": "kupolrussia",
-    "date": "2026-12-08T19:25:06+00:00",
-    "text": "Север\nЛНР \nЕщё фиксации БПЛА \nПринять меры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_271855",
-    "channel": "LPRalarm",
-    "date": "2026-12-08T19:25:11+00:00",
-    "text": "Мелитополь \nМелитопольский район \nОпасность по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_113786_Шолоховский",
-    "channel": "vrv_radar",
-    "date": "2026-12-08T19:25:37+00:00",
-    "text": "Шолоховский район\nРостовская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Шолоховский",
-    "region": "Ростовская область",
-    "lat": 48.282608,
-    "lon": 41.046478
-  },
-  {
-    "id": "vrv_radar_113787_Верхнедонской",
-    "channel": "vrv_radar",
-    "date": "2026-12-08T19:26:02+00:00",
-    "text": "Верхнедонской район\nРостовская область\nФиксация группы БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Верхнедонской",
-    "region": "Ростовская область",
-    "lat": 49.7991115,
-    "lon": 41.2630916
-  },
-  {
     "id": "vrv_radar_113788_Новохопёрский",
     "channel": "vrv_radar",
     "date": "2026-12-08T19:26:25+00:00",
@@ -21998,5 +21910,93 @@
     "region": null,
     "lat": 51.4645957,
     "lon": 81.5338754
+  },
+  {
+    "id": "locatorru_98374",
+    "channel": "locatorru",
+    "date": "2026-12-10T05:18:44+00:00",
+    "text": "Краснодарский край, Ростовская область - отбой ракетной опасности! \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114031",
+    "channel": "vrv_radar",
+    "date": "2026-12-10T05:19:40+00:00",
+    "text": "Ростовская область\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_272370",
+    "channel": "LPRalarm",
+    "date": "2026-12-10T05:19:55+00:00",
+    "text": "Ростовская область \nОтбой ракетной опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "radar_plus_bpla_16579",
+    "channel": "radar_plus_bpla",
+    "date": "2026-12-10T05:22:27+00:00",
+    "text": "Ростовская область \nотбой Ракетной опасности\n\nНаш ТГ | Канал в MAX",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114032",
+    "channel": "vrv_radar",
+    "date": "2026-12-10T05:24:00+00:00",
+    "text": "Краснодарский край\nРеспублика Адыгея\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_272371",
+    "channel": "LPRalarm",
+    "date": "2026-12-10T05:24:43+00:00",
+    "text": "Краснодарский край \nОтбой ракетной опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_161460",
+    "channel": "kupolrussia",
+    "date": "2026-12-10T05:25:10+00:00",
+    "text": "Ростовская область \nКраснодарский край \nотбой ракетной опасности \n\nрежим повышенного внимания сохраняется",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_161461",
+    "channel": "kupolrussia",
+    "date": "2026-12-10T05:25:29+00:00",
+    "text": "Республика Адыгея\n(Е (ОТБОЙ ©\n| <, `РАКЕТНОЙ ОПАСНОСТИ\n2’ 9’а я",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Адыгея",
+    "lat": null,
+    "lon": null
   }
 ]
