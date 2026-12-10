@@ -12,10 +12,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Сватово и далее в направлении \nБелокуракино \nНовопсков \nОпасность по БПЛА \nЛНР",
+    "text": "Новопсков и близлежащие \nЛНР \nопасность по БПЛА Хорнет",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-10T14:30:51+00:00",
-    "expires_at": "2026-12-10T15:30:51+00:00",
+    "updated_at": "2026-12-10T14:55:05+00:00",
+    "expires_at": "2026-12-10T15:55:05+00:00",
     "count": null,
     "count_approx": false
   },
@@ -69,16 +69,6 @@
     "count": null,
     "count_approx": false
   },
-  "орловск": {
-    "display_name": "Орловская область",
-    "type": "drone",
-    "text": "Орловская область \nОпасность по БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-10T14:25:48+00:00",
-    "expires_at": "2026-12-10T15:25:48+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "курск": {
     "display_name": "Курская область",
     "type": "drone",
@@ -96,6 +86,26 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-10T14:41:41+00:00",
     "expires_at": "2026-12-10T15:41:41+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Чонгар, Херсонская область РФ \nи далее в направлении \nАПП Джанкой \nДжанкой\nРеспублика Крым \nОпасность по БПЛА",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-10T14:56:15+00:00",
+    "expires_at": "2026-12-10T15:56:15+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "крым": {
+    "display_name": "Республика Крым",
+    "type": "drone",
+    "text": "Яснополянское \nЗавет Ленинский и далее в направлении на Джанкой\nОпасность по БПЛА \nРеспублика Крым",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-10T15:00:51+00:00",
+    "expires_at": "2026-12-10T16:00:51+00:00",
     "count": null,
     "count_approx": false
   }
