@@ -12,10 +12,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Белое - Юбилейное - Луганск\nТревога по БПЛА сохраняется\nЛНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-10T09:07:49+00:00",
-    "expires_at": "2026-12-10T10:07:49+00:00",
+    "text": "Луганск и близлежащие \nОпасность по БПЛА \nЛНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-10T09:40:47+00:00",
+    "expires_at": "2026-12-10T10:40:47+00:00",
     "count": null,
     "count_approx": false
   },
@@ -39,26 +39,6 @@
     "count": null,
     "count_approx": false
   },
-  "ростовск": {
-    "display_name": "Ростовской области",
-    "type": "missile",
-    "text": "ЛДНР возможны фиксации ракет в направлении Ростовской области",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-10T09:26:04+00:00",
-    "expires_at": "2026-12-10T10:26:04+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "курск": {
-    "display_name": "Курская область",
-    "type": "missile",
-    "text": "Север Курская область \nОрловская область \n\nРакетная опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-10T08:43:47+00:00",
-    "expires_at": "2026-12-10T09:43:47+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
@@ -76,16 +56,6 @@
     "channel": "radarrussiia",
     "updated_at": "2026-12-10T08:51:14+00:00",
     "expires_at": "2026-12-10T09:51:14+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "калужск": {
-    "display_name": "Калужская область",
-    "type": "missile",
-    "text": "Тульская область \nКалужская область \nЛипецкая область \nРакетная опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-10T08:44:08+00:00",
-    "expires_at": "2026-12-10T09:44:08+00:00",
     "count": null,
     "count_approx": false
   },
@@ -141,11 +111,11 @@
   },
   "запорожск": {
     "display_name": "Запорожская область",
-    "type": "missile",
-    "text": "Запорожская область РФ от Васильевки до Великой Новоселки ДНР \n\nВнимание по ракетам",
+    "type": "drone",
+    "text": "Трасса Р-280\nНовоивановка - Приазовское\nТревога по БПЛА\nЗапорожская область РФ",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-10T09:30:14+00:00",
-    "expires_at": "2026-12-10T10:30:14+00:00",
+    "updated_at": "2026-12-10T09:34:28+00:00",
+    "expires_at": "2026-12-10T10:34:28+00:00",
     "count": null,
     "count_approx": false
   }

@@ -1,82 +1,5 @@
 [
   {
-    "id": "kupolrussia_160830_Суземский",
-    "channel": "kupolrussia",
-    "date": "2026-12-08T20:55:47+00:00",
-    "text": "Суземский район\nКлинцовский район \nБрянская область \nТревога по БПЛА сохраняется \nЕщё фиксации от Гг",
-    "type": "drone",
-    "location_name": "Суземский",
-    "region": "Брянская область",
-    "lat": 52.410945,
-    "lon": 34.0616231
-  },
-  {
-    "id": "kupolrussia_160830_Клинцовский",
-    "channel": "kupolrussia",
-    "date": "2026-12-08T20:55:47+00:00",
-    "text": "Суземский район\nКлинцовский район \nБрянская область \nТревога по БПЛА сохраняется \nЕщё фиксации от Гг",
-    "type": "drone",
-    "location_name": "Клинцовский",
-    "region": "Брянская область",
-    "lat": 52.7061238,
-    "lon": 32.0310118
-  },
-  {
-    "id": "kupolrussia_160831",
-    "channel": "kupolrussia",
-    "date": "2026-12-08T20:55:49+00:00",
-    "text": "Клинцы \nИ близлежащие \nТревога по БПЛА сохраняется\nБрянская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_160832_Унечский",
-    "channel": "kupolrussia",
-    "date": "2026-12-08T20:56:55+00:00",
-    "text": "Унечский район \nБрянская область \nТревога по БПЛА сохраняется",
-    "type": "drone",
-    "location_name": "Унечский",
-    "region": "Брянская область",
-    "lat": 52.8313819,
-    "lon": 32.8245377
-  },
-  {
-    "id": "kupolrussia_160833",
-    "channel": "kupolrussia",
-    "date": "2026-12-08T20:57:46+00:00",
-    "text": "Васильевка, Токмак и близлежащие\nТревога по БПЛА\nЗапорожская область ПФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_113825_Даниловский",
-    "channel": "vrv_radar",
-    "date": "2026-12-08T20:57:50+00:00",
-    "text": "Даниловский район\nВолгоградская область\nФиксация группы БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Даниловский",
-    "region": "Волгоградская область",
-    "lat": 50.3816533,
-    "lon": 44.1307373
-  },
-  {
-    "id": "kupolrussia_160834",
-    "channel": "kupolrussia",
-    "date": "2026-12-08T20:57:52+00:00",
-    "text": "ЛНР. Угроза атаки БПЛА. \nВ границах муниципальных округов: Антрацитовский, Перевальский, Свердловский и городов Ровеньки, Красный Луч, Алчевск\n\nРСЧС",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_271912",
     "channel": "LPRalarm",
     "date": "2026-12-08T20:57:55+00:00",
@@ -21996,6 +21919,83 @@
     "type": "missile",
     "location_name": null,
     "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_161532",
+    "channel": "kupolrussia",
+    "date": "2026-12-10T09:33:32+00:00",
+    "text": "Курская область и близлежащие \nОтбой авиационной ракетно бомбовая опасность",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_161533",
+    "channel": "kupolrussia",
+    "date": "2026-12-10T09:33:36+00:00",
+    "text": "Новоивановка - Приазовское \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_272487",
+    "channel": "LPRalarm",
+    "date": "2026-12-10T09:34:28+00:00",
+    "text": "Трасса Р-280\nНовоивановка - Приазовское\nТревога по БПЛА\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_272488",
+    "channel": "LPRalarm",
+    "date": "2026-12-10T09:39:34+00:00",
+    "text": "Ростовская область отбой ракетной опасности \n\nРежим готовности к возможному объявлению повторной",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_272489",
+    "channel": "LPRalarm",
+    "date": "2026-12-10T09:40:47+00:00",
+    "text": "Луганск и близлежащие\nТревога по БПЛА сохраняется",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_161534",
+    "channel": "kupolrussia",
+    "date": "2026-12-10T09:40:47+00:00",
+    "text": "Луганск и близлежащие \nОпасность по БПЛА \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "radarrussiia_104257",
+    "channel": "radarrussiia",
+    "date": "2026-12-10T09:41:16+00:00",
+    "text": "⁣Отбой ракетной опасности по всем ранее объявленным регионам.\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
