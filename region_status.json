@@ -19,16 +19,6 @@
     "count": null,
     "count_approx": false
   },
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "Раздольненский район \nЧерноморский район \nВнимание по БПЛА с моря.\nПри непосредственной угрозе оповестим.\nРеспублика Крым",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-10T13:32:13+00:00",
-    "expires_at": "2026-12-10T14:32:13+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "белгородск": {
     "display_name": "Белгородская область",
     "type": "drone",
@@ -96,6 +86,16 @@
     "channel": "locatorru",
     "updated_at": "2026-12-10T14:25:29+00:00",
     "expires_at": "2026-12-10T15:25:29+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "краснодарск": {
+    "display_name": "Краснодарский край",
+    "type": "drone",
+    "text": "Причерноморье Краснодарский край \nВозможно группа БПЛА в обход Крыма",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-10T14:41:41+00:00",
+    "expires_at": "2026-12-10T15:41:41+00:00",
     "count": null,
     "count_approx": false
   }
