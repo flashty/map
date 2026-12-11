@@ -12,10 +12,10 @@
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Донецк и ближайшие, тревога по БПЛА\nДНР",
+    "text": "Донецк ДНР и близлежащие \nТревога по БПЛА сохраняется",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-11T02:39:22+00:00",
-    "expires_at": "2026-12-11T03:39:22+00:00",
+    "updated_at": "2026-12-11T03:24:17+00:00",
+    "expires_at": "2026-12-11T04:24:17+00:00",
     "count": null,
     "count_approx": false
   },
@@ -26,6 +26,36 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-11T02:42:26+00:00",
     "expires_at": "2026-12-11T03:42:26+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "ростовск": {
+    "display_name": "Ростовская область",
+    "type": "missile",
+    "text": "Таганрог\nРостовская область\nРакетная опасность",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-11T03:28:21+00:00",
+    "expires_at": "2026-12-11T04:28:21+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "запорожск": {
+    "display_name": "Запорожская область",
+    "type": "drone",
+    "text": "Луначарское Бердянск- Червоное поле \nОпасность по БПЛА и Фпв \nЗапорожская область РФ",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-11T03:26:18+00:00",
+    "expires_at": "2026-12-11T04:26:18+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "курск": {
+    "display_name": "Курская область",
+    "type": "missile",
+    "text": "ЛДНР\nКурская область и близлежащие\nАвиационная, ракетная, бомбовая опасность\nАвиация врага в районе Житомира",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-11T03:30:51+00:00",
+    "expires_at": "2026-12-11T04:30:51+00:00",
     "count": null,
     "count_approx": false
   }
