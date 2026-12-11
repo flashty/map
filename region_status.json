@@ -22,10 +22,10 @@
   "нижегородск": {
     "display_name": "Нижегородская область",
     "type": "drone",
-    "text": "Дзержинск\nНижегородская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-11T23:16:23+00:00",
-    "expires_at": "2026-12-12T00:16:23+00:00",
+    "text": "Дзержинск\nНижегородская область\nОпасность по БПЛА от Павлово\n\nНаш ТГ | Канал в MAX",
+    "channel": "radar_plus_bpla",
+    "updated_at": "2026-12-11T23:34:16+00:00",
+    "expires_at": "2026-12-12T00:34:16+00:00",
     "count": null,
     "count_approx": false
   },
@@ -76,6 +76,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-11T23:27:43+00:00",
     "expires_at": "2026-12-12T00:27:43+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "крым": {
+    "display_name": "Республика Крым",
+    "type": "drone",
+    "text": "Красногвардейское, Гвардейское и близлежащие тревога по МРШ со сбросами БПЛА и ФПВ \nРеспублика Крым",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-11T23:41:01+00:00",
+    "expires_at": "2026-12-12T00:41:01+00:00",
     "count": null,
     "count_approx": false
   }
