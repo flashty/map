@@ -1,14 +1,4 @@
 {
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "drone",
-    "text": "Горловка \nУглегорск \nДебальцево \nОпасность по БПЛА Хорнет \nДНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-11T06:01:04+00:00",
-    "expires_at": "2026-12-11T07:01:04+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "alert",
@@ -16,16 +6,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-11T06:19:46+00:00",
     "expires_at": "2026-12-11T07:19:46+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "херсонск": {
-    "display_name": "Херсонская область",
-    "type": "drone",
-    "text": "С севера в направлении Чаплынка фиксации БПЛА \nХерсонская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-11T05:56:46+00:00",
-    "expires_at": "2026-12-11T06:56:46+00:00",
     "count": null,
     "count_approx": false
   },
@@ -39,16 +19,6 @@
     "count": null,
     "count_approx": false
   },
-  "луганск": {
-    "display_name": "Луганская область",
-    "type": "missile",
-    "text": "Северные районы ЛНР возможно фиксация ракет или реактивных БПЛА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-11T06:44:45+00:00",
-    "expires_at": "2026-12-11T07:44:45+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "белгородск": {
     "display_name": "Белгородская область",
     "type": "drone",
@@ -56,6 +26,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-11T06:37:16+00:00",
     "expires_at": "2026-12-11T07:37:16+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Старобельск и близлежащие \nОпасность по БПЛА \nОсобое внимание трассы \nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-11T06:58:55+00:00",
+    "expires_at": "2026-12-11T07:58:55+00:00",
     "count": null,
     "count_approx": false
   }
