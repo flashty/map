@@ -1,93 +1,5 @@
 [
   {
-    "id": "LPRalarm_272380",
-    "channel": "LPRalarm",
-    "date": "2026-12-10T05:45:20+00:00",
-    "text": "Бердянск, Осипенко и далее на Червоное Поле в направлении ДНР \nТревога по БПЛА трасса Р-280",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_272381",
-    "channel": "LPRalarm",
-    "date": "2026-12-10T05:45:57+00:00",
-    "text": "Трасса Р 280\nЛуначарское -Осипенко-Червоно Поле \nВысокая активность БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_161468",
-    "channel": "kupolrussia",
-    "date": "2026-12-10T05:50:23+00:00",
-    "text": "трасса Счастье-Широкий\nЛНР \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_272382",
-    "channel": "LPRalarm",
-    "date": "2026-12-10T05:50:55+00:00",
-    "text": "Трасса Счастье-Широкий\nТревога по БПЛА\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_272383",
-    "channel": "LPRalarm",
-    "date": "2026-12-10T05:53:27+00:00",
-    "text": "Трасса Р 280 \nПриазовское Инзовка Приморск \nА/дорога Ботиево Райновка- Орловка \nОпасность по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_272384",
-    "channel": "LPRalarm",
-    "date": "2026-12-10T05:53:37+00:00",
-    "text": "Горловка и близлежащие \nОпасность по БПЛА и ФПВ с запада \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_161469",
-    "channel": "kupolrussia",
-    "date": "2026-12-10T05:55:24+00:00",
-    "text": "Горловка и близлежащие \nДНР \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_161470",
-    "channel": "kupolrussia",
-    "date": "2026-12-10T05:59:07+00:00",
-    "text": "Республика Крым \nотбой опасности по ранее объявленным",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_272385",
     "channel": "LPRalarm",
     "date": "2026-12-10T06:04:26+00:00",
@@ -21996,6 +21908,94 @@
     "type": "unknown",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114237",
+    "channel": "vrv_radar",
+    "date": "2026-12-11T04:32:23+00:00",
+    "text": "Ростовская область\nОпасность по МВШ\n\nКарта опасностей - radar-vrv.ru",
+    "type": "alert",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114238",
+    "channel": "vrv_radar",
+    "date": "2026-12-11T04:33:31+00:00",
+    "text": "Ленинградская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ленинградская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_162154",
+    "channel": "kupolrussia",
+    "date": "2026-12-11T04:35:17+00:00",
+    "text": "Ленинградская область\n4 ( ОТБОЙ (7)\n‚27 № | ОПАСНОСТИ ПО БПЛА\n’ 4 ’ т т бб’ хХ",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ленинградская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_272922",
+    "channel": "LPRalarm",
+    "date": "2026-12-11T04:35:37+00:00",
+    "text": "ДНР южные районы тревога по БПЛА сохраняется \n\nМариуполь, Новоазовск и далее на Таганрог соблюдаем меры безопасности",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114239",
+    "channel": "vrv_radar",
+    "date": "2026-12-11T04:36:07+00:00",
+    "text": "Псковская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Псковская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_162155",
+    "channel": "kupolrussia",
+    "date": "2026-12-11T04:37:24+00:00",
+    "text": "Псковская область\n4 ( ОТБОЙ (7)\n‚27 № | ОПАСНОСТИ ПО БПЛА\n’ 4 ’ т т бб’ хХ",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Псковская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114240",
+    "channel": "vrv_radar",
+    "date": "2026-12-11T04:37:40+00:00",
+    "text": "Новгородская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Новгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_162156",
+    "channel": "kupolrussia",
+    "date": "2026-12-11T04:38:44+00:00",
+    "text": "Новгородская область\n4 ( ОТБОЙ (7)\n‚27 № | ОПАСНОСТИ ПО БПЛА\n’ 4 ’ т т бб’ хХ",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Новгородская область",
     "lat": null,
     "lon": null
   }

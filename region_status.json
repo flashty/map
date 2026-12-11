@@ -2,10 +2,10 @@
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Мариуполь и близлежащие \nОпасность по БПЛА сохраняется \nДНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-11T04:23:31+00:00",
-    "expires_at": "2026-12-11T05:23:31+00:00",
+    "text": "ДНР южные районы тревога по БПЛА сохраняется \n\nМариуполь, Новоазовск и далее на Таганрог соблюдаем меры безопасности",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-11T04:35:37+00:00",
+    "expires_at": "2026-12-11T05:35:37+00:00",
     "count": null,
     "count_approx": false
   },
@@ -19,43 +19,13 @@
     "count": null,
     "count_approx": false
   },
-  "псковск": {
-    "display_name": "Псковская область",
-    "type": "drone",
-    "text": "Полюсса, Псковская область - ещё фиксации БПЛА в направлении Усть-Луга, Ленинградская область. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-11T03:49:09+00:00",
-    "expires_at": "2026-12-11T04:49:09+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "брянск": {
-    "display_name": "Брянская область",
-    "type": "drone",
-    "text": "Брянская область \nОпасность по БПЛА сохраняется",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-11T03:38:01+00:00",
-    "expires_at": "2026-12-11T04:38:01+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "ленинградск": {
-    "display_name": "Ленинградская область",
-    "type": "drone",
-    "text": "Ленинградская область \nОпасность по БПЛА сохраняется",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-11T04:27:26+00:00",
-    "expires_at": "2026-12-11T05:27:26+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "ростовск": {
     "display_name": "Ростовская область",
     "type": "alert",
-    "text": "Южная часть Ростовская область \nОпасность по МРШ со сбросами",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-11T04:26:17+00:00",
-    "expires_at": "2026-12-11T05:26:17+00:00",
+    "text": "Ростовская область\nОпасность по МВШ\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-11T04:32:23+00:00",
+    "expires_at": "2026-12-11T05:32:23+00:00",
     "count": null,
     "count_approx": false
   }
