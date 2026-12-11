@@ -1,71 +1,5 @@
 [
   {
-    "id": "LPRalarm_272359",
-    "channel": "LPRalarm",
-    "date": "2026-12-10T04:39:48+00:00",
-    "text": "Трасса Алчевск-Луганск и примыкающие а/дороги \nТревога по БПЛА Хорнет\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_272360_Саки",
-    "channel": "LPRalarm",
-    "date": "2026-12-10T04:40:05+00:00",
-    "text": "Саки, Новофедоровка, Николаевка, Фрунзе с моря тревога по реактивным БПЛА с направления от Витино",
-    "type": "drone",
-    "location_name": "Саки",
-    "region": null,
-    "lat": 55.472233,
-    "lon": 31.545233
-  },
-  {
-    "id": "LPRalarm_272360_Новофедоровка",
-    "channel": "LPRalarm",
-    "date": "2026-12-10T04:40:05+00:00",
-    "text": "Саки, Новофедоровка, Николаевка, Фрунзе с моря тревога по реактивным БПЛА с направления от Витино",
-    "type": "drone",
-    "location_name": "Новофедоровка",
-    "region": null,
-    "lat": 53.504868,
-    "lon": 54.643913
-  },
-  {
-    "id": "LPRalarm_272360_Николаевка",
-    "channel": "LPRalarm",
-    "date": "2026-12-10T04:40:05+00:00",
-    "text": "Саки, Новофедоровка, Николаевка, Фрунзе с моря тревога по реактивным БПЛА с направления от Витино",
-    "type": "drone",
-    "location_name": "Николаевка",
-    "region": null,
-    "lat": 56.5199581,
-    "lon": 38.6394148
-  },
-  {
-    "id": "LPRalarm_272360_Витино",
-    "channel": "LPRalarm",
-    "date": "2026-12-10T04:40:05+00:00",
-    "text": "Саки, Новофедоровка, Николаевка, Фрунзе с моря тревога по реактивным БПЛА с направления от Витино",
-    "type": "drone",
-    "location_name": "Витино",
-    "region": null,
-    "lat": 59.654148,
-    "lon": 29.713718
-  },
-  {
-    "id": "kupolrussia_161451",
-    "channel": "kupolrussia",
-    "date": "2026-12-10T04:40:16+00:00",
-    "text": "трасса Алчевск-Луганск\nЛНР \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_272361",
     "channel": "LPRalarm",
     "date": "2026-12-10T04:42:39+00:00",
@@ -21996,6 +21930,72 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Тульская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114219_Тосненский",
+    "channel": "vrv_radar",
+    "date": "2026-12-11T02:16:33+00:00",
+    "text": "Тосно\nТосненский район\nЛенинградская область\nФиксации БПЛА",
+    "type": "drone",
+    "location_name": "Тосненский",
+    "region": "Ленинградская область",
+    "lat": 59.3687216,
+    "lon": 31.0562005
+  },
+  {
+    "id": "vrv_radar_114220_Гатчинский",
+    "channel": "vrv_radar",
+    "date": "2026-12-11T02:17:06+00:00",
+    "text": "Гатчинский район\nЛенинградская область\nСбитие БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": "Гатчинский",
+    "region": "Ленинградская область",
+    "lat": 59.5633078,
+    "lon": 30.1059744
+  },
+  {
+    "id": "vrv_radar_114221",
+    "channel": "vrv_radar",
+    "date": "2026-12-11T02:19:23+00:00",
+    "text": "Ростовская область\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114222",
+    "channel": "vrv_radar",
+    "date": "2026-12-11T02:19:37+00:00",
+    "text": "Липецкая область\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Липецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114223",
+    "channel": "vrv_radar",
+    "date": "2026-12-11T02:28:56+00:00",
+    "text": "Ростовская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_98540",
+    "channel": "locatorru",
+    "date": "2026-12-11T02:29:09+00:00",
+    "text": "Ростовская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
     "lat": null,
     "lon": null
   }
