@@ -1,4 +1,80 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-11T10:23:00+00:00",
+        "last_updated": "2026-12-11T10:58:40+00:00",
+        "path_labels": [
+          "Нечаевка",
+          "Ракитянский (Белгородская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.5632731,
+            50.8652692
+          ],
+          [
+            35.9006134,
+            50.8380326
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-11T10:23:00+00:00",
+        "last_updated": "2026-12-11T10:58:05+00:00",
+        "path_labels": [
+          "Бочковка",
+          "Ивнянский (Белгородская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.5651609,
+            50.3698132
+          ],
+          [
+            36.2197073,
+            51.0201731
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-11T10:32:23+00:00",
+        "last_updated": "2026-12-11T10:58:05+00:00",
+        "path_labels": [
+          "Белгородского",
+          "Яковлевский (Белгородская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.591272,
+            50.6410277
+          ],
+          [
+            36.2290154,
+            50.7321022
+          ]
+        ]
+      }
+    }
+  ]
 }
