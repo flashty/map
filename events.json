@@ -1,49 +1,5 @@
 [
   {
-    "id": "LPRalarm_273121",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T11:20:14+00:00",
-    "text": "Николаевская область \nПротивник готовит пуски БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Николаевская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_98577_Почеп",
-    "channel": "locatorru",
-    "date": "2026-12-11T11:21:19+00:00",
-    "text": "Почеп, Брянская область - опасность по БПЛА.\n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Почеп",
-    "region": "Брянская область",
-    "lat": 52.9287784,
-    "lon": 33.4544207
-  },
-  {
-    "id": "kupolrussia_162344",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T11:25:42+00:00",
-    "text": "Рохманово и близлежащие \nТревога по БПЛА \nИ далее в направлении \nСеверо-Восток \nБрянская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273122",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T11:25:44+00:00",
-    "text": "Новокиевка в направлении Каланчак опасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_273123",
     "channel": "LPRalarm",
     "date": "2026-12-11T11:26:45+00:00",
@@ -21996,6 +21952,50 @@
     "type": "drone",
     "location_name": null,
     "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114797",
+    "channel": "vrv_radar",
+    "date": "2026-12-12T02:33:42+00:00",
+    "text": "Ростовская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_98692",
+    "channel": "locatorru",
+    "date": "2026-12-12T02:33:55+00:00",
+    "text": "Ростовская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_162880",
+    "channel": "kupolrussia",
+    "date": "2026-12-12T02:34:02+00:00",
+    "text": "Ростовская область \nотбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273413",
+    "channel": "LPRalarm",
+    "date": "2026-12-12T02:35:01+00:00",
+    "text": "Ростовская область\nОтбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
     "lat": null,
     "lon": null
   }
