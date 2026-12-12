@@ -1,93 +1,5 @@
 [
   {
-    "id": "LPRalarm_273086_Бочковка",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T10:23:00+00:00",
-    "text": "Нечаевка,Бочковка,Ровенёк\nТревога по БПЛА \nБелгородский район",
-    "type": "drone",
-    "location_name": "Бочковка",
-    "region": null,
-    "lat": 50.3698132,
-    "lon": 36.5651609
-  },
-  {
-    "id": "kupolrussia_162313",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T10:30:38+00:00",
-    "text": "Мелитополь и близлежащие \nЗапорожская область РФ \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273087_Белгородского",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T10:32:23+00:00",
-    "text": "В направлении Красного Хутора Белгородского района \nЕщё фиксации БПЛА",
-    "type": "drone",
-    "location_name": "Белгородского",
-    "region": null,
-    "lat": 50.6410277,
-    "lon": 36.591272
-  },
-  {
-    "id": "kupolrussia_162314",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T10:36:04+00:00",
-    "text": "Белгородская область \nБрянская область \nОрловская область \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273088_Белгородский",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T10:36:16+00:00",
-    "text": "Октябрьский \nБелгородский район \nУдарный БПЛА в направлении",
-    "type": "drone",
-    "location_name": "Белгородский",
-    "region": null,
-    "lat": 54.3750277,
-    "lon": 38.5167643
-  },
-  {
-    "id": "kupolrussia_162315",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T10:37:50+00:00",
-    "text": "Мелитопольский район \nОпасность по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273089",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T10:38:38+00:00",
-    "text": "Мелитополь\nМелитопольский район \nОпасность по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273090",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T10:40:16+00:00",
-    "text": "От Антрацит в направлении Ровеньки \nОпасность по БПЛА \nОсобое внимание трассы \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "radarrussiia_104311",
     "channel": "radarrussiia",
     "date": "2026-12-11T10:42:16+00:00",
@@ -21998,5 +21910,93 @@
     "region": "Московская область",
     "lat": 56.7362705,
     "lon": 37.1623696
+  },
+  {
+    "id": "vrv_radar_114769_Клин",
+    "channel": "vrv_radar",
+    "date": "2026-12-11T23:47:26+00:00",
+    "text": "ГО Клин\nМосковская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Клин",
+    "region": "Московская область",
+    "lat": 56.3353282,
+    "lon": 36.7346463
+  },
+  {
+    "id": "vrv_radar_114770_Кимрский",
+    "channel": "vrv_radar",
+    "date": "2026-12-11T23:47:43+00:00",
+    "text": "Кимрский район\nТверская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Кимрский",
+    "region": "Тверская область",
+    "lat": 57.0385963,
+    "lon": 37.1790279
+  },
+  {
+    "id": "vrv_radar_114771_Дубна",
+    "channel": "vrv_radar",
+    "date": "2026-12-11T23:50:31+00:00",
+    "text": "ГО Дубна\nМосковская область\nСбитие БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": "Дубна",
+    "region": "Московская область",
+    "lat": 56.7362705,
+    "lon": 37.1623696
+  },
+  {
+    "id": "vrv_radar_114772_Угличский",
+    "channel": "vrv_radar",
+    "date": "2026-12-11T23:56:00+00:00",
+    "text": "Угличский район\nЯрославская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Угличский",
+    "region": "Ярославская область",
+    "lat": 57.2253218,
+    "lon": 38.2265618
+  },
+  {
+    "id": "kupolrussia_162856",
+    "channel": "kupolrussia",
+    "date": "2026-12-11T23:56:10+00:00",
+    "text": "Дубна и близлежащие \nМосковская область \nмеры безопасности",
+    "type": "alert",
+    "location_name": null,
+    "region": "Московская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_162857",
+    "channel": "kupolrussia",
+    "date": "2026-12-12T00:00:23+00:00",
+    "text": "Луганск и близлежащие \nЛНР \nвнимание по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_98676",
+    "channel": "locatorru",
+    "date": "2026-12-12T00:00:39+00:00",
+    "text": "Ярославская область:\n\nК Мышкину подходит БПЛА с юга.\n\nВ районе Заячий-Холм, Гаврилов-Ямский район движение от 2 БПЛА в сторону г.Ярославль.\n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Ярославская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273403",
+    "channel": "LPRalarm",
+    "date": "2026-12-12T00:01:16+00:00",
+    "text": "Юбилейное, Луганск и близлежащие\nОпасность по единичным БПЛА \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
   }
 ]
