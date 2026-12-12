@@ -1,71 +1,5 @@
 [
   {
-    "id": "LPRalarm_273183",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T12:44:41+00:00",
-    "text": "Белгород, Белгородский район и ситуативно Белгородская область! \nРакетная опасность! Займите Безопасные места!\n\n\nПотенциальная опасность для Курской области и Воронежской области",
-    "type": "missile",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_162418",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T12:45:01+00:00",
-    "text": "Белгородская область \nРакетная опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273184",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T12:45:23+00:00",
-    "text": "Валуйский округ ракетная тревога",
-    "type": "missile",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_98597_Валуйки",
-    "channel": "locatorru",
-    "date": "2026-12-11T12:45:30+00:00",
-    "text": "Валуйки, Белгородская область - пуски по вашему направлению! \n\n📡Локатор России - @locatorru",
-    "type": "unknown",
-    "location_name": "Валуйки",
-    "region": "Белгородская область",
-    "lat": 50.211296,
-    "lon": 38.100227
-  },
-  {
-    "id": "kupolrussia_162419",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T12:45:36+00:00",
-    "text": "Валуйский МО\nВалуйки \nРакетная опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273185",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T12:45:49+00:00",
-    "text": "Север ЛНР ракетная опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "vrv_radar_114270",
     "channel": "vrv_radar",
     "date": "2026-12-11T12:45:51+00:00",
@@ -21996,6 +21930,72 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "radar_plus_bpla_16639",
+    "channel": "radar_plus_bpla",
+    "date": "2026-12-12T12:18:45+00:00",
+    "text": "Краснодарский край \nОтбой беспилотной опасности\n\nНаш ТГ | Канал в MAX",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273498",
+    "channel": "LPRalarm",
+    "date": "2026-12-12T12:20:12+00:00",
+    "text": "18+ В видео присутствует  нецензурная лексика.\n\nВ современном мире, где технологии развиваются с невероятной скоростью, появляются и новые, более изощренные виды вооружений. Одной из таких тревожных новинок являются мины нового поколения, способные срабатывать на изменение магнитного поля.\n\nКак это работает?\n\nЭти мины оснащены высокочувствительными датчиками, которые реагируют на малейшие колебания магнитного поля. Это означает, что они могут быть активированы не только приближением человека или",
+    "type": "alert",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_162958",
+    "channel": "kupolrussia",
+    "date": "2026-12-12T12:20:51+00:00",
+    "text": "Ульяновка и далее на восток \nФиксации БПЛА Хорнет \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273499",
+    "channel": "LPRalarm",
+    "date": "2026-12-12T12:23:28+00:00",
+    "text": "Скадовский район Ульяновка и далее над трассой в направлении перекресток Корчма, Каланчак \nТревога по БПЛА Хорнет \n\nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_162959",
+    "channel": "kupolrussia",
+    "date": "2026-12-12T12:25:22+00:00",
+    "text": "Скадовский район и близлежащие \nОпасность по БПЛА Хорнет \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_162960",
+    "channel": "kupolrussia",
+    "date": "2026-12-12T12:31:16+00:00",
+    "text": "Грушевка\nКорчма \nОпасность по БПЛА Хорнет \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
     "lat": null,
     "lon": null
   }
