@@ -2,10 +2,10 @@
   "воронежск": {
     "display_name": "Воронежская область",
     "type": "drone",
-    "text": "От Кантемировки, на Россошь, Павловск\nМалочисленные группы БПЛА\nСоблюдать меры безопасности\nВоронежская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-12T18:03:27+00:00",
-    "expires_at": "2026-12-12T19:03:27+00:00",
+    "text": "Острогожский район\nВоронежская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-12T18:25:30+00:00",
+    "expires_at": "2026-12-12T19:25:30+00:00",
     "count": null,
     "count_approx": false
   },
@@ -56,6 +56,46 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-12T18:13:33+00:00",
     "expires_at": "2026-12-12T19:13:33+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "missile",
+    "text": "Чаплынка и близлежащие \nРакетная опасность \nХерсонская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-12T18:29:24+00:00",
+    "expires_at": "2026-12-12T19:29:24+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "краснодарск": {
+    "display_name": "Краснодарский край",
+    "type": "drone",
+    "text": "Туапсе и близлежащие\nКраснодарский край\nФиксация БПЛА в вашем направлении",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-12T18:28:32+00:00",
+    "expires_at": "2026-12-12T19:28:32+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "адыгея": {
+    "display_name": "Республика Адыгея",
+    "type": "drone",
+    "text": "Краснодарский край\nРеспублика Адыгея\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-12T18:27:33+00:00",
+    "expires_at": "2026-12-12T19:27:33+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "крым": {
+    "display_name": "Республика Крым",
+    "type": "missile",
+    "text": "Север\nРеспублика Крым \nРакетная опасность",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-12T18:29:32+00:00",
+    "expires_at": "2026-12-12T19:29:32+00:00",
     "count": null,
     "count_approx": false
   }
