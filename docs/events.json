@@ -1,71 +1,5 @@
 [
   {
-    "id": "locatorru_98573",
-    "channel": "locatorru",
-    "date": "2026-12-11T11:05:43+00:00",
-    "text": "Белгородская область - отбой ракетной опасности! \n\n📡  Локатор России - @locatorru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273113",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T11:05:56+00:00",
-    "text": "Шебекино \nБелгородская область \nОтбой ракетной опасности",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_162332",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T11:06:06+00:00",
-    "text": "Белгородская область \nОтбой Ракетной опасности",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_162333",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T11:07:09+00:00",
-    "text": "Северодонецк и ближайшее \nЛНР \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_98574_Прохоровский",
-    "channel": "locatorru",
-    "date": "2026-12-11T11:08:37+00:00",
-    "text": "Грушки-Первые, Грушки-Вторые, Прохоровский район, Белгородская область - пролёты БПЛА в тыл.\n\n📡  Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Прохоровский",
-    "region": "Белгородская область",
-    "lat": 51.1537288,
-    "lon": 37.0023244
-  },
-  {
-    "id": "locatorru_98574_Первые",
-    "channel": "locatorru",
-    "date": "2026-12-11T11:08:37+00:00",
-    "text": "Грушки-Первые, Грушки-Вторые, Прохоровский район, Белгородская область - пролёты БПЛА в тыл.\n\n📡  Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Первые",
-    "region": "Белгородская область",
-    "lat": 51.011991,
-    "lon": 36.7478469
-  },
-  {
     "id": "locatorru_98574_Вторые",
     "channel": "locatorru",
     "date": "2026-12-11T11:08:37+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273411",
+    "channel": "LPRalarm",
+    "date": "2026-12-12T01:02:15+00:00",
+    "text": "Вербовое\nПологовский район\nИ далее на юго-восток \nОпасность по БПЛА\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114789",
+    "channel": "vrv_radar",
+    "date": "2026-12-12T01:04:01+00:00",
+    "text": "Список отдельных каналов оповещений по городам, существует риск блокировки основного канала, советуем подписаться на свой город:\n\nСписок в TG\nСписок в MAX",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_98687_Ярославль",
+    "channel": "locatorru",
+    "date": "2026-12-12T01:04:59+00:00",
+    "text": "г.Ярославль, НПЗ - пока вроде всё, было 2.\nВ районе Мышкина была фиксация, и в направлении Углич - сейчас пока не видим. \n\n📡Локатор России - @locatorru",
+    "type": "unknown",
+    "location_name": "Ярославль",
+    "region": null,
+    "lat": 57.6263877,
+    "lon": 39.8933705
+  },
+  {
+    "id": "locatorru_98688",
+    "channel": "locatorru",
+    "date": "2026-12-12T01:09:43+00:00",
+    "text": "Моргауши, Чувашская Республика - от 3 БПЛА в направлении Республики Татарстан. \n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика -",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_162871",
+    "channel": "kupolrussia",
+    "date": "2026-12-12T01:10:18+00:00",
+    "text": "Ивановская область\n4 ( ОТБОЙ (7)\n‚27 № | ОПАСНОСТИ ПО БПЛА\n’ 4 ’ т т бб’ хХ",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ивановская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_162872",
+    "channel": "kupolrussia",
+    "date": "2026-12-12T01:12:58+00:00",
+    "text": "Республика Марий-Эл опасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Марий-Эл",
     "lat": null,
     "lon": null
   }
