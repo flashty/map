@@ -1,11 +1,11 @@
 {
   "краснодарск": {
     "display_name": "Краснодарский край",
-    "type": "alert",
-    "text": "АНАПА\nПринять меры безопасности \nКраснодарский край",
+    "type": "drone",
+    "text": "Таманский полуостров \nТамань \nОпасность по БПЛА \nКраснодарский край",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-12T10:30:06+00:00",
-    "expires_at": "2026-12-12T11:30:06+00:00",
+    "updated_at": "2026-12-12T10:48:48+00:00",
+    "expires_at": "2026-12-12T11:48:48+00:00",
     "count": null,
     "count_approx": false
   },
@@ -46,6 +46,36 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-12T10:40:32+00:00",
     "expires_at": "2026-12-12T11:40:32+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Старобельский район \nТревога по БПЛА\nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-12T10:46:32+00:00",
+    "expires_at": "2026-12-12T11:46:32+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "крым": {
+    "display_name": "Республика Крым",
+    "type": "drone",
+    "text": "Керченский полуостров \nКерчь \nПорт Крым \nКрымский Мост \nОпасность по БПЛА \nРеспублика Крым",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-12T10:56:38+00:00",
+    "expires_at": "2026-12-12T11:56:38+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Новоалександровка\nКаланчакский район \nХерсонская область РФ \nВ направлении \nМирное\nФиксация БПЛА Хорнет вдоль трассы",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-12T10:59:34+00:00",
+    "expires_at": "2026-12-12T11:59:34+00:00",
     "count": null,
     "count_approx": false
   }
