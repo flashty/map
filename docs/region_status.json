@@ -9,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "херсонск": {
-    "display_name": "Херсонская область",
-    "type": "missile",
-    "text": "Чаплынка и близлежащие \nРакетная опасность \nХерсонская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-12T18:29:24+00:00",
-    "expires_at": "2026-12-12T19:29:24+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "адыгея": {
     "display_name": "Республика Адыгея",
     "type": "drone",
@@ -26,16 +16,6 @@
     "channel": "vrv_radar",
     "updated_at": "2026-12-12T18:27:33+00:00",
     "expires_at": "2026-12-12T19:27:33+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "Мыс Такиль \nЛенинский район \nТревога по БПЛА \nИ далее в направлении \nКерчь\nРеспублика Крым",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-12T19:00:12+00:00",
-    "expires_at": "2026-12-12T20:00:12+00:00",
     "count": null,
     "count_approx": false
   },
@@ -62,10 +42,10 @@
   "краснодарск": {
     "display_name": "Краснодарский край",
     "type": "drone",
-    "text": "Краснодарский край\nОпасность по БПЛА\n\nНаш ТГ | Канал в MAX",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2026-12-12T18:50:08+00:00",
-    "expires_at": "2026-12-12T19:50:08+00:00",
+    "text": "Новороссийск \nГО Новороссийск \nТревога по БПЛА с моря \nКраснодарский край",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-12T19:15:50+00:00",
+    "expires_at": "2026-12-12T20:15:50+00:00",
     "count": null,
     "count_approx": false
   },
@@ -86,6 +66,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-12T18:59:18+00:00",
     "expires_at": "2026-12-12T19:59:18+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "крым": {
+    "display_name": "Республика Крым",
+    "type": "drone",
+    "text": "Красногвардейский район \nТревога по БПЛА с северо-запада \nРеспублика Крым",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-12T19:09:55+00:00",
+    "expires_at": "2026-12-12T20:09:55+00:00",
     "count": null,
     "count_approx": false
   }
