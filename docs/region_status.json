@@ -9,26 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "брянск": {
-    "display_name": "Брянская область",
-    "type": "drone",
-    "text": "Суземка\nСуземский район\nТревога по БПЛА \nБрянская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-12T17:46:44+00:00",
-    "expires_at": "2026-12-12T18:46:44+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "николаевск": {
-    "display_name": "Николаевской области",
-    "type": "drone",
-    "text": "Стык Одесской и Николаевской области с дальнейшим пролётом в Чёрное море подготовка к запускам БПЛА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-12T17:56:44+00:00",
-    "expires_at": "2026-12-12T18:56:44+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "херсонск": {
     "display_name": "Херсонская область",
     "type": "missile",
@@ -36,16 +16,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-12T18:29:24+00:00",
     "expires_at": "2026-12-12T19:29:24+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "краснодарск": {
-    "display_name": "Краснодарский край",
-    "type": "drone",
-    "text": "Причерноморье Краснодарский край \nОпасность по БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-12T18:44:37+00:00",
-    "expires_at": "2026-12-12T19:44:37+00:00",
     "count": null,
     "count_approx": false
   },
@@ -62,10 +32,10 @@
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
-    "text": "Белогорский р-н \nБелогорск и близлежащие \nРеспублика Крым \nВнимание по БПЛА",
+    "text": "Мыс Такиль \nЛенинский район \nТревога по БПЛА \nИ далее в направлении \nКерчь\nРеспублика Крым",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-12T18:44:07+00:00",
-    "expires_at": "2026-12-12T19:44:07+00:00",
+    "updated_at": "2026-12-12T19:00:12+00:00",
+    "expires_at": "2026-12-12T20:00:12+00:00",
     "count": null,
     "count_approx": false
   },
@@ -76,6 +46,46 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-12T18:44:59+00:00",
     "expires_at": "2026-12-12T19:44:59+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Белицкое, Родинское и близлежащие\nОпасность по БПЛА Баба Яга \nДНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-12T18:46:41+00:00",
+    "expires_at": "2026-12-12T19:46:41+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "краснодарск": {
+    "display_name": "Краснодарский край",
+    "type": "drone",
+    "text": "Краснодарский край\nОпасность по БПЛА\n\nНаш ТГ | Канал в MAX",
+    "channel": "radar_plus_bpla",
+    "updated_at": "2026-12-12T18:50:08+00:00",
+    "expires_at": "2026-12-12T19:50:08+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "орловск": {
+    "display_name": "Орловская область",
+    "type": "drone",
+    "text": "Орловская область \nОпасность по БПЛА сохраняется",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-12T18:58:19+00:00",
+    "expires_at": "2026-12-12T19:58:19+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Новая Таволжанка \nШебекинский район \nТревога по БПЛА Баба Яга\nБелгородская область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-12T18:59:18+00:00",
+    "expires_at": "2026-12-12T19:59:18+00:00",
     "count": null,
     "count_approx": false
   }
