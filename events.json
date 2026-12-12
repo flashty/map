@@ -1,104 +1,5 @@
 [
   {
-    "id": "kupolrussia_162462",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T14:04:02+00:00",
-    "text": "Красный Луч\nАнтрацит и близлежащие \nЛНР \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_162463_Погарский",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T14:04:36+00:00",
-    "text": "Погар \nПогарский район \nИ далее в тыл \nРакетная опасность \nБрянская область",
-    "type": "missile",
-    "location_name": "Погарский",
-    "region": "Брянская область",
-    "lat": 52.5207056,
-    "lon": 33.2053408
-  },
-  {
-    "id": "vrv_radar_114316",
-    "channel": "vrv_radar",
-    "date": "2026-12-11T14:04:37+00:00",
-    "text": "Тульская область\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
-    "type": "missile",
-    "location_name": null,
-    "region": "Тульская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273220",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T14:05:04+00:00",
-    "text": "Красный Луч, Антрацит, Ровеньки и близлежащие \nТревога по БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_98617_Алексин",
-    "channel": "locatorru",
-    "date": "2026-12-11T14:10:01+00:00",
-    "text": "Алексин, Тула, Новомосковск, Щёкино, Тульская область - ракетная опасность! \n\n📡Локатор России - @locatorru",
-    "type": "missile",
-    "location_name": "Алексин",
-    "region": "Тульская область",
-    "lat": 54.5028103,
-    "lon": 37.0667213
-  },
-  {
-    "id": "locatorru_98617_Тула",
-    "channel": "locatorru",
-    "date": "2026-12-11T14:10:01+00:00",
-    "text": "Алексин, Тула, Новомосковск, Щёкино, Тульская область - ракетная опасность! \n\n📡Локатор России - @locatorru",
-    "type": "missile",
-    "location_name": "Тула",
-    "region": "Тульская область",
-    "lat": 54.1930321,
-    "lon": 37.61754
-  },
-  {
-    "id": "locatorru_98617_Новомосковск",
-    "channel": "locatorru",
-    "date": "2026-12-11T14:10:01+00:00",
-    "text": "Алексин, Тула, Новомосковск, Щёкино, Тульская область - ракетная опасность! \n\n📡Локатор России - @locatorru",
-    "type": "missile",
-    "location_name": "Новомосковск",
-    "region": "Тульская область",
-    "lat": 54.011013,
-    "lon": 38.290943
-  },
-  {
-    "id": "locatorru_98617_Щёкино",
-    "channel": "locatorru",
-    "date": "2026-12-11T14:10:01+00:00",
-    "text": "Алексин, Тула, Новомосковск, Щёкино, Тульская область - ракетная опасность! \n\n📡Локатор России - @locatorru",
-    "type": "missile",
-    "location_name": "Щёкино",
-    "region": "Тульская область",
-    "lat": 54.004465,
-    "lon": 37.5179079
-  },
-  {
-    "id": "LPRalarm_273221",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T14:10:52+00:00",
-    "text": "От стыка Запорожской области РФ и ДНР в Азовское море группа БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожской области",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_162464",
     "channel": "kupolrussia",
     "date": "2026-12-11T14:11:26+00:00",
@@ -21996,6 +21897,105 @@
     "type": "drone",
     "location_name": null,
     "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273565",
+    "channel": "LPRalarm",
+    "date": "2026-12-12T17:11:20+00:00",
+    "text": "Пятихатки, Корсунь, Енакиево и близлежащие \nОпасность по БПЛА \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_163035",
+    "channel": "kupolrussia",
+    "date": "2026-12-12T17:11:26+00:00",
+    "text": "Черниговка и близлежащие \nТревога по БПЛА на электротяге \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_163036",
+    "channel": "kupolrussia",
+    "date": "2026-12-12T17:11:42+00:00",
+    "text": "Севастополь учения до 21.00",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_163037",
+    "channel": "kupolrussia",
+    "date": "2026-12-12T17:14:09+00:00",
+    "text": "Трасса Замостье - Приморск \nИ близлежащие\nОпасность по БПЛА на электротяге\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_163038",
+    "channel": "kupolrussia",
+    "date": "2026-12-12T17:14:15+00:00",
+    "text": "Таманский полуостров \nТамань и близлежащие \nВнимание по БПЛА \nКраснодарский край",
+    "type": "drone",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_163039",
+    "channel": "kupolrussia",
+    "date": "2026-12-12T17:14:23+00:00",
+    "text": "С севера в направлении Черниговка\nФиксации БПЛА на электротяге \nЗапорожская область РФ \nПринять меры безопасности",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273566",
+    "channel": "LPRalarm",
+    "date": "2026-12-12T17:14:33+00:00",
+    "text": "Тамань и близлежащие внимание по возможным БПЛА противника \nКраснодарский край",
+    "type": "drone",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273567",
+    "channel": "LPRalarm",
+    "date": "2026-12-12T17:15:41+00:00",
+    "text": "Черниговка Запорожская область РФ в направлении Бердянск фиксации БПЛА\n\nПовторно тревога по БПЛА на электротяге",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_163040",
+    "channel": "kupolrussia",
+    "date": "2026-12-12T17:15:45+00:00",
+    "text": "Горловка \nЕнакиево и близлежащие \nОпасность по БПЛА на электротяге \nДНР\nЕдиничные фиксации",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
     "lat": null,
     "lon": null
   }
