@@ -1,82 +1,5 @@
 [
   {
-    "id": "LPRalarm_273135",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T11:40:57+00:00",
-    "text": "Курская область ракетная опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273136",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T11:41:26+00:00",
-    "text": "Горловка, Углегорск, Карло, Енакиево и близлежащие \nОпасность по БПЛА на электротяге \nДНР \n\nОсобое внимание на дорогах!",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273137_Запад",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T11:41:40+00:00",
-    "text": "Запад, северо-запад Крыма, Севастополь, центральные районы Крыма \n\nРакетная опасность (реактивные БПЛА)",
-    "type": "missile",
-    "location_name": "Запад",
-    "region": null,
-    "lat": 57.8723,
-    "lon": 41.669
-  },
-  {
-    "id": "LPRalarm_273137_Крыма",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T11:41:40+00:00",
-    "text": "Запад, северо-запад Крыма, Севастополь, центральные районы Крыма \n\nРакетная опасность (реактивные БПЛА)",
-    "type": "missile",
-    "location_name": "Крыма",
-    "region": null,
-    "lat": 54.9683122,
-    "lon": 48.3030779
-  },
-  {
-    "id": "LPRalarm_273137_Севастополь",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T11:41:40+00:00",
-    "text": "Запад, северо-запад Крыма, Севастополь, центральные районы Крыма \n\nРакетная опасность (реактивные БПЛА)",
-    "type": "missile",
-    "location_name": "Севастополь",
-    "region": null,
-    "lat": 53.456383,
-    "lon": 35.186371
-  },
-  {
-    "id": "kupolrussia_162357_Выгоничский",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T11:42:51+00:00",
-    "text": "Выгоничский район \nЖирятинский район\nОпасность по БПЛА \nБрянская область",
-    "type": "drone",
-    "location_name": "Выгоничский",
-    "region": "Брянская область",
-    "lat": 53.0368833,
-    "lon": 33.970228
-  },
-  {
-    "id": "kupolrussia_162357_Жирятинский",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T11:42:51+00:00",
-    "text": "Выгоничский район \nЖирятинский район\nОпасность по БПЛА \nБрянская область",
-    "type": "drone",
-    "location_name": "Жирятинский",
-    "region": "Брянская область",
-    "lat": 53.2206546,
-    "lon": 33.646144
-  },
-  {
     "id": "LPRalarm_273138_Черноморский",
     "channel": "LPRalarm",
     "date": "2026-12-11T11:42:53+00:00",
@@ -21996,6 +21919,83 @@
     "type": "all_clear",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273420",
+    "channel": "LPRalarm",
+    "date": "2026-12-12T03:34:32+00:00",
+    "text": "Курская область \n и близлежащие \nОтбой авиационно ракетно бомбовой опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114808",
+    "channel": "vrv_radar",
+    "date": "2026-12-12T03:37:22+00:00",
+    "text": "Тульская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Тульская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114809",
+    "channel": "vrv_radar",
+    "date": "2026-12-12T03:37:34+00:00",
+    "text": "Московская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Московская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114810",
+    "channel": "vrv_radar",
+    "date": "2026-12-12T03:37:38+00:00",
+    "text": "Тверская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Тверская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114811",
+    "channel": "vrv_radar",
+    "date": "2026-12-12T03:38:00+00:00",
+    "text": "Отбой опасности и внимания по БПЛА по ранее объявленным регионам\nСпасибо ПВО 🤍",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273421",
+    "channel": "LPRalarm",
+    "date": "2026-12-12T03:38:41+00:00",
+    "text": "Саки \nСакский район \nОпасность по БПЛА \nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273422",
+    "channel": "LPRalarm",
+    "date": "2026-12-12T03:39:09+00:00",
+    "text": "Саки \nСакский район \nОтбой опасности БПЛА \nРеспублика Крым",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Крым",
     "lat": null,
     "lon": null
   }
