@@ -2,10 +2,10 @@
   "воронежск": {
     "display_name": "Воронежская область",
     "type": "drone",
-    "text": "Воронежская область \nОпасность по БПЛА от Белгородской области сохраняется",
+    "text": "Россошанский район \nРоссошь \nОпасность по БПЛА \nВоронежская область",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-12T16:31:48+00:00",
-    "expires_at": "2026-12-12T17:31:48+00:00",
+    "updated_at": "2026-12-12T17:28:51+00:00",
+    "expires_at": "2026-12-12T18:28:51+00:00",
     "count": null,
     "count_approx": false
   },
@@ -18,16 +18,6 @@
     "expires_at": "2026-12-12T17:38:42+00:00",
     "count": null,
     "count_approx": false
-  },
-  "курск": {
-    "display_name": "Курская область",
-    "type": "drone",
-    "text": "Хомутовка и близлежащие\nКурская область\nОпасность по единичным БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-12T16:55:20+00:00",
-    "expires_at": "2026-12-12T17:55:20+00:00",
-    "count": 1,
-    "count_approx": true
   },
   "запорожск": {
     "display_name": "Запорожская область",
@@ -49,23 +39,33 @@
     "count": null,
     "count_approx": false
   },
-  "белгородск": {
-    "display_name": "Белгородская область",
-    "type": "drone",
-    "text": "Валуйки\nИ близлежащие \nТревога по БПЛА сохраняется \nМеры безопасности \nБелгородская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-12T16:57:05+00:00",
-    "expires_at": "2026-12-12T17:57:05+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "краснодарск": {
     "display_name": "Краснодарский край",
     "type": "drone",
-    "text": "Тамань и близлежащие внимание по возможным БПЛА противника \nКраснодарский край",
+    "text": "Краснодарский край\nРеспублика Адыгея\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "channel": "radarrussiia",
+    "updated_at": "2026-12-12T17:27:06+00:00",
+    "expires_at": "2026-12-12T18:27:06+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "брянск": {
+    "display_name": "Брянская область",
+    "type": "drone",
+    "text": "Суземка опасность по БПЛА Баба Яга\nБрянская область",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-12T17:14:33+00:00",
-    "expires_at": "2026-12-12T18:14:33+00:00",
+    "updated_at": "2026-12-12T17:20:13+00:00",
+    "expires_at": "2026-12-12T18:20:13+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "адыгея": {
+    "display_name": "Республика Адыгея",
+    "type": "drone",
+    "text": "Краснодарский край\nРеспублика Адыгея\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "channel": "radarrussiia",
+    "updated_at": "2026-12-12T17:27:06+00:00",
+    "expires_at": "2026-12-12T18:27:06+00:00",
     "count": null,
     "count_approx": false
   }
