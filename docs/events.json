@@ -1,49 +1,5 @@
 [
   {
-    "id": "LPRalarm_273154",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T11:59:57+00:00",
-    "text": "Пески, Донецк и близлежащие \nОпасность по БПЛА повторно, ещё фиксации \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_162380",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T12:00:54+00:00",
-    "text": "ДНР \nракетная опасность по УАБ",
-    "type": "missile",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_162381",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T12:01:04+00:00",
-    "text": "Север\nРеспублика Крым \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_162382",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T12:01:14+00:00",
-    "text": "Богытарь ДНР уаб",
-    "type": "unknown",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_273155",
     "channel": "LPRalarm",
     "date": "2026-12-11T12:01:33+00:00",
@@ -21994,6 +21950,50 @@
     "date": "2026-12-12T07:59:24+00:00",
     "text": "Республика Крым \nСевастополь \nАвиационно ракетно бомбовая опасность повторно",
     "type": "missile",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273452",
+    "channel": "LPRalarm",
+    "date": "2026-12-12T08:02:18+00:00",
+    "text": "Енакиево, Карло, Горловка и близлежащие \nОпасность по БПЛА \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_114813",
+    "channel": "vrv_radar",
+    "date": "2026-12-12T08:02:48+00:00",
+    "text": "Просим службы МЧС РСЧС и подразделения ДРО РЛС ПВН ПВО выйти с нами на связь по контакту обратной связи @vrv_support а так же, ОД(оперативных дежурных) , работников НПЗ, аэродромов и тд, обладающих информацией \n\nУ нас в команде более 275 человек(со служб ~245), работаем с мая 24 года\n\nДля подписчиков, свидетелей пролетов/сбитий БПЛА есть обратная связь по кнопке снизу в TG(в MAX в описании, в ВК кнопка сверху страницы)\n\nОбратная связь MAX для военных: https://max.ru/u/f9LHodD0cOICV1Ss9Q5rHZiKLYF",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_162918",
+    "channel": "kupolrussia",
+    "date": "2026-12-12T08:04:50+00:00",
+    "text": "Белгородская область \nКурская область \nОрловская область \nОтбой авиационной ракетно-бомбовой опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273453",
+    "channel": "LPRalarm",
+    "date": "2026-12-12T08:05:10+00:00",
+    "text": "Республика Крым \nСевастополь \nОтбой авиационной ракетной бомбовой опасности",
+    "type": "all_clear",
     "location_name": null,
     "region": "Республика Крым",
     "lat": null,

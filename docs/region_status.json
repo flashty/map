@@ -2,20 +2,10 @@
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Горловка и близлежащие \nОпасность по БПЛА и ФПВ с запада \nДНР",
+    "text": "Енакиево, Карло, Горловка и близлежащие \nОпасность по БПЛА \nДНР",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-12T07:38:23+00:00",
-    "expires_at": "2026-12-12T08:38:23+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "белгородск": {
-    "display_name": "Белгородская область",
-    "type": "drone",
-    "text": "Николаевка, Чайки, Бессоновка \nБелгородского района \nУдарный БПЛА в направлении \nБелгородская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-12T07:58:38+00:00",
-    "expires_at": "2026-12-12T08:58:38+00:00",
+    "updated_at": "2026-12-12T08:02:18+00:00",
+    "expires_at": "2026-12-12T09:02:18+00:00",
     "count": null,
     "count_approx": false
   },
@@ -29,16 +19,6 @@
     "count": null,
     "count_approx": false
   },
-  "курск": {
-    "display_name": "Курская область",
-    "type": "missile",
-    "text": "Курская область\nАвиационная ракетно-бомбовая опасность",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-12T07:45:48+00:00",
-    "expires_at": "2026-12-12T08:45:48+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "херсонск": {
     "display_name": "Херсонская область",
     "type": "missile",
@@ -46,16 +26,6 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-12T07:49:32+00:00",
     "expires_at": "2026-12-12T08:49:32+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "орловск": {
-    "display_name": "Орловская область",
-    "type": "missile",
-    "text": "Орловская область \nАвиационная ракетно-бомбовая опасность",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-12T07:47:28+00:00",
-    "expires_at": "2026-12-12T08:47:28+00:00",
     "count": null,
     "count_approx": false
   },
@@ -76,16 +46,6 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-12T07:49:32+00:00",
     "expires_at": "2026-12-12T08:49:32+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "missile",
-    "text": "Республика Крым \nСевастополь \nАвиационно ракетно бомбовая опасность повторно",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-12T07:59:24+00:00",
-    "expires_at": "2026-12-12T08:59:24+00:00",
     "count": null,
     "count_approx": false
   }
