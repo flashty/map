@@ -28,5 +28,25 @@
     "expires_at": "2026-12-12T11:19:14+00:00",
     "count": 1,
     "count_approx": true
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Белгородский МО \nОпасность по БПЛА \nБелгородская область",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-12T10:31:45+00:00",
+    "expires_at": "2026-12-12T11:31:45+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Пески, Донецк и близлежащие \nОпасность по БПЛА \nДНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-12T10:40:32+00:00",
+    "expires_at": "2026-12-12T11:40:32+00:00",
+    "count": null,
+    "count_approx": false
   }
 }
