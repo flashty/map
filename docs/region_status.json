@@ -1,14 +1,4 @@
 {
-  "тверск": {
-    "display_name": "Тверская область",
-    "type": "drone",
-    "text": "Калязинский район\nТверская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-12T00:21:01+00:00",
-    "expires_at": "2026-12-12T01:21:01+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "татарст": {
     "display_name": "Республики Татарстан",
     "type": "drone",
@@ -16,26 +6,6 @@
     "channel": "locatorru",
     "updated_at": "2026-12-12T01:09:43+00:00",
     "expires_at": "2026-12-12T02:09:43+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "марий": {
-    "display_name": "Республика Марий",
-    "type": "drone",
-    "text": "Республика Марий Эл - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-12T00:26:28+00:00",
-    "expires_at": "2026-12-12T01:26:28+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "чуваш": {
-    "display_name": "Республика Чувашия",
-    "type": "drone",
-    "text": "Республика Чувашия\nр оаи ® ВНИМАНИЕ...)\nс „ОБЪЯВЛЕН !\"\\^\nУ 54 УРОВЕНЬ» \\\n\n’ ПОБПЛА ``‘\n9’ 7 Я’ Я’ 9’ Я’ Я’ Я’ Я’ У Я’ бб’.",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-12T00:26:53+00:00",
-    "expires_at": "2026-12-12T01:26:53+00:00",
     "count": null,
     "count_approx": false
   },
@@ -51,11 +21,11 @@
   },
   "ярославск": {
     "display_name": "Ярославская область",
-    "type": "alert",
-    "text": "Ярославль\nЯрославская область\nмеры безопасности",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-12T00:51:28+00:00",
-    "expires_at": "2026-12-12T01:51:28+00:00",
+    "type": "drone",
+    "text": "Пошехонский район\nЯрославская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-12T01:31:20+00:00",
+    "expires_at": "2026-12-12T02:31:20+00:00",
     "count": null,
     "count_approx": false
   },
@@ -76,6 +46,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-12T01:12:58+00:00",
     "expires_at": "2026-12-12T02:12:58+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "вологодск": {
+    "display_name": "Вологодская область",
+    "type": "drone",
+    "text": "Шекснинский район\nВологодская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-12T01:31:07+00:00",
+    "expires_at": "2026-12-12T02:31:07+00:00",
     "count": null,
     "count_approx": false
   }
