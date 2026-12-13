@@ -2,10 +2,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Алчевск, Антрацит, Стаханов, Брянка, Первомайск и близлежащие опасность по БПЛА \nЛНР",
+    "text": "Смелое, Трехизбенка и близлежащие\nТревога по БПЛА\nЛНР",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-13T12:12:41+00:00",
-    "expires_at": "2026-12-13T13:12:41+00:00",
+    "updated_at": "2026-12-13T12:29:42+00:00",
+    "expires_at": "2026-12-13T13:29:42+00:00",
     "count": null,
     "count_approx": false
   },
@@ -19,16 +19,6 @@
     "count": null,
     "count_approx": false
   },
-  "харьковск": {
-    "display_name": "Харьковская область",
-    "type": "missile",
-    "text": "Белгородская область \nХарьковская область РФ \nЛДНР \nАвиационная ракетная бомбовая опасность повторно",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-13T11:47:03+00:00",
-    "expires_at": "2026-12-13T12:47:03+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
@@ -39,26 +29,6 @@
     "count": null,
     "count_approx": false
   },
-  "запорожск": {
-    "display_name": "Запорожская область",
-    "type": "drone",
-    "text": "От Бердянска в направлении Луначарского Кольца фиксация БПЛА\nЗапорожская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-13T12:13:04+00:00",
-    "expires_at": "2026-12-13T13:13:04+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "белгородск": {
-    "display_name": "Белгородская область",
-    "type": "missile",
-    "text": "Валуйский район, Белгородская область - ракетная опасность! \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-13T12:15:55+00:00",
-    "expires_at": "2026-12-13T13:15:55+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "воронежск": {
     "display_name": "Воронежской области",
     "type": "missile",
@@ -66,6 +36,46 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-13T12:14:09+00:00",
     "expires_at": "2026-12-13T13:14:09+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "крым": {
+    "display_name": "Республика Крым",
+    "type": "drone",
+    "text": "Раздольненский район, Черноморский район \nУчасток от Межводное до Раздольное с моря тревога по БПЛА \n\nРеспублика Крым",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-13T12:22:27+00:00",
+    "expires_at": "2026-12-13T13:22:27+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Новокиевка и далее на Каланчак тревога по БПЛА Хорнет \nХерсонская область РФ",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-13T12:23:05+00:00",
+    "expires_at": "2026-12-13T13:23:05+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "брянск": {
+    "display_name": "Брянская область",
+    "type": "shelling",
+    "text": "Белая Березка, Трубчевский район, Брянская область - противник ведёт обстрел. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-13T12:27:49+00:00",
+    "expires_at": "2026-12-13T13:27:49+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Нежеголь и далее в направлении  Купино \nШебекинский район\nТревога по Бпла\nБелгородская область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-13T12:28:59+00:00",
+    "expires_at": "2026-12-13T13:28:59+00:00",
     "count": null,
     "count_approx": false
   }
