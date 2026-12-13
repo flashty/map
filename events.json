@@ -1,71 +1,5 @@
 [
   {
-    "id": "kupolrussia_162652",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T18:20:19+00:00",
-    "text": "Вся \nРостовская область \nТревога по БПЛА \nПринять меры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273331",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T18:20:27+00:00",
-    "text": "Курская область\nМножественные фиксации БПЛА продолжаются. Меры безопасности. И далее в направлении Орловской области",
-    "type": "drone",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273332",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T18:21:06+00:00",
-    "text": "Все районы Ростовской области тревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Ростовской области",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_162653",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T18:21:39+00:00",
-    "text": "Горловка и близлежащие \nЕщё фиксации БПЛА \nПринять меры безопасности \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_162654",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T18:21:42+00:00",
-    "text": "Андреевка\nЗапорожская область РФ \nФиксация БПЛА на электротяге на юго-восток",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_162655",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T18:22:44+00:00",
-    "text": "Геническ \nГенгорка \nСчастливцево и близлежащие \nОпасность по БПЛА \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_162656",
     "channel": "kupolrussia",
     "date": "2026-12-11T18:23:04+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273765",
+    "channel": "LPRalarm",
+    "date": "2026-12-13T09:38:59+00:00",
+    "text": "Кировское в направлении Шахтёрск, Торез и близлежащие \nТревога по БПЛА Хорнет \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273766_Курск",
+    "channel": "LPRalarm",
+    "date": "2026-12-13T09:39:53+00:00",
+    "text": "Курск, Курчатов и близлежащие населенные пункты тревога по БПЛА \nКурская область",
+    "type": "drone",
+    "location_name": "Курск",
+    "region": "Курская область",
+    "lat": 51.7270357,
+    "lon": 36.192248
+  },
+  {
+    "id": "LPRalarm_273766_Курчатов",
+    "channel": "LPRalarm",
+    "date": "2026-12-13T09:39:53+00:00",
+    "text": "Курск, Курчатов и близлежащие населенные пункты тревога по БПЛА \nКурская область",
+    "type": "drone",
+    "location_name": "Курчатов",
+    "region": "Курская область",
+    "lat": 51.659466,
+    "lon": 35.658863
+  },
+  {
+    "id": "kupolrussia_163245",
+    "channel": "kupolrussia",
+    "date": "2026-12-13T09:42:22+00:00",
+    "text": "Севастополь \nЮБК \nОтбой беспилотной опасности по ранее объявленным",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_163247",
+    "channel": "kupolrussia",
+    "date": "2026-12-13T09:45:43+00:00",
+    "text": "трасса Червоное поле -Осипенко-Приморск\nЗапорожская область РФ \nвысокая активность БПЛА противника",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_163246",
+    "channel": "kupolrussia",
+    "date": "2026-12-13T09:45:43+00:00",
+    "text": "Дорожное направление\nЧервоное поле -Осипенко-Приморск  \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
     "lat": null,
     "lon": null
   }
