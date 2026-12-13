@@ -1,71 +1,5 @@
 [
   {
-    "id": "vrv_radar_114427",
-    "channel": "vrv_radar",
-    "date": "2026-12-11T17:03:01+00:00",
-    "text": "Ростовская область\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
-    "type": "missile",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273280",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T17:03:06+00:00",
-    "text": "ЛНР\nРакетная опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_114428",
-    "channel": "vrv_radar",
-    "date": "2026-12-11T17:03:08+00:00",
-    "text": "Волгоградская область\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
-    "type": "missile",
-    "location_name": null,
-    "region": "Волгоградская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_162590",
-    "channel": "kupolrussia",
-    "date": "2026-12-11T17:03:16+00:00",
-    "text": "Криничная, Макеевка и близлежащие\nТревога по БПЛА\nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_273281",
-    "channel": "LPRalarm",
-    "date": "2026-12-11T17:03:28+00:00",
-    "text": "Красный Партизан, Пантелеймоновка, Ясиноватая, Макеевка, Харцызск и близлежащие \nОпасность по БПЛА повторно, ещё группа \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_114429_Калуга",
-    "channel": "vrv_radar",
-    "date": "2026-12-11T17:03:37+00:00",
-    "text": "Калуга\nКалужская область\nРабота ПВО по БПЛА",
-    "type": "drone",
-    "location_name": "Калуга",
-    "region": "Калужская область",
-    "lat": 54.5101087,
-    "lon": 36.2598115
-  },
-  {
     "id": "radarrussiia_104329",
     "channel": "radarrussiia",
     "date": "2026-12-11T17:03:39+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273668",
+    "channel": "LPRalarm",
+    "date": "2026-12-13T06:19:56+00:00",
+    "text": "Перекресток Корчма МРШ со сбросами \nВозможно пойдет дальше на Каланчак \n\nХерсонская область РФ",
+    "type": "unknown",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_163173",
+    "channel": "kupolrussia",
+    "date": "2026-12-13T06:20:49+00:00",
+    "text": "Херсонская область РФ \nОпасность по МРШ \nОсобое внимание Корчма и близлежащие \nХерсонская область РФ",
+    "type": "alert",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_163174",
+    "channel": "kupolrussia",
+    "date": "2026-12-13T06:28:30+00:00",
+    "text": "ЛНР. Угроза атаки БПЛА. \nВ границах муниципальных округов: Краснодонский, Лутугинский, Славяносербский, и городов Луганск, Брянка, Кировск, Стаханов, Первомайск",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_273669",
+    "channel": "LPRalarm",
+    "date": "2026-12-13T06:29:16+00:00",
+    "text": "Верхнеторецкое, Пантелеймоновка, Ясиноватая и близлежащие \nОпасность по БПЛА \nДНР \n\nОсобое внимание на дорогах!",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_98758",
+    "channel": "locatorru",
+    "date": "2026-12-13T06:30:32+00:00",
+    "text": "За прошедшую ночь силами противовоздушной обороны было уничтожено 14 БПЛА  над территориями Брянской и Курской областей, Республики Крым и над акваторией Черного моря.\n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Курской областей",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_98759",
+    "channel": "locatorru",
+    "date": "2026-12-13T06:30:56+00:00",
+    "text": "🫡Помочь нашей команде можно через сервис Т-Банк(оплата по СБП) \nhttps://pay.cloudtips.ru/p/45774fc7\n\nСпасибо большое за помощь и тёплые слова в адрес нашей команды. Всех видим и бесконечно благодарим для нас это многое значит.🙏❤️\n\n📲Оперативный канал в мессенджер «MAX» — https://max.ru/locatorru",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
