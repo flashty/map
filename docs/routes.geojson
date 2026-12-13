@@ -25,6 +25,31 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-13T13:00:15+00:00",
+        "last_updated": "2026-12-13T13:28:29+00:00",
+        "path_labels": [
+          "Хмелево",
+          "Николаевка"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.1392757,
+            56.1417873
+          ],
+          [
+            38.6394148,
+            56.5199581
+          ]
+        ]
+      }
     }
   ]
 }
