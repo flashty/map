@@ -1,14 +1,4 @@
 {
-  "брянск": {
-    "display_name": "Брянская область",
-    "type": "drone",
-    "text": "Бытошь\nЛюдиново\nи близлежащие\nТревога по БПЛА \n\nБрянская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-13T01:36:20+00:00",
-    "expires_at": "2026-12-13T02:36:20+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "смоленск": {
     "display_name": "Смоленская область",
     "type": "drone",
@@ -26,6 +16,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-13T01:39:22+00:00",
     "expires_at": "2026-12-13T02:39:22+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Донецк, Старобешево, Моспино и близлежащие \nОпасность по БПЛА \nДНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-13T01:52:18+00:00",
+    "expires_at": "2026-12-13T02:52:18+00:00",
     "count": null,
     "count_approx": false
   }
