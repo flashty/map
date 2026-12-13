@@ -215,6 +215,56 @@
       "type": "Feature",
       "properties": {
         "type": "drone",
+        "started_at": "2026-12-13T22:47:06+00:00",
+        "last_updated": "2026-12-13T23:21:39+00:00",
+        "path_labels": [
+          "Ленинский (Краснодарский край)",
+          "Новороссийск (Краснодарский край)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.8932311,
+            44.9155236
+          ],
+          [
+            37.7690711,
+            44.7239578
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-13T23:05:03+00:00",
+        "last_updated": "2026-12-13T23:26:50+00:00",
+        "path_labels": [
+          "Шумерлинский (Республика Чувашия)",
+          "Красные Четаи (Республика Чувашия)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            46.5155205,
+            55.4685701
+          ],
+          [
+            46.1593707,
+            55.6988225
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
         "started_at": "2026-12-13T23:07:47+00:00",
         "last_updated": "2026-12-13T23:07:47+00:00",
         "path_labels": [
