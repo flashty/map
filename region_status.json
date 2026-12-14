@@ -2,30 +2,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Красный Луч и далее в направлении Луганск, Ровеньки ЛНР, Свердловск \nОпасность по БПЛА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-14T16:43:14+00:00",
-    "expires_at": "2026-12-14T17:43:14+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "Мысовое, Щелкино\nРеспублика Крым \nЕщё фиксации БПЛА в направлении",
+    "text": "Луганск и близлежащие \nТревога по БПЛА сохраняется  \nЛНР",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-14T16:59:38+00:00",
-    "expires_at": "2026-12-14T17:59:38+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "брянск": {
-    "display_name": "Брянская область",
-    "type": "drone",
-    "text": "Запесочье опасность по БПЛА Баба Яга\nБрянская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-14T16:52:12+00:00",
-    "expires_at": "2026-12-14T17:52:12+00:00",
+    "updated_at": "2026-12-14T17:07:15+00:00",
+    "expires_at": "2026-12-14T18:07:15+00:00",
     "count": null,
     "count_approx": false
   },
@@ -36,6 +16,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-14T16:41:21+00:00",
     "expires_at": "2026-12-14T17:41:21+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Чаплынка, Каланчак и близлежащие с севера опасность по БПЛА \nХерсонская область РФ",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-14T17:02:39+00:00",
+    "expires_at": "2026-12-14T18:02:39+00:00",
     "count": null,
     "count_approx": false
   }
