@@ -1,60 +1,5 @@
 [
   {
-    "id": "locatorru_98780_Валуйский",
-    "channel": "locatorru",
-    "date": "2026-12-13T13:26:01+00:00",
-    "text": "Уразово, Валуйки, Валуйский район, Белгородская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Валуйский",
-    "region": "Белгородская область",
-    "lat": 50.1632256,
-    "lon": 37.9638901
-  },
-  {
-    "id": "locatorru_98780_Уразово",
-    "channel": "locatorru",
-    "date": "2026-12-13T13:26:01+00:00",
-    "text": "Уразово, Валуйки, Валуйский район, Белгородская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Уразово",
-    "region": "Белгородская область",
-    "lat": 50.0832161,
-    "lon": 38.0389717
-  },
-  {
-    "id": "locatorru_98780_Валуйки",
-    "channel": "locatorru",
-    "date": "2026-12-13T13:26:01+00:00",
-    "text": "Уразово, Валуйки, Валуйский район, Белгородская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Валуйки",
-    "region": "Белгородская область",
-    "lat": 50.211296,
-    "lon": 38.100227
-  },
-  {
-    "id": "LPRalarm_273882_Валуйский",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T13:26:16+00:00",
-    "text": "Валуйский район \nОпасность по БПЛА \nБелгородская область",
-    "type": "drone",
-    "location_name": "Валуйский",
-    "region": "Белгородская область",
-    "lat": 50.1632256,
-    "lon": 37.9638901
-  },
-  {
-    "id": "kupolrussia_163363",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T13:26:28+00:00",
-    "text": "Севастополь \nС севера от Сакского р-на \nВнимание по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_273883",
     "channel": "LPRalarm",
     "date": "2026-12-13T13:26:48+00:00",
@@ -21996,6 +21941,61 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Республика Татарстан",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274296",
+    "channel": "LPRalarm",
+    "date": "2026-12-14T02:16:02+00:00",
+    "text": "Каланчакский район \nТревога по БПЛА\nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115185",
+    "channel": "vrv_radar",
+    "date": "2026-12-14T02:22:16+00:00",
+    "text": "Саратовская область\nПензенская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Саратовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274297_Белгородский",
+    "channel": "LPRalarm",
+    "date": "2026-12-14T02:22:25+00:00",
+    "text": "Белгородский район\nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": "Белгородский",
+    "region": null,
+    "lat": 54.3750277,
+    "lon": 38.5167643
+  },
+  {
+    "id": "LPRalarm_274298",
+    "channel": "LPRalarm",
+    "date": "2026-12-14T02:27:31+00:00",
+    "text": "Керченский полуостров\nЛенинский район и близлежащие с Азовского моря тревога по БПЛА\nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164045",
+    "channel": "kupolrussia",
+    "date": "2026-12-14T02:28:26+00:00",
+    "text": "Ленинский район \nРеспублика Крым \nТревога по БПЛА с Азовского моря",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
     "lat": null,
     "lon": null
   }
