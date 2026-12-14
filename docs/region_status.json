@@ -9,53 +9,23 @@
     "count": null,
     "count_approx": false
   },
-  "херсонск": {
-    "display_name": "Херсонская область",
-    "type": "drone",
-    "text": "Скадовский МО \nХерсонская область РФ \nОпасность по БпЛА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-14T04:34:27+00:00",
-    "expires_at": "2026-12-14T05:34:27+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "Тепловка и далее на Николаевку Симферопольский район повернул БПЛА в направлении юго-восток \nРеспублика Крым",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-14T05:01:04+00:00",
-    "expires_at": "2026-12-14T06:01:04+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Антрацит\nАнтрацитовский МО\nОпасность по БПЛА сохраняется\nЛНР",
+    "text": "Белгородская область\nРовеньки\nОпасность по БПЛА от Троицкого района ЛНР",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-14T05:29:33+00:00",
-    "expires_at": "2026-12-14T06:29:33+00:00",
+    "updated_at": "2026-12-14T05:38:04+00:00",
+    "expires_at": "2026-12-14T06:38:04+00:00",
     "count": null,
     "count_approx": false
   },
   "удмурт": {
     "display_name": "Республика Удмуртия",
     "type": "drone",
-    "text": "Глазов\nРеспублика Удмуртия \nопасность по БПЛА",
+    "text": "Глазов\nРеспублика Удмуртия \nопасность по БПЛА сохраняется",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-14T04:47:17+00:00",
-    "expires_at": "2026-12-14T05:47:17+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "воронежск": {
-    "display_name": "Воронежская область",
-    "type": "drone",
-    "text": "Воронежская область\nОпасность по БПЛА сохраняется",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-14T04:50:26+00:00",
-    "expires_at": "2026-12-14T05:50:26+00:00",
+    "updated_at": "2026-12-14T05:36:55+00:00",
+    "expires_at": "2026-12-14T06:36:55+00:00",
     "count": null,
     "count_approx": false
   },
@@ -76,6 +46,26 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-14T05:22:44+00:00",
     "expires_at": "2026-12-14T06:22:44+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Раздоловка, Спорное ДНР в направлении Врубовка ЛНР дорога закрыта, фиксация БПЛА",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-14T05:34:13+00:00",
+    "expires_at": "2026-12-14T06:34:13+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "одесск": {
+    "display_name": "Одесской области",
+    "type": "drone",
+    "text": "Противник готовит запуски БПЛА из Одесской области",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-14T05:40:49+00:00",
+    "expires_at": "2026-12-14T06:40:49+00:00",
     "count": null,
     "count_approx": false
   }
