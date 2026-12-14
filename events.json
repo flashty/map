@@ -1,49 +1,5 @@
 [
   {
-    "id": "LPRalarm_273878",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T13:20:02+00:00",
-    "text": "Евпатория укрытия!",
-    "type": "unknown",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163352",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T13:20:20+00:00",
-    "text": "Таганрог и близлежащие \nРостовская область \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163353",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T13:20:24+00:00",
-    "text": "Спартак и близлежащие \nТревога по БПЛА \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163354",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T13:20:45+00:00",
-    "text": "Суворовское \nУютное\nЕвпатория \nКатушка и близлежащие \nРеспублика Крым \nтревога по БПЛА\nПринять меры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_163355",
     "channel": "kupolrussia",
     "date": "2026-12-13T13:21:20+00:00",
@@ -21996,6 +21952,50 @@
     "type": "drone",
     "location_name": null,
     "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_98940_Киров",
+    "channel": "locatorru",
+    "date": "2026-12-14T01:55:33+00:00",
+    "text": "Киров, Кирово-Чепецк и близлежащие, Кировская область - опасность по БПЛА.\n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": "Киров",
+    "region": "Кировская область",
+    "lat": 58.6035661,
+    "lon": 49.6666241
+  },
+  {
+    "id": "locatorru_98941",
+    "channel": "locatorru",
+    "date": "2026-12-14T01:56:18+00:00",
+    "text": "Республика Башкортостан - опасность по БПЛА.\n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Башкортостан",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164039",
+    "channel": "kupolrussia",
+    "date": "2026-12-14T01:58:10+00:00",
+    "text": "Властное\nСакский район \nТревога по БПЛА \nИ далее в направлении \nОктябрьское \nГвардейское \nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274294",
+    "channel": "LPRalarm",
+    "date": "2026-12-14T02:01:06+00:00",
+    "text": "Осипенко, Бердянск и близлежащие\nОпасность по БПЛА\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
     "lat": null,
     "lon": null
   }
