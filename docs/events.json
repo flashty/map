@@ -1,27 +1,5 @@
 [
   {
-    "id": "vrv_radar_115027_Подольск",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T20:06:11+00:00",
-    "text": "ГО Подольск\nМосковская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Подольск",
-    "region": "Московская область",
-    "lat": 55.4308841,
-    "lon": 37.5453056
-  },
-  {
-    "id": "kupolrussia_163698",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T20:06:15+00:00",
-    "text": "Север\nЛНР \nТревога по БПЛА \nПовторно",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "vrv_radar_115028_Чехов",
     "channel": "vrv_radar",
     "date": "2026-12-13T20:06:18+00:00",
@@ -21998,5 +21976,27 @@
     "region": null,
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "LPRalarm_274669",
+    "channel": "LPRalarm",
+    "date": "2026-12-14T21:03:58+00:00",
+    "text": "Новые Ивайтенки \nИ далее на север \nОпасность по БПЛА\nБрянская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274670_Почепский",
+    "channel": "LPRalarm",
+    "date": "2026-12-14T21:11:56+00:00",
+    "text": "Баклань и близлежащие Почепский район \nОпасность по БПЛА разведке",
+    "type": "drone",
+    "location_name": "Почепский",
+    "region": null,
+    "lat": 52.9262598,
+    "lon": 33.493436
   }
 ]
