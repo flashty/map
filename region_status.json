@@ -19,26 +19,6 @@
     "count": null,
     "count_approx": false
   },
-  "луганск": {
-    "display_name": "Луганская область",
-    "type": "missile",
-    "text": "Вся территория ЛНР ракетная тревога по баллистике",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-14T13:42:04+00:00",
-    "expires_at": "2026-12-14T14:42:04+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "ростовск": {
-    "display_name": "Ростовская область",
-    "type": "missile",
-    "text": "Ростовская область \nКаменский район \nТарасовский район \nИ близлежащие районы \n\nВозможна ракетная тревога от ЛНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-14T13:40:39+00:00",
-    "expires_at": "2026-12-14T14:40:39+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "белгородск": {
     "display_name": "Белгородская область",
     "type": "drone",
@@ -91,21 +71,51 @@
   },
   "курск": {
     "display_name": "Курская область",
-    "type": "missile",
-    "text": "Курская область и близлежащие \nАвиационная ракетная бомбовая опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-14T13:37:49+00:00",
-    "expires_at": "2026-12-14T14:37:49+00:00",
+    "type": "drone",
+    "text": "в направлении Курск \nфиксация БПЛА Шарк со сбросами \nКурская область",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-14T13:48:15+00:00",
+    "expires_at": "2026-12-14T14:48:15+00:00",
     "count": null,
     "count_approx": false
   },
   "краснодарск": {
     "display_name": "Краснодарский край",
     "type": "drone",
-    "text": "Тихорецк и близлежащие\nКраснодарский край\nОпасность по БПЛА",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-14T13:45:33+00:00",
-    "expires_at": "2026-12-14T14:45:33+00:00",
+    "text": "Краснодарский край\nРеспублика Адыгея \nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "channel": "radarrussiia",
+    "updated_at": "2026-12-14T13:47:46+00:00",
+    "expires_at": "2026-12-14T14:47:46+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "адыгея": {
+    "display_name": "Республика Адыгея",
+    "type": "drone",
+    "text": "Краснодарский край\nРеспублика Адыгея \nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "channel": "radarrussiia",
+    "updated_at": "2026-12-14T13:47:46+00:00",
+    "expires_at": "2026-12-14T14:47:46+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "одесск": {
+    "display_name": "Одесская область",
+    "type": "drone",
+    "text": "Одесская область и Николаевская область \n\nПодготовка к пускам БПЛА в направлении Черного моря",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-14T13:58:37+00:00",
+    "expires_at": "2026-12-14T14:58:37+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "николаевск": {
+    "display_name": "Николаевская область",
+    "type": "drone",
+    "text": "Одесская область и Николаевская область \n\nПодготовка к пускам БПЛА в направлении Черного моря",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-14T13:58:37+00:00",
+    "expires_at": "2026-12-14T14:58:37+00:00",
     "count": null,
     "count_approx": false
   }
