@@ -1,27 +1,5 @@
 [
   {
-    "id": "radar_plus_bpla_16687",
-    "channel": "radar_plus_bpla",
-    "date": "2026-12-13T19:50:37+00:00",
-    "text": "Враг атаковал Воронежское предприятие.\n\nНаш ТГ | Канал в MAX",
-    "type": "unknown",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115017_Темкинский",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T19:50:38+00:00",
-    "text": "Темкинский район\nГагаринский район\nСмоленская область\nФиксации БПЛА",
-    "type": "drone",
-    "location_name": "Темкинский",
-    "region": "Смоленская область",
-    "lat": 55.1116368,
-    "lon": 34.975259
-  },
-  {
     "id": "vrv_radar_115017_Гагаринский",
     "channel": "vrv_radar",
     "date": "2026-12-13T19:50:38+00:00",
@@ -21996,6 +21974,28 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Белгородской областей",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164314",
+    "channel": "kupolrussia",
+    "date": "2026-12-14T17:29:48+00:00",
+    "text": "Белая Берёзка \nОпасность по БПЛА Баба Яга + ФПВ\nБрянская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274637",
+    "channel": "LPRalarm",
+    "date": "2026-12-14T17:29:57+00:00",
+    "text": "Белая Берёзка опасность по БПЛА Баба Яга + ФПВ\nБрянская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
     "lat": null,
     "lon": null
   }
