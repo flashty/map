@@ -1,82 +1,5 @@
 [
   {
-    "id": "LPRalarm_274074",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T18:51:11+00:00",
-    "text": "ДНР ракетная опасность/ опасность по реактивным БПЛА от Димитров",
-    "type": "missile",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163588",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T18:51:25+00:00",
-    "text": "Московская область\nСА ВНИМАНИЕ\"!\nм оБЪЯВЛЕН\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’_ ОПАСНОСТИ\n_@ ПО БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Московская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_114939_Калуга",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T18:51:30+00:00",
-    "text": "Калуга\nКалужская область\nРабота ПВО по БПЛА",
-    "type": "drone",
-    "location_name": "Калуга",
-    "region": "Калужская область",
-    "lat": 54.5101087,
-    "lon": 36.2598115
-  },
-  {
-    "id": "radar_plus_bpla_16684",
-    "channel": "radar_plus_bpla",
-    "date": "2026-12-13T18:52:18+00:00",
-    "text": "⁣От 40 БПЛА через Тульскую область в направлении Московской области.\n\nНаш ТГ | Канал в MAX",
-    "type": "drone",
-    "location_name": null,
-    "region": "Тульскую область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_114940_Калуга",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T18:52:20+00:00",
-    "text": "Калуга\nКалужская область\nЕще фиксации БПЛА",
-    "type": "drone",
-    "location_name": "Калуга",
-    "region": "Калужская область",
-    "lat": 54.5101087,
-    "lon": 36.2598115
-  },
-  {
-    "id": "kupolrussia_163589",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T18:52:20+00:00",
-    "text": "Тульская область \nПовторно\nм ОБЪЯВЛЕН [а\n\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’ ОПАСНОСТИ\n_@ ПО БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Тульская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_98825_Острогожский",
-    "channel": "locatorru",
-    "date": "2026-12-13T18:52:49+00:00",
-    "text": "Острогожский район, Лискинский район, Хохольский район, Воронежская область - опасность по БПЛА.\n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Острогожский",
-    "region": "Воронежская область",
-    "lat": 50.8584609,
-    "lon": 39.0772421
-  },
-  {
     "id": "locatorru_98825_Лискинский",
     "channel": "locatorru",
     "date": "2026-12-13T18:52:49+00:00",
@@ -21996,6 +21919,83 @@
     "type": "drone",
     "location_name": null,
     "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164231",
+    "channel": "kupolrussia",
+    "date": "2026-12-14T11:35:08+00:00",
+    "text": "Юбилейное и близлежащие\nТревога по Хорнет\nОсобое внимание объездная!\nЛНР",
+    "type": "alert",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164232",
+    "channel": "kupolrussia",
+    "date": "2026-12-14T11:36:03+00:00",
+    "text": "Свердловск\nЛнр\nфиксациия БПЛА в сторону Гуково\nРостовская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274523",
+    "channel": "LPRalarm",
+    "date": "2026-12-14T11:36:38+00:00",
+    "text": "Ровеньки ЛНР, Свердловск и далее в направлении Гуково, Новошахтинск опасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274524",
+    "channel": "LPRalarm",
+    "date": "2026-12-14T11:37:22+00:00",
+    "text": "г. Луганск и близлежащие трассы, дорога от Юбилейное тревога по БПЛА на электротяге",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164233",
+    "channel": "kupolrussia",
+    "date": "2026-12-14T11:40:21+00:00",
+    "text": "Ульяновка и далее на восток \nСкадовский район \nХерсонская область РФ \nфиксация БПЛА Хорнет",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274525",
+    "channel": "LPRalarm",
+    "date": "2026-12-14T11:41:00+00:00",
+    "text": "Борисовский район\nБелгородской области\nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274526",
+    "channel": "LPRalarm",
+    "date": "2026-12-14T11:41:03+00:00",
+    "text": "Трасса Скадовск - перекресток Корчма - Каланчак опасность по БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
     "lat": null,
     "lon": null
   }
