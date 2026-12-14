@@ -1,82 +1,5 @@
 [
   {
-    "id": "vrv_radar_115028_Чехов",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T20:06:18+00:00",
-    "text": "МО Чехов\nМосковская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Чехов",
-    "region": "Московская область",
-    "lat": 55.1426603,
-    "lon": 37.4545328
-  },
-  {
-    "id": "LPRalarm_274136",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T20:06:24+00:00",
-    "text": "Новоазовск ДНР \n\nИ далее на Таганрог, Ростов на Дону и близлежащие \n\nТревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115029_Серпухов",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T20:06:35+00:00",
-    "text": "ГО Серпухов\nМосковская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Серпухов",
-    "region": "Московская область",
-    "lat": 54.9155247,
-    "lon": 37.4195533
-  },
-  {
-    "id": "kupolrussia_163699",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T20:06:36+00:00",
-    "text": "Луганск \nЮбилейный \nМирный\nТревога по БПЛА сохраняется \nЛНР \nСоблюдайте меры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_98859_Анна",
-    "channel": "locatorru",
-    "date": "2026-12-13T20:07:05+00:00",
-    "text": "Анна, Воронежская область - фиксации БПЛА в сторону примерно Эртиль.\n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Анна",
-    "region": "Воронежская область",
-    "lat": 51.488499,
-    "lon": 40.417393
-  },
-  {
-    "id": "LPRalarm_274137",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T20:07:26+00:00",
-    "text": "Пески, Донецк и близлежащие \nТревога по БПЛА повторно, новые фиксации \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274138",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T20:07:43+00:00",
-    "text": "ЛНР. Угроза атаки БПЛА. \nВ границах муниципальных округов: Станично-Луганский, Новоайдарский, Старобельский, Сватовский.",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_274139",
     "channel": "LPRalarm",
     "date": "2026-12-13T20:07:57+00:00",
@@ -21998,5 +21921,82 @@
     "region": null,
     "lat": 52.9262598,
     "lon": 33.493436
+  },
+  {
+    "id": "kupolrussia_164335",
+    "channel": "kupolrussia",
+    "date": "2026-12-14T22:20:03+00:00",
+    "text": "Волчанское \nИ близлежащие \nОпасность по БПЛА \nОсобое внимание трассы \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274671",
+    "channel": "LPRalarm",
+    "date": "2026-12-14T22:20:22+00:00",
+    "text": "Новомихайловка\nГруппа БПЛА на юг \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274672",
+    "channel": "LPRalarm",
+    "date": "2026-12-14T22:21:55+00:00",
+    "text": "Новый Мир, в направление Новоалексеевка, тревога по БПЛА Хорнет.\nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164336",
+    "channel": "kupolrussia",
+    "date": "2026-12-14T22:23:01+00:00",
+    "text": "Акимовка\nРыково и близлежащие \nОпасность по БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164337_Одессы",
+    "channel": "kupolrussia",
+    "date": "2026-12-14T22:23:46+00:00",
+    "text": "Пуски БПЛА от Одессы",
+    "type": "drone",
+    "location_name": "Одессы",
+    "region": null,
+    "lat": 48.7490351,
+    "lon": 44.5413187
+  },
+  {
+    "id": "LPRalarm_274673",
+    "channel": "LPRalarm",
+    "date": "2026-12-14T22:23:57+00:00",
+    "text": "Акимовка, Мелитополь и близлежащие тревога по БПЛА Меры безопасности\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164338",
+    "channel": "kupolrussia",
+    "date": "2026-12-14T22:30:52+00:00",
+    "text": "Мелитополь \nМелитопольский район \nИ близлежащие \nОпасность по БПЛА \nЗапорожская область РФ \nИ далее с выходом в Азовское море",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
   }
 ]
