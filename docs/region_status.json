@@ -9,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "херсонск": {
-    "display_name": "Херсонская область",
-    "type": "drone",
-    "text": "Чаплынка, Каланчак и близлежащие с севера опасность по БПЛА \nХерсонская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-14T17:02:39+00:00",
-    "expires_at": "2026-12-14T18:02:39+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
@@ -46,6 +36,26 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-14T18:00:19+00:00",
     "expires_at": "2026-12-14T19:00:19+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "запорожск": {
+    "display_name": "Запорожская область",
+    "type": "drone",
+    "text": "Бердянск \nБердянкий район \nОпасность по БПЛА \nЗапорожская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-14T18:11:55+00:00",
+    "expires_at": "2026-12-14T19:11:55+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "alert",
+    "text": "Трасса Р280\nУчасток Осипенко Червоное Поле\nЗапорожская область РФ\nУрзуф Ялта ДНР\nОпасность по фпв",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-14T18:08:50+00:00",
+    "expires_at": "2026-12-14T19:08:50+00:00",
     "count": null,
     "count_approx": false
   }
