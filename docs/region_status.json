@@ -12,10 +12,10 @@
   "херсонск": {
     "display_name": "Херсонская область",
     "type": "drone",
-    "text": "Скадовский район \nСкадовск\nОпасность по БПЛА \nХерсонская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-14T10:27:40+00:00",
-    "expires_at": "2026-12-14T11:27:40+00:00",
+    "text": "Скадовский район \nОпасность по БПЛА Хорнет \nХерсонская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-14T10:38:41+00:00",
+    "expires_at": "2026-12-14T11:38:41+00:00",
     "count": null,
     "count_approx": false
   },
@@ -42,20 +42,10 @@
   "курск": {
     "display_name": "Курская область",
     "type": "drone",
-    "text": "Курск и район, Курская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "text": "Юрасово, Глушковский район, Курская область - фиксации БПЛА в направлении Рыльск, Коренево. \n\n📡Локатор России - @locatorru",
     "channel": "locatorru",
-    "updated_at": "2026-12-14T10:13:43+00:00",
-    "expires_at": "2026-12-14T11:13:43+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "брянск": {
-    "display_name": "Брянская область",
-    "type": "drone",
-    "text": "Брянская область \nОпасность по БПЛА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-14T09:35:16+00:00",
-    "expires_at": "2026-12-14T10:35:16+00:00",
+    "updated_at": "2026-12-14T10:33:02+00:00",
+    "expires_at": "2026-12-14T11:33:02+00:00",
     "count": null,
     "count_approx": false
   },
@@ -66,6 +56,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-14T10:23:48+00:00",
     "expires_at": "2026-12-14T11:23:48+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "ростовск": {
+    "display_name": "Ростовской области",
+    "type": "drone",
+    "text": "Северная часть Ростовской области \nОпасность по БПЛА",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-14T10:42:02+00:00",
+    "expires_at": "2026-12-14T11:42:02+00:00",
     "count": null,
     "count_approx": false
   }
