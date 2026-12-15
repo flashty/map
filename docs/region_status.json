@@ -2,10 +2,10 @@
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
-    "text": "Осипенко, Бердянск и близлежащие тревога по БПЛА \nЗапорожская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-15T00:37:34+00:00",
-    "expires_at": "2026-12-15T01:37:34+00:00",
+    "text": "Бердянкий район \nБердянск и близлежащие \nОпасность по БПЛА \nПовторно \nЗапорожская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-15T00:47:02+00:00",
+    "expires_at": "2026-12-15T01:47:02+00:00",
     "count": null,
     "count_approx": false
   },
@@ -46,6 +46,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-15T00:41:35+00:00",
     "expires_at": "2026-12-15T01:41:35+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "ростовск": {
+    "display_name": "Ростовская область",
+    "type": "missile",
+    "text": "Ростовская область ракетная опасность",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-15T01:01:07+00:00",
+    "expires_at": "2026-12-15T02:01:07+00:00",
     "count": null,
     "count_approx": false
   }
