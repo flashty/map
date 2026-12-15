@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-15T14:45:53+00:00",
+        "last_updated": "2026-12-15T15:10:27+00:00",
+        "path_labels": [
+          "Коренево (Курская область)",
+          "Хомутовский (Курская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.8935076,
+            51.4097355
+          ],
+          [
+            34.6631707,
+            51.8755554
+          ]
+        ]
+      }
+    }
+  ]
 }
