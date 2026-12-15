@@ -29,16 +29,6 @@
     "count": null,
     "count_approx": false
   },
-  "орловск": {
-    "display_name": "Орловская область",
-    "type": "alert",
-    "text": "Дмитровск-Орловский и далее в направлении Шаблыкино\nОрловская область\nТревога по БЛПА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-15T11:25:03+00:00",
-    "expires_at": "2026-12-15T12:25:03+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "курск": {
     "display_name": "Курская область",
     "type": "drone",
@@ -56,6 +46,16 @@
     "channel": "radar_plus_bpla",
     "updated_at": "2026-12-15T12:12:39+00:00",
     "expires_at": "2026-12-15T13:12:39+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Краснояружский район\nОпасность по БПЛА\nБелгородская область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-15T12:19:19+00:00",
+    "expires_at": "2026-12-15T13:19:19+00:00",
     "count": null,
     "count_approx": false
   }
