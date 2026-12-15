@@ -1,60 +1,5 @@
 [
   {
-    "id": "vrv_radar_115090",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T21:33:46+00:00",
-    "text": "Волгодонск \nРостовская область \nФиксации реактивных целей",
-    "type": "unknown",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115091_Милютинский",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T21:34:05+00:00",
-    "text": "Милютинский район\nРостовская область\nФиксация реактивной цели\n\nКарта опасностей - radar-vrv.ru",
-    "type": "alert",
-    "location_name": "Милютинский",
-    "region": "Ростовская область",
-    "lat": 48.7280222,
-    "lon": 41.6400802
-  },
-  {
-    "id": "LPRalarm_274205",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T21:34:34+00:00",
-    "text": "Северные районы ЛНР тревога по БПЛА и далее в направлении Воронежской области. Меры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115092",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T21:34:45+00:00",
-    "text": "Нижегородская область\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Нижегородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163823",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T21:34:56+00:00",
-    "text": "Кукушкино и близлежащие \nРаздольненский район \nТревога по БПЛА \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_163824",
     "channel": "kupolrussia",
     "date": "2026-12-13T21:35:05+00:00",
@@ -21996,6 +21941,61 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Волгоградская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274801",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T09:32:05+00:00",
+    "text": "От Попасной через Калиново-Борщеватое в направлении Первомайск\nТревога по БПЛА Хорнет\n\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "radarrussiia_104454",
+    "channel": "radarrussiia",
+    "date": "2026-12-15T09:36:40+00:00",
+    "text": "Волгоградская область\nОтбой опасности по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Волгоградская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "radar_plus_bpla_16711",
+    "channel": "radar_plus_bpla",
+    "date": "2026-12-15T09:37:14+00:00",
+    "text": "Единичные фиксации БПЛА над Ростовской и Волгоградской областью.\n\nНаш ТГ | Канал в MAX",
+    "type": "drone",
+    "location_name": null,
+    "region": "Волгоградской область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274802",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T09:41:11+00:00",
+    "text": "Первомайск, Брянка, Алчевск, Ирмино и близлежащие \nОпасность по БПЛА Хорнет\n\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164481",
+    "channel": "kupolrussia",
+    "date": "2026-12-15T09:41:30+00:00",
+    "text": "Первомайск и близлежащие \nОпасность по БПЛА Хорнет\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
     "lat": null,
     "lon": null
   }
