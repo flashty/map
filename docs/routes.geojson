@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-15T10:01:37+00:00",
+        "last_updated": "2026-12-15T10:18:46+00:00",
+        "path_labels": [
+          "Погарский (Брянская область)",
+          "Трубчевский (Брянская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            33.2053408,
+            52.5207056
+          ],
+          [
+            33.7892267,
+            52.5867776
+          ]
+        ]
+      }
+    }
+  ]
 }
