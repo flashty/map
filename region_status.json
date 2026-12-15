@@ -12,10 +12,10 @@
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
-    "text": "Севск\nТревога по Бпла хорнет \nБрянская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-15T13:08:17+00:00",
-    "expires_at": "2026-12-15T14:08:17+00:00",
+    "text": "Сельцо и близлежащие \nОпасность по БПЛА \nБрянская область",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-15T13:26:58+00:00",
+    "expires_at": "2026-12-15T14:26:58+00:00",
     "count": null,
     "count_approx": false
   },
@@ -32,20 +32,20 @@
   "херсонск": {
     "display_name": "Херсонская область",
     "type": "drone",
-    "text": "Скадовский район \nОпасность по БПЛА сохраняется \nХерсонская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T13:01:26+00:00",
-    "expires_at": "2026-12-15T14:01:26+00:00",
+    "text": "Каланчак и близлежащие \nОпасность по БПЛА с севера \nХерсонская область РФ",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-15T13:23:53+00:00",
+    "expires_at": "2026-12-15T14:23:53+00:00",
     "count": null,
     "count_approx": false
   },
   "ростовск": {
     "display_name": "Ростовская область",
     "type": "drone",
-    "text": "Север\nРостовская область \nОпасность по БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T12:41:32+00:00",
-    "expires_at": "2026-12-15T13:41:32+00:00",
+    "text": "Ростовская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "channel": "radarrussiia",
+    "updated_at": "2026-12-15T13:26:49+00:00",
+    "expires_at": "2026-12-15T14:26:49+00:00",
     "count": null,
     "count_approx": false
   },
@@ -56,6 +56,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-15T13:11:49+00:00",
     "expires_at": "2026-12-15T14:11:49+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "курск": {
+    "display_name": "Курская область",
+    "type": "missile",
+    "text": "Курская область и близлежащие \nАвиационная ракетно бомбовая опасность",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-15T13:18:15+00:00",
+    "expires_at": "2026-12-15T14:18:15+00:00",
     "count": null,
     "count_approx": false
   }
