@@ -1,104 +1,5 @@
 [
   {
-    "id": "kupolrussia_163816",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T21:31:45+00:00",
-    "text": "Московская область\nСА ВНИМАНИЕ\"!\nм оБЪЯВЛЕН\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’_ ОПАСНОСТИ\n_@ ПО БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Московская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163817",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T21:32:00+00:00",
-    "text": "Станица Луганская \nИ близлежащие \nТревога по БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274204",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T21:32:10+00:00",
-    "text": "Запад\nсеверо-запад и центральные районы \nРеспублика Крым тревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115089",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T21:32:18+00:00",
-    "text": "Ростов-на-Дону \nРостовская область \nФиксации до 3 реактивных целей в направлении Волгодонска",
-    "type": "unknown",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163818",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T21:32:29+00:00",
-    "text": "Раменское и близлежащие \nТревога по БПЛА \nМосковская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Московская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163819",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T21:32:30+00:00",
-    "text": "Володарское и близлежащие \nТревога по БПЛА \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163820",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T21:33:00+00:00",
-    "text": "Волгоградская область \nРакетная опасность повторно",
-    "type": "missile",
-    "location_name": null,
-    "region": "Волгоградская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163821",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T21:33:10+00:00",
-    "text": "Володарское и близлежащие \nТревога по БПЛА \nИ далее в направлении \nМариуполь\nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163822_Бобровский",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T21:33:37+00:00",
-    "text": "Бобровский район\nОпасность по БПЛА \nВоронежская область",
-    "type": "drone",
-    "location_name": "Бобровский",
-    "region": "Воронежская область",
-    "lat": 51.0966142,
-    "lon": 40.0397707
-  },
-  {
     "id": "vrv_radar_115090",
     "channel": "vrv_radar",
     "date": "2026-12-13T21:33:46+00:00",
@@ -21996,6 +21897,105 @@
     "type": "drone",
     "location_name": null,
     "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274798",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T09:16:10+00:00",
+    "text": "ОТБОЙ РАКЕТНОЙ ОПАСНОСТИ в Шебекинском МО\nБелгородская область",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115289",
+    "channel": "vrv_radar",
+    "date": "2026-12-15T09:17:16+00:00",
+    "text": "Ростовская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_99013",
+    "channel": "locatorru",
+    "date": "2026-12-15T09:17:40+00:00",
+    "text": "Ростовская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274799",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T09:18:21+00:00",
+    "text": "Отбой беспилотной опасности по северной части Ростовской области",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164477",
+    "channel": "kupolrussia",
+    "date": "2026-12-15T09:18:33+00:00",
+    "text": "Ростовская область \nОтбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274800",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T09:19:15+00:00",
+    "text": "Отбой ракетной опасности ЛНР",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115290",
+    "channel": "vrv_radar",
+    "date": "2026-12-15T09:27:10+00:00",
+    "text": "Волгоградская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Волгоградская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_99014",
+    "channel": "locatorru",
+    "date": "2026-12-15T09:27:25+00:00",
+    "text": "Волгоградская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Волгоградская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164479",
+    "channel": "kupolrussia",
+    "date": "2026-12-15T09:28:55+00:00",
+    "text": "Волгоградская область\n>Я ( ОТБОЙ (7)\n‚27 № | опАСНОСТИ ПО БПЛА\n’ 4 ’ т т бб хХ",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Волгоградская область",
     "lat": null,
     "lon": null
   }
