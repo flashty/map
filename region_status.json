@@ -12,10 +12,10 @@
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
-    "text": "Опасность по БПЛА \nЗапорожская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T16:11:14+00:00",
-    "expires_at": "2026-12-15T17:11:14+00:00",
+    "text": "Бердянск \nБердянский район \nОпасность по БПЛА \nЗапорожская область РФ",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-15T16:29:11+00:00",
+    "expires_at": "2026-12-15T17:29:11+00:00",
     "count": null,
     "count_approx": false
   },
@@ -26,6 +26,36 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-15T15:46:02+00:00",
     "expires_at": "2026-12-15T16:46:02+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "брянск": {
+    "display_name": "Брянская область",
+    "type": "drone",
+    "text": "Белая Берёзка\nопасность по БПЛА \n Баба Яга\nБрянская область",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-15T16:28:41+00:00",
+    "expires_at": "2026-12-15T17:28:41+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Ясные Зори, Черемошное\nБелгородский район \nУдарный БПЛА в направлении \nБелгородская область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-15T16:28:45+00:00",
+    "expires_at": "2026-12-15T17:28:45+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Старобельский район опасность по БПЛА \nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-15T16:30:55+00:00",
+    "expires_at": "2026-12-15T17:30:55+00:00",
     "count": null,
     "count_approx": false
   }
