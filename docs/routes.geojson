@@ -225,6 +225,31 @@
       "type": "Feature",
       "properties": {
         "type": "drone",
+        "started_at": "2026-12-15T22:39:05+00:00",
+        "last_updated": "2026-12-15T23:38:01+00:00",
+        "path_labels": [
+          "Козельский (Калужская область)",
+          "Бабынино (Калужская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.8308211,
+            54.0330263
+          ],
+          [
+            35.770935,
+            54.393917
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
         "started_at": "2026-12-15T22:51:25+00:00",
         "last_updated": "2026-12-15T23:09:25+00:00",
         "path_labels": [
