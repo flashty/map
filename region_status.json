@@ -2,10 +2,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Белая Гора - Лоскутовка\nТревога по БПЛА\nЛНР",
+    "text": "Старобельский район\nОпасность по БПЛА \nЛНР",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-15T11:00:25+00:00",
-    "expires_at": "2026-12-15T12:00:25+00:00",
+    "updated_at": "2026-12-15T11:15:01+00:00",
+    "expires_at": "2026-12-15T12:15:01+00:00",
     "count": null,
     "count_approx": false
   },
@@ -16,16 +16,6 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-15T10:59:48+00:00",
     "expires_at": "2026-12-15T11:59:48+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "Ещё фиксации БПЛА в направлении \nТарханкут \nОленевка \nПринять меры безопасности \nРеспублика Крым",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T10:56:30+00:00",
-    "expires_at": "2026-12-15T11:56:30+00:00",
     "count": null,
     "count_approx": false
   },
@@ -46,6 +36,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-15T11:00:22+00:00",
     "expires_at": "2026-12-15T12:00:22+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Брилевка и далее в направлении перекресток Корчма, Каланчак, Чаплынка опасность по БПЛА \nХерсонская область РФ",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-15T11:11:13+00:00",
+    "expires_at": "2026-12-15T12:11:13+00:00",
     "count": null,
     "count_approx": false
   }
