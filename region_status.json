@@ -2,10 +2,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Старобельский район \nОпасность по БПЛА сохраняется \nЛНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T11:47:35+00:00",
-    "expires_at": "2026-12-15T12:47:35+00:00",
+    "text": "Старобельский район \nТревога по БПЛА сохраняется \nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-15T12:08:33+00:00",
+    "expires_at": "2026-12-15T13:08:33+00:00",
     "count": null,
     "count_approx": false
   },
@@ -16,16 +16,6 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-15T11:57:11+00:00",
     "expires_at": "2026-12-15T12:57:11+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "херсонск": {
-    "display_name": "Херсонская область",
-    "type": "drone",
-    "text": "Скадовский район \nОпасность по БПЛА \nХерсонская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T11:57:09+00:00",
-    "expires_at": "2026-12-15T12:57:09+00:00",
     "count": null,
     "count_approx": false
   },
@@ -56,6 +46,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-15T11:58:58+00:00",
     "expires_at": "2026-12-15T12:58:58+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "краснодарск": {
+    "display_name": "Краснодарский край",
+    "type": "drone",
+    "text": "Краснодарский край \nПричерноморье \nОпасность по БПЛА\n\nНаш ТГ | Канал в MAX",
+    "channel": "radar_plus_bpla",
+    "updated_at": "2026-12-15T12:12:39+00:00",
+    "expires_at": "2026-12-15T13:12:39+00:00",
     "count": null,
     "count_approx": false
   }
