@@ -20,12 +20,12 @@
     "count_approx": false
   },
   "курск": {
-    "display_name": "Курская область",
+    "display_name": "Курской областей",
     "type": "drone",
-    "text": "Хомутовский, Рыльский район, Льгов, Курчатов, Железногорск и близлежащие \nОпасность по БПЛА \nКурская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-15T15:10:27+00:00",
-    "expires_at": "2026-12-15T16:10:27+00:00",
+    "text": "Стык Брянской и Курской областей\nЕдиничные фиксации БПЛА от госграницы",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-15T15:23:12+00:00",
+    "expires_at": "2026-12-15T16:23:12+00:00",
     "count": null,
     "count_approx": false
   },
@@ -76,6 +76,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-15T14:43:55+00:00",
     "expires_at": "2026-12-15T15:43:55+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "крым": {
+    "display_name": "Республика Крым",
+    "type": "drone",
+    "text": "Мыс Зюк\nГлазовка \nИ близлежащие \nОпасность по БПЛА \nОт Азовского моря \nРеспублика Крым",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-15T15:28:42+00:00",
+    "expires_at": "2026-12-15T16:28:42+00:00",
     "count": null,
     "count_approx": false
   }
