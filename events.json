@@ -1,38 +1,5 @@
 [
   {
-    "id": "kupolrussia_163765",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T21:00:36+00:00",
-    "text": "Воронеж\nТревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163766",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T21:00:38+00:00",
-    "text": "Воронеж и близлежащие \nТревога по БПЛА сохраняется \nВоронежская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Воронежская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115077",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T21:00:44+00:00",
-    "text": "Рязань \nРязанская область \nРабота ПВО по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Рязанская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_274179",
     "channel": "LPRalarm",
     "date": "2026-12-13T21:01:29+00:00",
@@ -21996,6 +21963,39 @@
     "type": "drone",
     "location_name": null,
     "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164436",
+    "channel": "kupolrussia",
+    "date": "2026-12-15T07:03:22+00:00",
+    "text": "Казантип\nЗолотое и близлежащие \nЛенинский район \nОпасность по БПЛА \nОтбой опасности БПЛА \nРеспублика Крым",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274751",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T07:05:03+00:00",
+    "text": "Ленинский район\nМыс Казантип \nРеспублика Крым\nОтбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274752",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T07:09:37+00:00",
+    "text": "Скадовск\nСкадовский район\nОпасность по БПЛА Хорнет\nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
     "lat": null,
     "lon": null
   }
