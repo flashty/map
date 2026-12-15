@@ -2,20 +2,20 @@
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Авдеевка\nЯсиноватая \nШахтёр \nХарцизск и близлежащие \nОпасность по БПЛА\nПовторно \nДНР",
+    "text": "Харцызск \nГорловка \nМакеевка \nОпасность по БПЛА сохраняется \nДНР",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-15T09:11:34+00:00",
-    "expires_at": "2026-12-15T10:11:34+00:00",
+    "updated_at": "2026-12-15T09:55:57+00:00",
+    "expires_at": "2026-12-15T10:55:57+00:00",
     "count": null,
     "count_approx": false
   },
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Первомайск и близлежащие \nОпасность по БПЛА Хорнет\nЛНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T09:41:30+00:00",
-    "expires_at": "2026-12-15T10:41:30+00:00",
+    "text": "Веселая Тарасовка - Луганск\nТревога по БПЛА\nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-15T09:47:35+00:00",
+    "expires_at": "2026-12-15T10:47:35+00:00",
     "count": null,
     "count_approx": false
   },
@@ -26,6 +26,16 @@
     "channel": "radar_plus_bpla",
     "updated_at": "2026-12-15T09:37:14+00:00",
     "expires_at": "2026-12-15T10:37:14+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "брянск": {
+    "display_name": "Брянская область",
+    "type": "drone",
+    "text": "Погарский район \nОпасность по БПЛА Дартс\nБрянская область",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-15T10:01:37+00:00",
+    "expires_at": "2026-12-15T11:01:37+00:00",
     "count": null,
     "count_approx": false
   }
