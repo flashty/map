@@ -1,14 +1,4 @@
 {
-  "луганск": {
-    "display_name": "Луганская область",
-    "type": "drone",
-    "text": "Ровеньки и далее в направлении Свердловск \nФиксации БПЛА\nЛНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T12:37:29+00:00",
-    "expires_at": "2026-12-15T13:37:29+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
@@ -32,30 +22,30 @@
   "херсонск": {
     "display_name": "Херсонская область",
     "type": "drone",
-    "text": "Каланчак и близлежащие \nОпасность по БПЛА с севера \nХерсонская область РФ",
+    "text": "Скадовский район \nСкадовск \nОпасность по БПЛА \nХерсонская область РФ",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-15T13:23:53+00:00",
-    "expires_at": "2026-12-15T14:23:53+00:00",
+    "updated_at": "2026-12-15T13:37:43+00:00",
+    "expires_at": "2026-12-15T14:37:43+00:00",
     "count": null,
     "count_approx": false
   },
   "ростовск": {
     "display_name": "Ростовская область",
     "type": "drone",
-    "text": "Ростовская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "channel": "radarrussiia",
-    "updated_at": "2026-12-15T13:26:49+00:00",
-    "expires_at": "2026-12-15T14:26:49+00:00",
+    "text": "Ростовская область - опасность по БПЛА по северным районам. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-15T13:45:31+00:00",
+    "expires_at": "2026-12-15T14:45:31+00:00",
     "count": null,
     "count_approx": false
   },
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
-    "text": "Молочное\nКовыльное\nВетрянка\nСеребрянка\nКрасноармейское и близлежащие \nОпасность по БПЛА \nРеспублика Крым",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T13:11:49+00:00",
-    "expires_at": "2026-12-15T14:11:49+00:00",
+    "text": "Раздольненское шоссе \nКрасноярское шоссе \nРеспублика Крым \n\nВнимание по возможным БПЛА противника с севера на юг",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-15T13:37:45+00:00",
+    "expires_at": "2026-12-15T14:37:45+00:00",
     "count": null,
     "count_approx": false
   },
@@ -66,6 +56,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-15T13:18:15+00:00",
     "expires_at": "2026-12-15T14:18:15+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "missile",
+    "text": "Торецкое, Новая Полтавка ДНР ракетная опасность",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-15T13:43:31+00:00",
+    "expires_at": "2026-12-15T14:43:31+00:00",
     "count": null,
     "count_approx": false
   }

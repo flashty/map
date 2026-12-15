@@ -1,71 +1,5 @@
 [
   {
-    "id": "vrv_radar_115114_Собинский",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T22:14:40+00:00",
-    "text": "Собинский район\nВладимирская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Собинский",
-    "region": "Владимирская область",
-    "lat": 56.012312,
-    "lon": 40.0415101
-  },
-  {
-    "id": "vrv_radar_115115_Вязниковский",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T22:14:50+00:00",
-    "text": "Вязниковский район\nВладимирская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Вязниковский",
-    "region": "Владимирская область",
-    "lat": 56.1774051,
-    "lon": 41.9874248
-  },
-  {
-    "id": "LPRalarm_274225",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T22:15:08+00:00",
-    "text": "Старобельск - Новопсков и близлежащие \nТревога по БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163870",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T22:15:17+00:00",
-    "text": "Владимирская область \nИвановская область \nПовторно\nр оаи ® ВНИМАНИЕ...)\nс „ОБЪЯВЛЕН !\"\\^\nУ 54 УРОВЕНЬ» \\\n\n’ ПОБПЛА ``‘\n9’ 7 Я’ Я’ 9’ Я’ Я’ Я’ Я’ У Я’ бб’.",
-    "type": "drone",
-    "location_name": null,
-    "region": "Владимирская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163871",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T22:15:25+00:00",
-    "text": "Бердянский район \nБердянск \nТревога по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163872",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T22:15:27+00:00",
-    "text": "Рязанская область \nПовторно\nр оаи ® ВНИМАНИЕ...)\nс „ОБЪЯВЛЕН !\"\\^\nУ 54 УРОВЕНЬ» \\\n\n’ ПОБПЛА ``‘\n9’ 7 Я’ Я’ 9’ Я’ Я’ Я’ Я’ У Я’ бб’.",
-    "type": "drone",
-    "location_name": null,
-    "region": "Рязанская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_274226",
     "channel": "LPRalarm",
     "date": "2026-12-13T22:15:51+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274862",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T13:35:15+00:00",
+    "text": "Новоторецкое, Полтавка ДНР ракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164529",
+    "channel": "kupolrussia",
+    "date": "2026-12-15T13:37:09+00:00",
+    "text": "Скадовский район \nСкадовск \nОпасность по БПЛА с юга \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274863",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T13:37:43+00:00",
+    "text": "Скадовский район \nСкадовск \nОпасность по БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274864",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T13:37:45+00:00",
+    "text": "Раздольненское шоссе \nКрасноярское шоссе \nРеспублика Крым \n\nВнимание по возможным БПЛА противника с севера на юг",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274865",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T13:43:31+00:00",
+    "text": "Торецкое, Новая Полтавка ДНР ракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_99019",
+    "channel": "locatorru",
+    "date": "2026-12-15T13:45:31+00:00",
+    "text": "Ростовская область - опасность по БПЛА по северным районам. \n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Ростовская область",
     "lat": null,
     "lon": null
   }
