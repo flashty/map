@@ -125,6 +125,56 @@
       "type": "Feature",
       "properties": {
         "type": "drone",
+        "started_at": "2026-12-15T17:01:32+00:00",
+        "last_updated": "2026-12-15T17:19:09+00:00",
+        "path_labels": [
+          "Дмитровский (Орловская область)",
+          "Железногорск (Курская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.5664814,
+            52.6670934
+          ],
+          [
+            35.3511755,
+            52.3389459
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-15T17:01:48+00:00",
+        "last_updated": "2026-12-15T17:19:09+00:00",
+        "path_labels": [
+          "Комаричи (Брянская область)",
+          "Льговский (Курская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.788486,
+            52.416153
+          ],
+          [
+            35.075439,
+            52.12849
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
         "started_at": "2026-12-15T17:03:37+00:00",
         "last_updated": "2026-12-15T17:03:37+00:00",
         "path_labels": [
