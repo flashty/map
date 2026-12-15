@@ -2,10 +2,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Старобельский район \nТревога по БПЛА сохраняется \nЛНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-15T12:08:33+00:00",
-    "expires_at": "2026-12-15T13:08:33+00:00",
+    "text": "Ровеньки и далее в направлении Свердловск \nФиксации БПЛА\nЛНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-15T12:37:29+00:00",
+    "expires_at": "2026-12-15T13:37:29+00:00",
     "count": null,
     "count_approx": false
   },
@@ -56,6 +56,26 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-15T12:19:19+00:00",
     "expires_at": "2026-12-15T13:19:19+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Новониколаевка и близлежащие \nОпасность по БПЛА \nХерсонская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-15T12:38:02+00:00",
+    "expires_at": "2026-12-15T13:38:02+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "ростовск": {
+    "display_name": "Ростовская область",
+    "type": "drone",
+    "text": "Север\nРостовская область \nОпасность по БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-15T12:41:32+00:00",
+    "expires_at": "2026-12-15T13:41:32+00:00",
     "count": null,
     "count_approx": false
   }
