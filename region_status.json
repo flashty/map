@@ -12,20 +12,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Сватово и близлежащие \nОпасность по БПЛА \nЛНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T08:28:46+00:00",
-    "expires_at": "2026-12-15T09:28:46+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "drone",
-    "text": "Шахтёрск, Торез, Снежное и близлежащие \nТревога по БПЛА Хорнет \nДНР",
+    "text": "Юбилейное\nТревога по Бпла хорнет\nЛНР",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-15T07:38:43+00:00",
-    "expires_at": "2026-12-15T08:38:43+00:00",
+    "updated_at": "2026-12-15T08:34:54+00:00",
+    "expires_at": "2026-12-15T09:34:54+00:00",
     "count": null,
     "count_approx": false
   },
@@ -42,10 +32,10 @@
   "ростовск": {
     "display_name": "Ростовская область",
     "type": "drone",
-    "text": "Миллерово и близлежащие\nТревога по Бпла от ЛНР\nРостовская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-15T07:50:10+00:00",
-    "expires_at": "2026-12-15T08:50:10+00:00",
+    "text": "Шолоховский район\nРостовская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-15T08:41:18+00:00",
+    "expires_at": "2026-12-15T09:41:18+00:00",
     "count": null,
     "count_approx": false
   },
@@ -59,26 +49,6 @@
     "count": null,
     "count_approx": false
   },
-  "ровенск": {
-    "display_name": "Ровенской области",
-    "type": "missile",
-    "text": "ЛДНР\nКурская область и близлежащие\nАвиационная, ракетная, бомбовая опасность\nАвиация с Ровенской области",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T07:32:39+00:00",
-    "expires_at": "2026-12-15T08:32:39+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "белгородск": {
-    "display_name": "Белгородская область",
-    "type": "drone",
-    "text": "Белгородский МО\nБелгородская область \nопасность по БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T07:41:32+00:00",
-    "expires_at": "2026-12-15T08:41:32+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "краснодарск": {
     "display_name": "Краснодарский край",
     "type": "drone",
@@ -89,13 +59,23 @@
     "count": null,
     "count_approx": false
   },
-  "орловск": {
-    "display_name": "Орловская область",
+  "брянск": {
+    "display_name": "Брянская область",
     "type": "drone",
-    "text": "Орловская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "text": "Севский район \nБрянская область \nТрасса м3\nТревога по БПЛА Хорнет",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-15T08:37:28+00:00",
+    "expires_at": "2026-12-15T09:37:28+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "волгоградск": {
+    "display_name": "Волгоградская область",
+    "type": "drone",
+    "text": "Волгоградская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
     "channel": "radarrussiia",
-    "updated_at": "2026-12-15T08:23:01+00:00",
-    "expires_at": "2026-12-15T09:23:01+00:00",
+    "updated_at": "2026-12-15T08:42:26+00:00",
+    "expires_at": "2026-12-15T09:42:26+00:00",
     "count": null,
     "count_approx": false
   }
