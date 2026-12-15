@@ -1,31 +1,21 @@
 {
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "drone",
-    "text": "Харцызск \nГорловка \nМакеевка \nОпасность по БПЛА сохраняется \nДНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T09:55:57+00:00",
-    "expires_at": "2026-12-15T10:55:57+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Веселая Тарасовка - Луганск\nТревога по БПЛА\nЛНР",
+    "text": "Белая Гора - Лоскутовка\nТревога по БПЛА\nЛНР",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-15T09:47:35+00:00",
-    "expires_at": "2026-12-15T10:47:35+00:00",
+    "updated_at": "2026-12-15T11:00:25+00:00",
+    "expires_at": "2026-12-15T12:00:25+00:00",
     "count": null,
     "count_approx": false
   },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
-    "text": "Трубчевский район \nОпасность по БПЛА сохраняется \nБрянская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T10:18:46+00:00",
-    "expires_at": "2026-12-15T11:18:46+00:00",
+    "text": "Погарский район \nОпасность по БПЛА Дартс\nБрянская область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-15T10:59:48+00:00",
+    "expires_at": "2026-12-15T11:59:48+00:00",
     "count": null,
     "count_approx": false
   },
@@ -34,8 +24,8 @@
     "type": "drone",
     "text": "Ещё фиксации БПЛА в направлении \nТарханкут \nОленевка \nПринять меры безопасности \nРеспублика Крым",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-15T10:44:41+00:00",
-    "expires_at": "2026-12-15T11:44:41+00:00",
+    "updated_at": "2026-12-15T10:56:30+00:00",
+    "expires_at": "2026-12-15T11:56:30+00:00",
     "count": null,
     "count_approx": false
   },
@@ -46,6 +36,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-15T10:29:01+00:00",
     "expires_at": "2026-12-15T11:29:01+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "запорожск": {
+    "display_name": "Запорожская область",
+    "type": "missile",
+    "text": "ЛДНР \nЗапорожская область РФ \nАвиационная ракетно бомбовая опасность",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-15T11:00:22+00:00",
+    "expires_at": "2026-12-15T12:00:22+00:00",
     "count": null,
     "count_approx": false
   }
