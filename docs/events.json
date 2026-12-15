@@ -1,49 +1,5 @@
 [
   {
-    "id": "vrv_radar_115076",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T20:58:51+00:00",
-    "text": "Рязань \nРязанская область \nМеры безопасности",
-    "type": "alert",
-    "location_name": null,
-    "region": "Рязанская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274177",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T21:00:10+00:00",
-    "text": "Кирилловка Запорожская область РФ и далее в Азовское море фиксация группы БПЛА \n\nИ далее, возможно, на Керченский полуостров или Нижнегорский, Советский, Кировский район",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_163764",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T21:00:21+00:00",
-    "text": "Самарская область\nРОССИИ ВНИМАНИЕ НН\nие -ОБЪЯВЛЕН /^\"\nСзвя<< | «жёлтый УРОВЕНЬ» /\n^. г^ ОПАСНОСТИ ``\nРОССИИ | ПО ь п И А |\nр’ в РРР",
-    "type": "alert",
-    "location_name": null,
-    "region": "Самарская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274178",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T21:00:24+00:00",
-    "text": "Донецк Петровский, Кировский, Ленинский районы и близлежащие \nТревога по БПЛА \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_163765",
     "channel": "kupolrussia",
     "date": "2026-12-13T21:00:36+00:00",
@@ -21993,6 +21949,50 @@
     "channel": "LPRalarm",
     "date": "2026-12-15T06:43:56+00:00",
     "text": "Первомайск, Ирмино, Кировск, Стаханов и близлежащие\nТревога по Бпла \nВысокая активность \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164434",
+    "channel": "kupolrussia",
+    "date": "2026-12-15T06:50:06+00:00",
+    "text": "Первомайск\nИрмино и близлежащие \nОпасность по БПЛА сохраняется \nПринять меры безопасности \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164435",
+    "channel": "kupolrussia",
+    "date": "2026-12-15T06:52:40+00:00",
+    "text": "Казантип\nЗолотое и близлежащие \nЛенинский район \nОпасность по БПЛА \nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274749",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T06:54:47+00:00",
+    "text": "Ленинский район\nМыс Казантип \nРеспублика Крым\nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274750",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T06:55:40+00:00",
+    "text": "Первомайск, Кировск, Ирмино, Лисичанск\nВысокая активность БПЛА\nТревога сохраняется\nЛНР",
     "type": "drone",
     "location_name": null,
     "region": "Луганская область",
