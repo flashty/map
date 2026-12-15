@@ -1,49 +1,5 @@
 [
   {
-    "id": "LPRalarm_274309",
-    "channel": "LPRalarm",
-    "date": "2026-12-14T03:29:45+00:00",
-    "text": "Курская область\nОтбой опасности БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115194",
-    "channel": "vrv_radar",
-    "date": "2026-12-14T03:29:48+00:00",
-    "text": "Тамбовская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Тамбовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_98954",
-    "channel": "locatorru",
-    "date": "2026-12-14T03:29:56+00:00",
-    "text": "Краснодарский край - отбой ракетной опасности! \n\n📡Локатор России - @locatorru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_98955",
-    "channel": "locatorru",
-    "date": "2026-12-14T03:32:01+00:00",
-    "text": "Брянская область, Смоленская область, Калужская область, Московская область, Курская область, Орловская область, Тульская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "locatorru_98956",
     "channel": "locatorru",
     "date": "2026-12-14T03:32:17+00:00",
@@ -21996,6 +21952,50 @@
     "type": "drone",
     "location_name": null,
     "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_275017",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T21:01:49+00:00",
+    "text": "ЮБК от Севастополя внимание по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115323",
+    "channel": "vrv_radar",
+    "date": "2026-12-15T21:12:58+00:00",
+    "text": "Липецкая область\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Липецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115324_Орловский",
+    "channel": "vrv_radar",
+    "date": "2026-12-15T21:14:59+00:00",
+    "text": "Орловский район \nОрловская область \nРабота ПВО по БПЛА",
+    "type": "drone",
+    "location_name": "Орловский",
+    "region": "Орловская область",
+    "lat": 52.9856621,
+    "lon": 35.9383453
+  },
+  {
+    "id": "vrv_radar_115325",
+    "channel": "vrv_radar",
+    "date": "2026-12-15T21:15:24+00:00",
+    "text": "Орел \nОрловская область \nМеры безопасности",
+    "type": "alert",
+    "location_name": null,
+    "region": "Орловская область",
     "lat": null,
     "lon": null
   }

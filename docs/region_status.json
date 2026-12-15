@@ -19,16 +19,6 @@
     "count": null,
     "count_approx": false
   },
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "drone",
-    "text": "Донецк аэропорт и близлежащие \nОпасность по БПЛА на электротяге \nДНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-15T20:04:09+00:00",
-    "expires_at": "2026-12-15T21:04:09+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
@@ -49,23 +39,13 @@
     "count": null,
     "count_approx": false
   },
-  "херсонск": {
-    "display_name": "Херсонской области",
-    "type": "drone",
-    "text": "Виноградово и далее в тыл западные районы Херсонской области РФ \nТревога по БПЛА матке ФПВ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-15T20:13:39+00:00",
-    "expires_at": "2026-12-15T21:13:39+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "орловск": {
     "display_name": "Орловская область",
-    "type": "drone",
-    "text": "Орел и близлежащие\nТревога по БПЛА \nОрловская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-15T20:31:03+00:00",
-    "expires_at": "2026-12-15T21:31:03+00:00",
+    "type": "alert",
+    "text": "Орел \nОрловская область \nМеры безопасности",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-15T21:15:24+00:00",
+    "expires_at": "2026-12-15T22:15:24+00:00",
     "count": null,
     "count_approx": false
   },
@@ -90,12 +70,12 @@
     "count_approx": false
   },
   "липецк": {
-    "display_name": "Липецкую область",
+    "display_name": "Липецкая область",
     "type": "drone",
-    "text": "Курская область множественные фиксации БПЛА продолжаются все районы \n\nВ направлении Орловской и Воронежской области.\nВозможно на Липецкую область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-15T20:43:51+00:00",
-    "expires_at": "2026-12-15T21:43:51+00:00",
+    "text": "Липецкая область\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-15T21:12:58+00:00",
+    "expires_at": "2026-12-15T22:12:58+00:00",
     "count": null,
     "count_approx": false
   },
