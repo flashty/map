@@ -1,93 +1,5 @@
 [
   {
-    "id": "kupolrussia_163725",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T20:32:37+00:00",
-    "text": "Каменка и далее тыл\nТревога по БПЛА сохраняется\nВоронежская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Воронежская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115056_Балашовский",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T20:32:54+00:00",
-    "text": "Балашовский район\nСаратовская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Балашовский",
-    "region": "Саратовская область",
-    "lat": 51.4916866,
-    "lon": 43.1611071
-  },
-  {
-    "id": "kupolrussia_163726",
-    "channel": "kupolrussia",
-    "date": "2026-12-13T20:33:01+00:00",
-    "text": "Красная Поляна \nОпасность по БПЛА \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274157_Черноморский",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T20:33:11+00:00",
-    "text": "Красная Поляна, Глебовка с севера тревога по БПЛА \nЧерноморский район \n\nИ далее на Новоозерное, Мирный",
-    "type": "drone",
-    "location_name": "Черноморский",
-    "region": null,
-    "lat": 44.849996,
-    "lon": 38.4944065
-  },
-  {
-    "id": "LPRalarm_274157_Красная Поляна",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T20:33:11+00:00",
-    "text": "Красная Поляна, Глебовка с севера тревога по БПЛА \nЧерноморский район \n\nИ далее на Новоозерное, Мирный",
-    "type": "drone",
-    "location_name": "Красная Поляна",
-    "region": null,
-    "lat": 43.6779574,
-    "lon": 40.2069574
-  },
-  {
-    "id": "LPRalarm_274157_Новоозерное",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T20:33:11+00:00",
-    "text": "Красная Поляна, Глебовка с севера тревога по БПЛА \nЧерноморский район \n\nИ далее на Новоозерное, Мирный",
-    "type": "drone",
-    "location_name": "Новоозерное",
-    "region": null,
-    "lat": 53.4770285,
-    "lon": 85.613183
-  },
-  {
-    "id": "LPRalarm_274157_Мирный",
-    "channel": "LPRalarm",
-    "date": "2026-12-13T20:33:11+00:00",
-    "text": "Красная Поляна, Глебовка с севера тревога по БПЛА \nЧерноморский район \n\nИ далее на Новоозерное, Мирный",
-    "type": "drone",
-    "location_name": "Мирный",
-    "region": null,
-    "lat": 62.5410457,
-    "lon": 113.978516
-  },
-  {
-    "id": "vrv_radar_115057_Одинцово",
-    "channel": "vrv_radar",
-    "date": "2026-12-13T20:33:13+00:00",
-    "text": "ГО Одинцово\nМосковская область\nСбитие БПЛА",
-    "type": "all_clear",
-    "location_name": "Одинцово",
-    "region": "Московская область",
-    "lat": 55.678223,
-    "lon": 37.2668096
-  },
-  {
     "id": "kupolrussia_163727",
     "channel": "kupolrussia",
     "date": "2026-12-13T20:33:17+00:00",
@@ -21996,6 +21908,94 @@
     "type": "all_clear",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164405",
+    "channel": "kupolrussia",
+    "date": "2026-12-15T01:37:40+00:00",
+    "text": "Таганрог \nРостовская область \nОтбой ракетной опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115274",
+    "channel": "vrv_radar",
+    "date": "2026-12-15T01:37:44+00:00",
+    "text": "Ростовская область\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164406",
+    "channel": "kupolrussia",
+    "date": "2026-12-15T01:37:59+00:00",
+    "text": "Ростовская область \nОтбой ракетной опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115275",
+    "channel": "vrv_radar",
+    "date": "2026-12-15T01:38:41+00:00",
+    "text": "Ростовская область \nОтбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164407",
+    "channel": "kupolrussia",
+    "date": "2026-12-15T01:39:09+00:00",
+    "text": "Ростовская область \nОтбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274724",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T01:39:30+00:00",
+    "text": "Ростовская область\nЗапорожская область РФ\nДНР\nОтбой ракетной опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_274725",
+    "channel": "LPRalarm",
+    "date": "2026-12-15T01:44:30+00:00",
+    "text": "Причерноморье Краснодарского края, Крымский мост приготовиться к атаке БПЛА с моря.",
+    "type": "drone",
+    "location_name": null,
+    "region": "Краснодарского края",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164408",
+    "channel": "kupolrussia",
+    "date": "2026-12-15T01:45:38+00:00",
+    "text": "Керчь \nКерченский полуостров \nОпасность по БПЛА \nС моря \nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
     "lat": null,
     "lon": null
   }
