@@ -9,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "липецк": {
-    "display_name": "Липецкая область",
-    "type": "drone",
-    "text": "Горицы, Добровский район, Липецкая область - пролёт БПЛА в сторону Доброе.\n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-16T04:20:09+00:00",
-    "expires_at": "2026-12-16T05:20:09+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "краснодарск": {
     "display_name": "Краснодарский край",
     "type": "drone",
@@ -46,6 +36,36 @@
     "channel": "vrv_radar",
     "updated_at": "2026-12-16T03:50:07+00:00",
     "expires_at": "2026-12-16T04:50:07+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "доброе": {
+    "display_name": "Доброе область",
+    "type": "drone",
+    "text": "Доброе, Липецкая область - прошёл БПЛА в направлении примерно Чаплыгин. \n\nРязанская область - внимание по БПЛА от Доброе. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-16T04:39:51+00:00",
+    "expires_at": "2026-12-16T05:39:51+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "липецк": {
+    "display_name": "Липецкая область",
+    "type": "drone",
+    "text": "Липецк\nЛипецкая область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-16T04:45:05+00:00",
+    "expires_at": "2026-12-16T05:45:05+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "рязанск": {
+    "display_name": "Рязанская область",
+    "type": "drone",
+    "text": "Доброе, Липецкая область - прошёл БПЛА в направлении примерно Чаплыгин. \n\nРязанская область - внимание по БПЛА от Доброе. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-16T04:39:51+00:00",
+    "expires_at": "2026-12-16T05:39:51+00:00",
     "count": null,
     "count_approx": false
   }
