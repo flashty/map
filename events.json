@@ -1,60 +1,5 @@
 [
   {
-    "id": "kupolrussia_164170",
-    "channel": "kupolrussia",
-    "date": "2026-12-14T09:05:17+00:00",
-    "text": "Лисичанск и близлежащие \nОпасность по БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115238",
-    "channel": "vrv_radar",
-    "date": "2026-12-14T09:05:30+00:00",
-    "text": "Свердловская область\nОтбой опасности по БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Свердловская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_164171",
-    "channel": "kupolrussia",
-    "date": "2026-12-14T09:05:43+00:00",
-    "text": "Виноградово и далее на юг \nХерсонская область РФ \nопасность по БПЛА Хорнет",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274453",
-    "channel": "LPRalarm",
-    "date": "2026-12-14T09:07:04+00:00",
-    "text": "Свердловск и близлежащие \nОпасность по БПЛА Хорнет \n ЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_164172",
-    "channel": "kupolrussia",
-    "date": "2026-12-14T09:12:07+00:00",
-    "text": "Север Бердянска\nрн Андреевка и далее на юго-восток \nОпасность по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_274454",
     "channel": "LPRalarm",
     "date": "2026-12-14T09:12:39+00:00",
@@ -21996,6 +21941,61 @@
     "type": "drone",
     "location_name": null,
     "region": "Липецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164810_Алексин",
+    "channel": "kupolrussia",
+    "date": "2026-12-16T02:38:08+00:00",
+    "text": "Алексин\nТульская область\nРежим повышенного внимания сохраняем\n4 ( ОТБОЙ (7)\n‚27° № | ОПАСНОСТИ ПО БПЛА\n’ 4 7 @’ Я’ б’ Я’ Я’ Я’ Я’.",
+    "type": "all_clear",
+    "location_name": "Алексин",
+    "region": "Тульская область",
+    "lat": 54.5028103,
+    "lon": 37.0667213
+  },
+  {
+    "id": "locatorru_99133",
+    "channel": "locatorru",
+    "date": "2026-12-16T02:38:23+00:00",
+    "text": "Оренбургская область, Республика Башкортостан - отбой ракетной опасности! \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Оренбургская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115434",
+    "channel": "vrv_radar",
+    "date": "2026-12-16T02:40:19+00:00",
+    "text": "Республика Башкортостан\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Башкортостан",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115435",
+    "channel": "vrv_radar",
+    "date": "2026-12-16T02:42:15+00:00",
+    "text": "Оренбургская область\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Оренбургская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164811",
+    "channel": "kupolrussia",
+    "date": "2026-12-16T02:42:58+00:00",
+    "text": "Оренбургская область \nРеспублика Башкортостан\n4 ( ОТБОЙ (7)\n‚27° № | ОПАСНОСТИ ПО БПЛА\n’ 4 7 @’ Я’ б’ Я’ Я’ Я’ Я’.",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Оренбургская область",
     "lat": null,
     "lon": null
   }
