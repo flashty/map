@@ -1,31 +1,51 @@
 {
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "ГРЭС, Гвардейское, аэропорт Симферополь и близлежащие с запада тревога по БПЛА\nРеспублика Крым",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-16T02:08:44+00:00",
-    "expires_at": "2026-12-16T03:08:44+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
-    "text": "Осипенко, Бердянск и близлежащие с севера \nОпасность по БПЛА\nЗапорожская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-16T02:11:42+00:00",
-    "expires_at": "2026-12-16T03:11:42+00:00",
+    "text": "Токмак и близлежащие\nТревога по БПЛА \nЗапорожская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-16T03:11:05+00:00",
+    "expires_at": "2026-12-16T04:11:05+00:00",
     "count": null,
     "count_approx": false
   },
   "липецк": {
     "display_name": "Липецкая область",
     "type": "drone",
-    "text": "Задонск, Липецк, Липецкая область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-16T03:00:20+00:00",
-    "expires_at": "2026-12-16T04:00:20+00:00",
+    "text": "Грязинский район\nЛипецкая область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-16T03:13:55+00:00",
+    "expires_at": "2026-12-16T04:13:55+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "воронежск": {
+    "display_name": "Воронежская область",
+    "type": "drone",
+    "text": "Рамонский район\nВоронежская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-16T03:10:59+00:00",
+    "expires_at": "2026-12-16T04:10:59+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "орловск": {
+    "display_name": "Орловская область",
+    "type": "drone",
+    "text": "Ливенский район\nОрловская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-16T03:12:35+00:00",
+    "expires_at": "2026-12-16T04:12:35+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "ростовск": {
+    "display_name": "Ростовская область",
+    "type": "missile",
+    "text": "Ростовская область\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-16T03:16:02+00:00",
+    "expires_at": "2026-12-16T04:16:02+00:00",
     "count": null,
     "count_approx": false
   }

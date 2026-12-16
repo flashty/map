@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-16T03:00:20+00:00",
+        "last_updated": "2026-12-16T03:13:55+00:00",
+        "path_labels": [
+          "Липецк (Липецкая область)",
+          "Грязинский (Липецкая область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.5963775,
+            52.6051488
+          ],
+          [
+            39.9816059,
+            52.5095965
+          ]
+        ]
+      }
+    }
+  ]
 }
