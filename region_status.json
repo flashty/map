@@ -42,10 +42,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "От Старобельск в направлении Новопсков БПЛА Хорнет\nЛНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-16T12:02:58+00:00",
-    "expires_at": "2026-12-16T13:02:58+00:00",
+    "text": "Старобельск и близлежащие \nЛНР \nопасность по БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-16T12:23:58+00:00",
+    "expires_at": "2026-12-16T13:23:58+00:00",
     "count": null,
     "count_approx": false
   },
@@ -86,6 +86,16 @@
     "channel": "locatorru",
     "updated_at": "2026-12-16T12:12:00+00:00",
     "expires_at": "2026-12-16T13:12:00+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "крым": {
+    "display_name": "Республика Крым",
+    "type": "drone",
+    "text": "Тарханкут \nОленевка и близлежащие \nОпасность по БПЛА \nРеспублика Крым",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-16T12:27:37+00:00",
+    "expires_at": "2026-12-16T13:27:37+00:00",
     "count": null,
     "count_approx": false
   }
