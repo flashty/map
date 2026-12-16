@@ -1,14 +1,4 @@
 {
-  "курск": {
-    "display_name": "Курская область",
-    "type": "drone",
-    "text": "Хомутовка\nи близлежащие\nТревога по БПЛА\nКурская область\nГруппа на восток, северо-восток",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-16T01:21:47+00:00",
-    "expires_at": "2026-12-16T02:21:47+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
@@ -36,6 +26,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-16T02:11:42+00:00",
     "expires_at": "2026-12-16T03:11:42+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "липецк": {
+    "display_name": "Липецкая область",
+    "type": "drone",
+    "text": "Липецкая область\nТревога сохраняется\nм ОБЪЯВЛЕН [а\n\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’ ОПАСНОСТИ\n_@ ПО БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-16T02:29:42+00:00",
+    "expires_at": "2026-12-16T03:29:42+00:00",
     "count": null,
     "count_approx": false
   }
