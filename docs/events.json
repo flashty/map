@@ -1,60 +1,5 @@
 [
   {
-    "id": "kupolrussia_164167",
-    "channel": "kupolrussia",
-    "date": "2026-12-14T09:00:39+00:00",
-    "text": "Севастополь \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274451",
-    "channel": "LPRalarm",
-    "date": "2026-12-14T09:01:00+00:00",
-    "text": "Севастополь\nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_164168",
-    "channel": "kupolrussia",
-    "date": "2026-12-14T09:01:27+00:00",
-    "text": "Бахчисарай\nАроматное\nГлубокий Яр и близлежащие \nОпасность по БПЛА \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_164169_Кача",
-    "channel": "kupolrussia",
-    "date": "2026-12-14T09:01:59+00:00",
-    "text": "Кача, Бельбек, Севастополь \nТревога по БПЛА с севера, северо-запада",
-    "type": "drone",
-    "location_name": "Кача",
-    "region": null,
-    "lat": 56.1972669,
-    "lon": 92.5363666
-  },
-  {
-    "id": "LPRalarm_274452",
-    "channel": "LPRalarm",
-    "date": "2026-12-14T09:02:07+00:00",
-    "text": "Бахчисарайский район \nОпасность по БПЛА \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "locatorru_98970",
     "channel": "locatorru",
     "date": "2026-12-14T09:04:58+00:00",
@@ -21998,5 +21943,60 @@
     "region": null,
     "lat": 54.3750277,
     "lon": 38.5167643
+  },
+  {
+    "id": "radarrussiia_104492",
+    "channel": "radarrussiia",
+    "date": "2026-12-16T02:08:07+00:00",
+    "text": "Отбой ракетной опасности по всем ранее объявленным регионам\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_275078",
+    "channel": "LPRalarm",
+    "date": "2026-12-16T02:08:44+00:00",
+    "text": "ГРЭС, Гвардейское, аэропорт Симферополь и близлежащие с запада тревога по БПЛА\nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_99131",
+    "channel": "locatorru",
+    "date": "2026-12-16T02:10:39+00:00",
+    "text": "Пермский край - ракетная опасность сохраняется! \n\n📡Локатор России - @locatorru",
+    "type": "missile",
+    "location_name": null,
+    "region": "Пермский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_275079",
+    "channel": "LPRalarm",
+    "date": "2026-12-16T02:11:42+00:00",
+    "text": "Осипенко, Бердянск и близлежащие с севера \nОпасность по БПЛА\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_99132",
+    "channel": "locatorru",
+    "date": "2026-12-16T02:15:38+00:00",
+    "text": "Республика Татарстан - отбой ракетной опасности! \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Татарстан",
+    "lat": null,
+    "lon": null
   }
 ]
