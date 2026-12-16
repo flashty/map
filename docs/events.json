@@ -1,71 +1,5 @@
 [
   {
-    "id": "LPRalarm_274441",
-    "channel": "LPRalarm",
-    "date": "2026-12-14T08:48:11+00:00",
-    "text": "Лантратовка- Троицкое ЛНР \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115236",
-    "channel": "vrv_radar",
-    "date": "2026-12-14T08:50:12+00:00",
-    "text": "Кировская область\nОтбой опасности по БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Кировская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "radar_plus_bpla_16699",
-    "channel": "radar_plus_bpla",
-    "date": "2026-12-14T08:50:30+00:00",
-    "text": "Отбой опасности БПЛА по всем ранее объявленным регионам.\n\nОпасность сохраняется в Свердловской и Тюменской областях.\n\nНаш ТГ | Канал в MAX",
-    "type": "all_clear",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274442",
-    "channel": "LPRalarm",
-    "date": "2026-12-14T08:51:32+00:00",
-    "text": "Переездное ДНР - Устиновка - Боброво \nА/ дорога закрыта \nТревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_164159",
-    "channel": "kupolrussia",
-    "date": "2026-12-14T08:53:49+00:00",
-    "text": "Николаевка \nИ далее в направлении Новофедоровка \nТревога по БПЛА \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274443",
-    "channel": "LPRalarm",
-    "date": "2026-12-14T08:54:09+00:00",
-    "text": "От Золотое в направлении Ирмино \nТревога по  БПЛА\nДорога закрыта\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_164160",
     "channel": "kupolrussia",
     "date": "2026-12-14T08:54:35+00:00",
@@ -21996,6 +21930,72 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Ульяновская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115427",
+    "channel": "vrv_radar",
+    "date": "2026-12-16T01:17:43+00:00",
+    "text": "Ивановская область\nВладимирская область\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ивановская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_99129",
+    "channel": "locatorru",
+    "date": "2026-12-16T01:20:56+00:00",
+    "text": "Владимирская область - отбой ракетной опасности! \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Владимирская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164803",
+    "channel": "kupolrussia",
+    "date": "2026-12-16T01:21:47+00:00",
+    "text": "Хомутовка\nи близлежащие\nТревога по БПЛА\nКурская область\nГруппа на восток, северо-восток",
+    "type": "drone",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164804",
+    "channel": "kupolrussia",
+    "date": "2026-12-16T01:22:23+00:00",
+    "text": "Республика Татарстан \nРеспублика Чувашия\n№ ГОТБОЙ Ф\n| <, РАКЕТНОЙ ОПАСНОСТИ\n| — р’",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Татарстан",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115428",
+    "channel": "vrv_radar",
+    "date": "2026-12-16T01:27:17+00:00",
+    "text": "Республика Татарстан\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Татарстан",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115429",
+    "channel": "vrv_radar",
+    "date": "2026-12-16T01:30:33+00:00",
+    "text": "Республика Чувашия\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Чувашия",
     "lat": null,
     "lon": null
   }
