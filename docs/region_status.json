@@ -2,40 +2,30 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Старобельск\nТревога по Бпла хорнет от Мостков\nЛНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-16T10:09:04+00:00",
-    "expires_at": "2026-12-16T11:09:04+00:00",
+    "text": "Старобельск и близлежащие\nОсобое внимание трассы \nОпасность по БПЛА Хорнет \nЛНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-16T10:29:50+00:00",
+    "expires_at": "2026-12-16T11:29:50+00:00",
     "count": null,
     "count_approx": false
   },
   "донецк": {
     "display_name": "Донецкая область",
     "type": "missile",
-    "text": "Очеретино ДНР ракетная опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-16T09:54:09+00:00",
-    "expires_at": "2026-12-16T10:54:09+00:00",
+    "text": "Гродовка\nСелидово \nРакетная опасность \nДНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-16T10:20:06+00:00",
+    "expires_at": "2026-12-16T11:20:06+00:00",
     "count": null,
     "count_approx": false
   },
   "херсонск": {
     "display_name": "Херсонская область",
     "type": "drone",
-    "text": "Опасность по БПЛА\nХерсонская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-16T10:07:50+00:00",
-    "expires_at": "2026-12-16T11:07:50+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "волгоградск": {
-    "display_name": "Волгоградская область",
-    "type": "alert",
-    "text": "Волгоградская область\nСаратовская область \n\nОпасность МВШ\n\nНаш ТГ | Канал в MAX",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2026-12-16T09:16:25+00:00",
-    "expires_at": "2026-12-16T10:16:25+00:00",
+    "text": "Виноградово и далее на юг \nФиксация реактивного БПЛА \nХерсонская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-16T10:31:16+00:00",
+    "expires_at": "2026-12-16T11:31:16+00:00",
     "count": null,
     "count_approx": false
   },
@@ -82,10 +72,10 @@
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
-    "text": "Север\nРеспублика Крым\nОпасность по БПЛА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-16T10:05:21+00:00",
-    "expires_at": "2026-12-16T11:05:21+00:00",
+    "text": "Север\nРеспублика Крым \nОпасность по реактивным БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-16T10:26:02+00:00",
+    "expires_at": "2026-12-16T11:26:02+00:00",
     "count": null,
     "count_approx": false
   }
