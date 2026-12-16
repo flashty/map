@@ -1,49 +1,5 @@
 [
   {
-    "id": "kupolrussia_164441",
-    "channel": "kupolrussia",
-    "date": "2026-12-15T07:32:39+00:00",
-    "text": "ЛДНР\nКурская область и близлежащие\nАвиационная, ракетная, бомбовая опасность\nАвиация с Ровенской области",
-    "type": "missile",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274763",
-    "channel": "LPRalarm",
-    "date": "2026-12-15T07:33:14+00:00",
-    "text": "Курская область и близлежащие\nАвиационная, ракетная, бомбовая опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274764",
-    "channel": "LPRalarm",
-    "date": "2026-12-15T07:34:03+00:00",
-    "text": "ЛДНР\nЗапорожская область РФ\nАвиационно ракетно бомбовая опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_164442",
-    "channel": "kupolrussia",
-    "date": "2026-12-15T07:34:59+00:00",
-    "text": "Антрацит \nКрасный Луч и близлежащие \nВнимание по на электротяге \nЛНР",
-    "type": "unknown",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_164443",
     "channel": "kupolrussia",
     "date": "2026-12-15T07:36:35+00:00",
@@ -21996,6 +21952,50 @@
     "type": "drone",
     "location_name": null,
     "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_275429_Южные",
+    "channel": "LPRalarm",
+    "date": "2026-12-16T17:29:08+00:00",
+    "text": "Южные районы Ростовская область опасность по БПЛА",
+    "type": "drone",
+    "location_name": "Южные",
+    "region": "Ростовская область",
+    "lat": 47.0980537,
+    "lon": 39.3999559
+  },
+  {
+    "id": "kupolrussia_165077",
+    "channel": "kupolrussia",
+    "date": "2026-12-16T17:29:30+00:00",
+    "text": "Южная часть Ростовская область \nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_275431",
+    "channel": "LPRalarm",
+    "date": "2026-12-16T17:29:41+00:00",
+    "text": "Южный ДКАД, Донецк, Макеевка и близлежащие \nОпасность по БПЛА \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_275432",
+    "channel": "LPRalarm",
+    "date": "2026-12-16T17:30:06+00:00",
+    "text": "Горловка и близлежащие\nОпасность по БПЛА и возможным ФПВ \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
     "lat": null,
     "lon": null
   }
