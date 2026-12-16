@@ -2,10 +2,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Старобельск и близлежащие\nОсобое внимание трассы \nОпасность по БПЛА Хорнет \nЛНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-16T10:29:50+00:00",
-    "expires_at": "2026-12-16T11:29:50+00:00",
+    "text": "Кременской МО\nВсе а/дороги\nВысокая активность бпла\nОпасность сохраняется\nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-16T10:32:36+00:00",
+    "expires_at": "2026-12-16T11:32:36+00:00",
     "count": null,
     "count_approx": false
   },
@@ -22,50 +22,20 @@
   "херсонск": {
     "display_name": "Херсонская область",
     "type": "drone",
-    "text": "Виноградово и далее на юг \nФиксация реактивного БПЛА \nХерсонская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-16T10:31:16+00:00",
-    "expires_at": "2026-12-16T11:31:16+00:00",
+    "text": "Скадовск с севера опасность по БПЛА Хорнет. И близлежащие населенные пункты \n\nХерсонская область РФ",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-16T10:39:14+00:00",
+    "expires_at": "2026-12-16T11:39:14+00:00",
     "count": null,
     "count_approx": false
   },
   "брянск": {
     "display_name": "Брянская область",
-    "type": "alert",
-    "text": "Белая Берёзка \nМеры безопасности \nБрянская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-16T09:39:16+00:00",
-    "expires_at": "2026-12-16T10:39:16+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "запорожск": {
-    "display_name": "Запорожская область",
     "type": "drone",
-    "text": "Район Кирилловка, Владимировка Запорожская область РФ \nОпасность по БПЛА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-16T09:34:18+00:00",
-    "expires_at": "2026-12-16T10:34:18+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "орловск": {
-    "display_name": "Орловская область",
-    "type": "drone",
-    "text": "Орловская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "channel": "radarrussiia",
-    "updated_at": "2026-12-16T09:43:20+00:00",
-    "expires_at": "2026-12-16T10:43:20+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "саратовск": {
-    "display_name": "Саратовская область",
-    "type": "drone",
-    "text": "Саратовская область \nОпасность по БПЛА и МРШ",
+    "text": "Белая Берёзка и близлежащие \nОпасность по БПЛА со сбросами \nБрянская область",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-16T09:40:25+00:00",
-    "expires_at": "2026-12-16T10:40:25+00:00",
+    "updated_at": "2026-12-16T10:45:28+00:00",
+    "expires_at": "2026-12-16T11:45:28+00:00",
     "count": null,
     "count_approx": false
   },
@@ -76,6 +46,26 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-16T10:26:02+00:00",
     "expires_at": "2026-12-16T11:26:02+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Валуйский округ Белгородская область опасность по БПЛА",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-16T10:38:12+00:00",
+    "expires_at": "2026-12-16T11:38:12+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "пензенск": {
+    "display_name": "Пензенская область",
+    "type": "alert",
+    "text": "Пензенская область\nОпасность по МВШ\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-16T10:42:01+00:00",
+    "expires_at": "2026-12-16T11:42:01+00:00",
     "count": null,
     "count_approx": false
   }

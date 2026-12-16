@@ -1,115 +1,5 @@
 [
   {
-    "id": "kupolrussia_164315",
-    "channel": "kupolrussia",
-    "date": "2026-12-14T17:38:24+00:00",
-    "text": "Республика Крым \nСевастополь \nАвиационная ракетно-бомбовая опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274640_Запад",
-    "channel": "LPRalarm",
-    "date": "2026-12-14T17:38:36+00:00",
-    "text": "Запад, северо-запад Крыма, Севастополь, центральные районы Крыма \n\nТревога по ПКР Нептун",
-    "type": "alert",
-    "location_name": "Запад",
-    "region": null,
-    "lat": 57.8723,
-    "lon": 41.669
-  },
-  {
-    "id": "LPRalarm_274640_Крыма",
-    "channel": "LPRalarm",
-    "date": "2026-12-14T17:38:36+00:00",
-    "text": "Запад, северо-запад Крыма, Севастополь, центральные районы Крыма \n\nТревога по ПКР Нептун",
-    "type": "alert",
-    "location_name": "Крыма",
-    "region": null,
-    "lat": 54.9683122,
-    "lon": 48.3030779
-  },
-  {
-    "id": "LPRalarm_274640_Севастополь",
-    "channel": "LPRalarm",
-    "date": "2026-12-14T17:38:36+00:00",
-    "text": "Запад, северо-запад Крыма, Севастополь, центральные районы Крыма \n\nТревога по ПКР Нептун",
-    "type": "alert",
-    "location_name": "Севастополь",
-    "region": null,
-    "lat": 53.456383,
-    "lon": 35.186371
-  },
-  {
-    "id": "LPRalarm_274640_Нептун",
-    "channel": "LPRalarm",
-    "date": "2026-12-14T17:38:36+00:00",
-    "text": "Запад, северо-запад Крыма, Севастополь, центральные районы Крыма \n\nТревога по ПКР Нептун",
-    "type": "alert",
-    "location_name": "Нептун",
-    "region": null,
-    "lat": 55.6624579,
-    "lon": 49.7626631
-  },
-  {
-    "id": "kupolrussia_164316",
-    "channel": "kupolrussia",
-    "date": "2026-12-14T17:38:41+00:00",
-    "text": "Курская область и близлежащие \nАвиационная ракетная бомбовая опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274641",
-    "channel": "LPRalarm",
-    "date": "2026-12-14T17:42:37+00:00",
-    "text": "Краснодарский край внимание к возможному объявлению ракетной опасности по ПКР Нептун от Республики Крым",
-    "type": "missile",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274642",
-    "channel": "LPRalarm",
-    "date": "2026-12-14T17:47:57+00:00",
-    "text": "Отбой ракетной опасности Крым и Севастополь \n\n\nОтбой внимания Краснодарский край",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_164317",
-    "channel": "kupolrussia",
-    "date": "2026-12-14T17:48:02+00:00",
-    "text": "Республика Крым, Севастополь \nОтбой авиационной ракетной опасности",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274643",
-    "channel": "LPRalarm",
-    "date": "2026-12-14T17:49:32+00:00",
-    "text": "Северные районы ЛНР и далее в направлении Чертковский, Миллеровский район опасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_274644_Анапский",
     "channel": "LPRalarm",
     "date": "2026-12-14T18:00:19+00:00",
@@ -21996,6 +21886,116 @@
     "type": "drone",
     "location_name": null,
     "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_275278_Красноперекопский",
+    "channel": "LPRalarm",
+    "date": "2026-12-16T10:32:31+00:00",
+    "text": "Северо-запад Крыма, Красноперекопский район опасность по реактивным БПЛА с моря",
+    "type": "drone",
+    "location_name": "Красноперекопский",
+    "region": null,
+    "lat": 57.5794386,
+    "lon": 39.8183464
+  },
+  {
+    "id": "LPRalarm_275279",
+    "channel": "LPRalarm",
+    "date": "2026-12-16T10:32:36+00:00",
+    "text": "Кременской МО\nВсе а/дороги\nВысокая активность бпла\nОпасность сохраняется\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_275280",
+    "channel": "LPRalarm",
+    "date": "2026-12-16T10:34:33+00:00",
+    "text": "Керченский полуостров, Керченский пролив \n\nОпасность по БПЛА с Азовского моря",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164934",
+    "channel": "kupolrussia",
+    "date": "2026-12-16T10:37:36+00:00",
+    "text": "Валуйский МО \nОпасность по БПЛА \nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_275281",
+    "channel": "LPRalarm",
+    "date": "2026-12-16T10:38:12+00:00",
+    "text": "Валуйский округ Белгородская область опасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_275282",
+    "channel": "LPRalarm",
+    "date": "2026-12-16T10:39:14+00:00",
+    "text": "Скадовск с севера опасность по БПЛА Хорнет. И близлежащие населенные пункты \n\nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115483",
+    "channel": "vrv_radar",
+    "date": "2026-12-16T10:41:55+00:00",
+    "text": "Ростовская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115484",
+    "channel": "vrv_radar",
+    "date": "2026-12-16T10:42:01+00:00",
+    "text": "Пензенская область\nОпасность по МВШ\n\nКарта опасностей - radar-vrv.ru",
+    "type": "alert",
+    "location_name": null,
+    "region": "Пензенская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164935",
+    "channel": "kupolrussia",
+    "date": "2026-12-16T10:42:39+00:00",
+    "text": "Пензенская область",
+    "type": "unknown",
+    "location_name": null,
+    "region": "Пензенская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_164936",
+    "channel": "kupolrussia",
+    "date": "2026-12-16T10:45:28+00:00",
+    "text": "Белая Берёзка и близлежащие \nОпасность по БПЛА со сбросами \nБрянская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
     "lat": null,
     "lon": null
   }
