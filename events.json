@@ -1,104 +1,5 @@
 [
   {
-    "id": "LPRalarm_274759",
-    "channel": "LPRalarm",
-    "date": "2026-12-15T07:27:49+00:00",
-    "text": "Трасса Дебальцево - Антрацит\nОпасность по БПЛА и далее возможно в направлении Новошахтинск Ростовской области",
-    "type": "drone",
-    "location_name": null,
-    "region": "Ростовской области",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_164439",
-    "channel": "kupolrussia",
-    "date": "2026-12-15T07:28:25+00:00",
-    "text": "Севернее Алчевск ЛНР БПЛА на восток\nПринять меры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274760",
-    "channel": "LPRalarm",
-    "date": "2026-12-15T07:29:04+00:00",
-    "text": "Старобельск и близлежащие\nТревога по БПЛА\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274761_Снежное",
-    "channel": "LPRalarm",
-    "date": "2026-12-15T07:29:45+00:00",
-    "text": "Снежное, Торез, Зугрэс, Красный Луч, Миусинск Антрацит, Ровеньки, Свердловск\nОпасность по БПЛА\nЛДНР",
-    "type": "drone",
-    "location_name": "Снежное",
-    "region": null,
-    "lat": 56.5036175,
-    "lon": 57.1800699
-  },
-  {
-    "id": "LPRalarm_274761_Торез",
-    "channel": "LPRalarm",
-    "date": "2026-12-15T07:29:45+00:00",
-    "text": "Снежное, Торез, Зугрэс, Красный Луч, Миусинск Антрацит, Ровеньки, Свердловск\nОпасность по БПЛА\nЛДНР",
-    "type": "drone",
-    "location_name": "Торез",
-    "region": null,
-    "lat": 57.2063111,
-    "lon": 47.6318375
-  },
-  {
-    "id": "LPRalarm_274761_Красный Луч",
-    "channel": "LPRalarm",
-    "date": "2026-12-15T07:29:45+00:00",
-    "text": "Снежное, Торез, Зугрэс, Красный Луч, Миусинск Антрацит, Ровеньки, Свердловск\nОпасность по БПЛА\nЛДНР",
-    "type": "drone",
-    "location_name": "Красный Луч",
-    "region": null,
-    "lat": 57.0678755,
-    "lon": 30.0873156
-  },
-  {
-    "id": "LPRalarm_274761_Ровеньки",
-    "channel": "LPRalarm",
-    "date": "2026-12-15T07:29:45+00:00",
-    "text": "Снежное, Торез, Зугрэс, Красный Луч, Миусинск Антрацит, Ровеньки, Свердловск\nОпасность по БПЛА\nЛДНР",
-    "type": "drone",
-    "location_name": "Ровеньки",
-    "region": null,
-    "lat": 49.91473,
-    "lon": 38.892006
-  },
-  {
-    "id": "kupolrussia_164440",
-    "channel": "kupolrussia",
-    "date": "2026-12-15T07:31:42+00:00",
-    "text": "Трасса Новороссия \nВнимание по БПЛА \nЕдиничные фиксации",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_274762",
-    "channel": "LPRalarm",
-    "date": "2026-12-15T07:32:14+00:00",
-    "text": "Красный Луч, Миусинск, Антрацит, Свердловск\nТревога по Бпла\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_164441",
     "channel": "kupolrussia",
     "date": "2026-12-15T07:32:39+00:00",
@@ -21996,6 +21897,105 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Липецкой областей",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115493_Куйбышевский",
+    "channel": "vrv_radar",
+    "date": "2026-12-16T17:19:08+00:00",
+    "text": "Куйбышевский район \nКалужская область \nФиксации БПЛА",
+    "type": "drone",
+    "location_name": "Куйбышевский",
+    "region": "Калужская область",
+    "lat": 54.0967366,
+    "lon": 33.791086
+  },
+  {
+    "id": "LPRalarm_275425",
+    "channel": "LPRalarm",
+    "date": "2026-12-16T17:20:12+00:00",
+    "text": "Скадовск и близлежащие \nСкадовский район.\nТревога по БПЛА.\nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_275426",
+    "channel": "LPRalarm",
+    "date": "2026-12-16T17:20:15+00:00",
+    "text": "Скадовск\nСкадовский район\nТревога по Бпла\nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_165074",
+    "channel": "kupolrussia",
+    "date": "2026-12-16T17:20:52+00:00",
+    "text": "Донецк и близлежащие \nТревога по БПЛА сохраняется \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_165075",
+    "channel": "kupolrussia",
+    "date": "2026-12-16T17:21:24+00:00",
+    "text": "Борисовка \nИ близлежащие \nОпасность по БПЛА + ФПВ \nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_275427_Борисовский",
+    "channel": "LPRalarm",
+    "date": "2026-12-16T17:22:03+00:00",
+    "text": "Борисовский район Белгородская область повторно опасность по БПЛА и ФПВ",
+    "type": "drone",
+    "location_name": "Борисовский",
+    "region": "Белгородская область",
+    "lat": 50.5951942,
+    "lon": 36.011682
+  },
+  {
+    "id": "kupolrussia_165076",
+    "channel": "kupolrussia",
+    "date": "2026-12-16T17:23:30+00:00",
+    "text": "Республика Крым \nОтбой опасности БПЛА \nРежим повышенного внимания сохраняется",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_275428",
+    "channel": "LPRalarm",
+    "date": "2026-12-16T17:24:00+00:00",
+    "text": "Керченский полуостров, Таманский полуостров отбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_99189",
+    "channel": "locatorru",
+    "date": "2026-12-16T17:28:39+00:00",
+    "text": "Ростовская область - опасность по БПЛА в южных районах. \n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Ростовская область",
     "lat": null,
     "lon": null
   }
