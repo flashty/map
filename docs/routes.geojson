@@ -170,6 +170,31 @@
       "type": "Feature",
       "properties": {
         "type": "drone",
+        "started_at": "2026-12-17T21:28:41+00:00",
+        "last_updated": "2026-12-17T22:40:38+00:00",
+        "path_labels": [
+          "Неклиновский (Ростовская область)",
+          "Азов"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            38.7288396,
+            47.3415164
+          ],
+          [
+            39.4259657,
+            47.1139219
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
         "started_at": "2026-12-17T21:51:43+00:00",
         "last_updated": "2026-12-17T22:06:41+00:00",
         "path_labels": [
