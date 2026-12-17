@@ -1,71 +1,5 @@
 [
   {
-    "id": "vrv_radar_115463",
-    "channel": "vrv_radar",
-    "date": "2026-12-16T04:44:02+00:00",
-    "text": "Липецкая область\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Липецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275096",
-    "channel": "LPRalarm",
-    "date": "2026-12-16T04:44:10+00:00",
-    "text": "Курская область\nОтбой опасности БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115464_Липецк",
-    "channel": "vrv_radar",
-    "date": "2026-12-16T04:45:05+00:00",
-    "text": "Липецк\nЛипецкая область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Липецк",
-    "region": "Липецкая область",
-    "lat": 52.6051488,
-    "lon": 39.5963775
-  },
-  {
-    "id": "locatorru_99157_Елец",
-    "channel": "locatorru",
-    "date": "2026-12-16T04:45:42+00:00",
-    "text": "Елец, Липецк и близлежащие, Липецкая область - опасность по БПЛА сохраняется. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Елец",
-    "region": "Липецкая область",
-    "lat": 52.6219865,
-    "lon": 38.5003298
-  },
-  {
-    "id": "kupolrussia_164826",
-    "channel": "kupolrussia",
-    "date": "2026-12-16T04:50:48+00:00",
-    "text": "Задонск и близлежащие \nОпасность по БПЛА \nЛипецкая область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Липецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_164827",
-    "channel": "kupolrussia",
-    "date": "2026-12-16T04:52:13+00:00",
-    "text": "Старобельск и близлежащие \nТревога по БПЛА Хорнет\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_275097",
     "channel": "LPRalarm",
     "date": "2026-12-16T04:53:07+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_99313",
+    "channel": "locatorru",
+    "date": "2026-12-17T03:28:26+00:00",
+    "text": "Ростовская область, Волгоградская область, Воронежская область, Пензенская область, Саратовская область, Ульяновская область, Калужская область, Орловская область, Курская область, Владимирская область, Тульская область, Республика Адыгея, Республика Мордовия, Московская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_165501_Темрюкский",
+    "channel": "kupolrussia",
+    "date": "2026-12-17T03:28:27+00:00",
+    "text": "Виноградный \nСенной \nИ близлежащие \nТемрюкский район \nТревога по БПЛА \nКраснодарский край",
+    "type": "drone",
+    "location_name": "Темрюкский",
+    "region": "Краснодарский край",
+    "lat": 45.4964119,
+    "lon": 37.3098799
+  },
+  {
+    "id": "vrv_radar_115710",
+    "channel": "vrv_radar",
+    "date": "2026-12-17T03:29:32+00:00",
+    "text": "Краснодарский край\nРеспублика Адыгея\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_165502",
+    "channel": "kupolrussia",
+    "date": "2026-12-17T03:29:57+00:00",
+    "text": "Ульяновская область \nРеспублика Мордовия \nНижегородская область\n'453>@ ( ОТБОЙ (<)\n‚7 № / опасности ПО БПЛА\n’ д ’ т т бб ’хХ",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ульяновская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_165503",
+    "channel": "kupolrussia",
+    "date": "2026-12-17T03:30:37+00:00",
+    "text": "Курортное \nИ близлежащие \nТревога по БПЛА сохраняется \nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_275701",
+    "channel": "LPRalarm",
+    "date": "2026-12-17T03:30:46+00:00",
+    "text": "Багерово, Курортное и близлежащие\nТревога по БПЛА\nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
     "lat": null,
     "lon": null
   }
