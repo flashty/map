@@ -1,14 +1,4 @@
 {
-  "запорожск": {
-    "display_name": "Запорожская область",
-    "type": "drone",
-    "text": "Токмак\nТокмакский район\nВсе а/дороги\nОпасность по БПЛА Хорнет от Новопокровки\nЗапорожская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-17T04:58:17+00:00",
-    "expires_at": "2026-12-17T05:58:17+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
@@ -26,6 +16,26 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-17T05:37:10+00:00",
     "expires_at": "2026-12-17T06:37:10+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "курск": {
+    "display_name": "Курская область",
+    "type": "drone",
+    "text": "Курская область\nОпасность по БПЛА",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-17T05:51:44+00:00",
+    "expires_at": "2026-12-17T06:51:44+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "орловск": {
+    "display_name": "Орловская область",
+    "type": "drone",
+    "text": "Орловская область \nопасность по БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-17T05:59:04+00:00",
+    "expires_at": "2026-12-17T06:59:04+00:00",
     "count": null,
     "count_approx": false
   }
