@@ -1,60 +1,5 @@
 [
   {
-    "id": "LPRalarm_275852_Таганрог",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T11:07:52+00:00",
-    "text": "Таганрог, Таганрогский залив, Азов, Батайск, Ростов на Дону \nОпасность по БПЛА \n\nЕйский район внимание и близлежащие",
-    "type": "drone",
-    "location_name": "Таганрог",
-    "region": null,
-    "lat": 47.215495,
-    "lon": 38.928362
-  },
-  {
-    "id": "LPRalarm_275852_Азов",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T11:07:52+00:00",
-    "text": "Таганрог, Таганрогский залив, Азов, Батайск, Ростов на Дону \nОпасность по БПЛА \n\nЕйский район внимание и близлежащие",
-    "type": "drone",
-    "location_name": "Азов",
-    "region": null,
-    "lat": 47.1139219,
-    "lon": 39.4259657
-  },
-  {
-    "id": "LPRalarm_275852_Батайск",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T11:07:52+00:00",
-    "text": "Таганрог, Таганрогский залив, Азов, Батайск, Ростов на Дону \nОпасность по БПЛА \n\nЕйский район внимание и близлежащие",
-    "type": "drone",
-    "location_name": "Батайск",
-    "region": null,
-    "lat": 47.138527,
-    "lon": 39.742348
-  },
-  {
-    "id": "LPRalarm_275853",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T11:08:46+00:00",
-    "text": "От Троицкое ЛНР в направлении Валуйского района Белгородской области \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275854",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T11:09:38+00:00",
-    "text": "Новопсков - Рыбянцево и близлежащие\nТревога по БПЛА\nОсобое внимание трасса\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_165655",
     "channel": "kupolrussia",
     "date": "2026-12-17T11:10:03+00:00",
@@ -21996,6 +21941,61 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276488",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T10:17:12+00:00",
+    "text": "Курская область \nОтбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276489",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T10:18:23+00:00",
+    "text": "Мелитополь \nМелитопольский район \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276490",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T10:25:57+00:00",
+    "text": "Трасса Луганск-Лутугино\nТревога по БПЛА\n\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166514",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T10:26:47+00:00",
+    "text": "Луганск -Лутугино\nОсобое внимание трассы \nОпасность по БПЛА \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166515",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T10:28:22+00:00",
+    "text": "Николаевка \nЧонгар и близлежащие \nХерсонская область РФ \nопасность по БПЛА Хорнет с с-з и далее возможно в направлении Генгорка, Счастливцево",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
     "lat": null,
     "lon": null
   }
