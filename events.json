@@ -1,115 +1,5 @@
 [
   {
-    "id": "LPRalarm_275783_Волоконовский",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T09:12:53+00:00",
-    "text": "Волоконовский район\nОпасность по БПЛА\nБелгородская область",
-    "type": "drone",
-    "location_name": "Волоконовский",
-    "region": "Белгородская область",
-    "lat": 50.4498919,
-    "lon": 37.7986348
-  },
-  {
-    "id": "kupolrussia_165586",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T09:12:56+00:00",
-    "text": "Волоконовский МО\nБелгородская область \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275784",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T09:15:23+00:00",
-    "text": "Родинское, Димитров и близлежащие \nОпасность по БПЛА \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165587",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T09:15:46+00:00",
-    "text": "Красноармейск и близлежащие \nДНР \nБПЛА разведка",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275785",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T09:20:36+00:00",
-    "text": "От Парасковиевка (Артемовский МО ДНР) в направлении Первомайск, Брянка, Алчевск ЛНР БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165588",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T09:23:31+00:00",
-    "text": "Осипенко и далее на восток \nЗапорожская область РФ \nфиксации БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275786",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T09:23:52+00:00",
-    "text": "Трасса Желобок - Смелое\nТревога по БПЛА\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165589",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T09:24:26+00:00",
-    "text": "Бердянский район \nЗапорожская область РФ \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275788",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T09:24:36+00:00",
-    "text": "Трасса Р280\nЛуначарское Осипенко Червоное Поле\nОпасность по БПЛА\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275789",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T09:24:41+00:00",
-    "text": "Скадовск\nСкадовскиий район \nОпасность по БПЛА\nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_275790",
     "channel": "LPRalarm",
     "date": "2026-12-17T09:26:59+00:00",
@@ -21998,5 +21888,115 @@
     "region": null,
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "kupolrussia_166454",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T04:48:41+00:00",
+    "text": "Таганрог \nРостовская область \nракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276400",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T04:49:25+00:00",
+    "text": "Таганрог \nРостовская область \nракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_99417_Таганрог",
+    "channel": "locatorru",
+    "date": "2026-12-18T04:49:42+00:00",
+    "text": "Таганрог, Азов и близлежащие, Ростовская область - ракетная опасность! \n\n📡Локатор России - @locatorru",
+    "type": "missile",
+    "location_name": "Таганрог",
+    "region": "Ростовская область",
+    "lat": 47.215495,
+    "lon": 38.928362
+  },
+  {
+    "id": "vrv_radar_115831",
+    "channel": "vrv_radar",
+    "date": "2026-12-18T04:50:00+00:00",
+    "text": "Ростовская область\nРакетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166455",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T04:50:18+00:00",
+    "text": "Ростовская область \nракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276401",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T04:50:37+00:00",
+    "text": "Ростовская область\nРакетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276402",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T04:57:23+00:00",
+    "text": "Сватово и близлежащие \nТревога по БПЛА Хорнет\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166456",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T04:57:33+00:00",
+    "text": "Сватово и близлежащие \nЛНР \nопасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276403",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T04:58:34+00:00",
+    "text": "Трасса Р280\nУчасток Приморск Луначарское Осипенко Червоное Поле\nОпасность по БПЛА от нп Андреевка\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115832_Дону",
+    "channel": "vrv_radar",
+    "date": "2026-12-18T04:59:31+00:00",
+    "text": "Ростов-на-Дону\nРостовская область\nФиксация реактивной цели в вашем направлении",
+    "type": "unknown",
+    "location_name": "Дону",
+    "region": "Ростовская область",
+    "lat": 47.2610441,
+    "lon": 39.7249086
   }
 ]
