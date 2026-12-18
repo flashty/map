@@ -1,93 +1,5 @@
 [
   {
-    "id": "LPRalarm_275723",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T05:39:54+00:00",
-    "text": "Красноармейск ДНР БПЛА Шарк на юг, ю-в",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275724",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T05:43:18+00:00",
-    "text": "Селидово, Украинск, Донецк ДНР от Красноармейск и близлежащие опасность по БПЛА и барражирующим боеприпасам",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115716",
-    "channel": "vrv_radar",
-    "date": "2026-12-17T05:48:51+00:00",
-    "text": "⚡️ В течение прошедшей ночи дежурными силами ПВО перехвачены и уничтожены 408 украинских беспилотных летательных аппаратов самолетного типа над территориями Архангельской, Белгородской, Брянской, Воронежской, Калужской, Курской, Липецкой, Ростовской, Рязанской, Тамбовской, Тульской областей, Краснодарского края, Ставропольского края, Республики Крым и над акваториями Азовского и Черного морей.\n\n🔹 MAКС – территория СВОих",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Архангельской областей",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165539",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T05:51:21+00:00",
-    "text": "Курская область \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275725",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T05:51:44+00:00",
-    "text": "Курская область\nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115717",
-    "channel": "vrv_radar",
-    "date": "2026-12-17T05:54:34+00:00",
-    "text": "Ростовская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275726",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T05:54:52+00:00",
-    "text": "Ростовская область\nЮжные районы\nОтбой опасности БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165540",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T05:55:02+00:00",
-    "text": "Ростовская область \nотбой опасности по БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "vrv_radar_115718",
     "channel": "vrv_radar",
     "date": "2026-12-17T05:58:34+00:00",
@@ -21998,5 +21910,93 @@
     "region": "Республика Крым",
     "lat": 44.9423753,
     "lon": 34.0968267
+  },
+  {
+    "id": "vrv_radar_115815_Анапский",
+    "channel": "vrv_radar",
+    "date": "2026-12-18T01:21:05+00:00",
+    "text": "Анапский район\nКраснодарский край\nПродолжается работа ПВО по БПЛА",
+    "type": "drone",
+    "location_name": "Анапский",
+    "region": "Краснодарский край",
+    "lat": 45.0702704,
+    "lon": 37.755292
+  },
+  {
+    "id": "LPRalarm_276368",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T01:21:13+00:00",
+    "text": "Продолжаются фиксации БПЛА от Черниговки курсом на юго-восток\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166406",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T01:21:13+00:00",
+    "text": "Южный \nПриморский \nФеодосия \nКафа и близлежащие \nОпасность по БПЛА с моря\nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166407",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T01:24:19+00:00",
+    "text": "Ещё фиксации БПЛА в направлении Крымский Мост \nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276369",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T01:25:10+00:00",
+    "text": "Феодосия, Приморский и близлежащие Опасность по БПЛА с моря\nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166408",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T01:28:03+00:00",
+    "text": "Причерноморье Краснодарский край \nОтбой Ракетной опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276370",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T01:28:46+00:00",
+    "text": "Причерноморье Краснодарский край \nОтбой ракетной опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166409",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T01:28:56+00:00",
+    "text": "Южное\nЛуговое\nЛенино и близлежащие \nТревога по БПЛА \nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
   }
 ]
