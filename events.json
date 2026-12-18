@@ -1,49 +1,5 @@
 [
   {
-    "id": "LPRalarm_275880_Белгородский",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T11:55:07+00:00",
-    "text": "Белгородский район\nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": "Белгородский",
-    "region": null,
-    "lat": 54.3750277,
-    "lon": 38.5167643
-  },
-  {
-    "id": "kupolrussia_165688",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T11:55:17+00:00",
-    "text": "Таганрог и близлежащие \nракетная опасность \nВ укрытия, срочно!",
-    "type": "missile",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275881",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T11:55:33+00:00",
-    "text": "Таганрог и близлежащие \nРакетная опасность. \nМеры безопасности\nРостовская область",
-    "type": "missile",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165689",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T11:56:19+00:00",
-    "text": "Краснодарский край \nРакетная опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_275882",
     "channel": "LPRalarm",
     "date": "2026-12-17T11:56:20+00:00",
@@ -21996,6 +21952,50 @@
     "type": "drone",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166544",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T13:42:30+00:00",
+    "text": "Республика Крым \nОтбой опасности БПЛА по ранее объявленным",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276527",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T13:42:35+00:00",
+    "text": "Джанкой и близлежащие отбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276528",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T13:44:43+00:00",
+    "text": "Васильевка и далее в направлении Мелитополь, Бердянск \nОпасность по реактивным БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166545",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T13:45:20+00:00",
+    "text": "Запорожская область РФ \nОпасность по реактивным БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
     "lat": null,
     "lon": null
   }
