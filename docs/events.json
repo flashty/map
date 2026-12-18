@@ -1,82 +1,5 @@
 [
   {
-    "id": "LPRalarm_275734_Белгородский",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T06:29:27+00:00",
-    "text": "Белгородский район\nОпасность по БПЛА\nБелгородская область",
-    "type": "drone",
-    "location_name": "Белгородский",
-    "region": "Белгородская область",
-    "lat": 50.5939358,
-    "lon": 36.5762397
-  },
-  {
-    "id": "kupolrussia_165548",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T06:29:41+00:00",
-    "text": "Лисичанск и близлежащие \nЛНР \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275735",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T06:29:54+00:00",
-    "text": "Лисичанск - Горское\nТревога по БПЛА\nОграничить движение\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165549",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T06:29:57+00:00",
-    "text": "Трасса Новороссия \nОпасность по БПЛА Хорнет",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275736",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T06:32:14+00:00",
-    "text": "Трасса Р280\nОпасность по БПЛА Хорнет\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115719",
-    "channel": "vrv_radar",
-    "date": "2026-12-17T06:34:04+00:00",
-    "text": "Краснодарский край\nРеспублика Адыгея\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165550",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T06:34:41+00:00",
-    "text": "Республика Адыгея \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Адыгея",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_275737",
     "channel": "LPRalarm",
     "date": "2026-12-17T06:35:04+00:00",
@@ -21996,6 +21919,83 @@
     "type": "drone",
     "location_name": null,
     "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166423",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T02:16:27+00:00",
+    "text": "Керченский пролив в направлении \nКрымский Мост \nКерчь \nФиксация БПЛА \nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166424",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T02:23:59+00:00",
+    "text": "Кучугуры \nКраснодарский край и далее в направлении Крымский Мост \nФиксация БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166425",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T02:24:28+00:00",
+    "text": "Ильич\nПорт Кавказ \nОпасность по БПЛА \nКраснодарский край",
+    "type": "drone",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276379",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T02:25:45+00:00",
+    "text": "Крымский Мост \nОпасность по БПЛА с Таманского залива повторно",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166426",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T02:26:04+00:00",
+    "text": "С СЗ Черниговки курсом на юг \nФиксация БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276380",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T02:27:17+00:00",
+    "text": "С северо-запада Черниговка и далее на юг опасность по БПЛА\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166427",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T02:29:40+00:00",
+    "text": "Ильич\nКучугуры и близлежащие \nМеры безопасности \nЕщё фиксации БПЛА \nКраснодарский край",
+    "type": "drone",
+    "location_name": null,
+    "region": "Краснодарский край",
     "lat": null,
     "lon": null
   }
