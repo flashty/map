@@ -1,31 +1,21 @@
 {
-  "запорожск": {
-    "display_name": "Запорожская область",
-    "type": "drone",
-    "text": "Севернее Бановки с севера на юг фиксация БПЛА \nЗапорожская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-18T00:14:27+00:00",
-    "expires_at": "2026-12-18T01:14:27+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "херсонск": {
-    "display_name": "Херсонской области",
+    "display_name": "Херсонская область",
     "type": "drone",
-    "text": "Николаевская область подготовка к пускам БПЛА в направлении Херсонской области РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-17T23:45:38+00:00",
-    "expires_at": "2026-12-18T00:45:38+00:00",
+    "text": "Геническ район и далее на Юго-Восток \nЕщё фиксации реактивных БПЛА \nХерсонская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-18T00:29:02+00:00",
+    "expires_at": "2026-12-18T01:29:02+00:00",
     "count": null,
     "count_approx": false
   },
   "крым": {
     "display_name": "Республика Крым",
-    "type": "missile",
-    "text": "От Джанкой в направлении Красногвардейское, Гвардейское\nракетная тревога! \nРеспублика Крым",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-18T00:13:15+00:00",
-    "expires_at": "2026-12-18T01:13:15+00:00",
+    "type": "drone",
+    "text": "Южное и далее в направлении Феодосийского залива реактивные БПЛА \nРеспублика Крым",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-18T00:20:27+00:00",
+    "expires_at": "2026-12-18T01:20:27+00:00",
     "count": null,
     "count_approx": false
   },
@@ -36,16 +26,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-17T23:43:51+00:00",
     "expires_at": "2026-12-18T00:43:51+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "краснодарск": {
-    "display_name": "Краснодарский край",
-    "type": "missile",
-    "text": "Краснодарский край\nРакетная опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-18T00:07:09+00:00",
-    "expires_at": "2026-12-18T01:07:09+00:00",
     "count": null,
     "count_approx": false
   },
@@ -66,6 +46,16 @@
     "channel": "radarrussiia",
     "updated_at": "2026-12-18T00:04:05+00:00",
     "expires_at": "2026-12-18T01:04:05+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "краснодарск": {
+    "display_name": "Краснодарский край",
+    "type": "drone",
+    "text": "Кучугуры\nАхтанизовская \nГолубицкая и близлежащие \nТревога по БПЛА \nПока \nКраснодарский край",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-18T00:31:01+00:00",
+    "expires_at": "2026-12-18T01:31:01+00:00",
     "count": null,
     "count_approx": false
   }
