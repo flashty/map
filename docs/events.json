@@ -1,104 +1,5 @@
 [
   {
-    "id": "LPRalarm_275808",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T09:56:38+00:00",
-    "text": "Скадовский район с севера опасность по БПЛА Хорнет",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165613",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T09:57:09+00:00",
-    "text": "Скадовский район \nОпасность по БПЛА на электротяге сохраняется \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165614",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T10:01:16+00:00",
-    "text": "Керченский полуостров \nКерчь \nПорт Крым \nКрымский Мост \nОпасность по МРШ со сбросами \nРеспублика Крым",
-    "type": "alert",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275809",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T10:01:51+00:00",
-    "text": "Керченский полуостров \nКерчь \nКрымский Мост \nОпасность по МРШ со сбросами ФПВ и БПЛА \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165615",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T10:02:11+00:00",
-    "text": "Белгородская область \nКурская область \nОпасность по БПЛА \nПринять меры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165616",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T10:02:39+00:00",
-    "text": "Мыс зюк и ближайшее \nТревога по МРШ со сбросами \nРеспублика Крым",
-    "type": "alert",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275810",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T10:04:08+00:00",
-    "text": "Курортное и близлежащие Керченский полуостров с севера тревога по МРШ со сбросами БПЛА и ФПВ",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275811",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T10:04:46+00:00",
-    "text": "Белгород, Белгородский район и ситуативно Белгородская область! \nРакетная опасность! Займите Безопасные места!\n\n\nПотенциальная опасность для Курской области и Воронежской области",
-    "type": "missile",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275812",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T10:05:00+00:00",
-    "text": "Белгородская область \nРакетная опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_165617",
     "channel": "kupolrussia",
     "date": "2026-12-17T10:05:02+00:00",
@@ -21996,6 +21897,105 @@
     "type": "drone",
     "location_name": null,
     "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166470",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T06:15:57+00:00",
+    "text": "Бакальская бухта \nРеспублика Крым \nвнимание по МРШ",
+    "type": "unknown",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276413",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T06:16:41+00:00",
+    "text": "Бакальская бухта \nРеспублика Крым \nВнимание по МВШ с возможными сбросами",
+    "type": "unknown",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115836",
+    "channel": "vrv_radar",
+    "date": "2026-12-18T06:21:59+00:00",
+    "text": "Ставропольский край\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ставропольский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_99422",
+    "channel": "locatorru",
+    "date": "2026-12-18T06:22:04+00:00",
+    "text": "Ставропольский край - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ставропольский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276414",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T06:22:22+00:00",
+    "text": "Красноармейск, Димитров и близлежащие \nТревога по БПЛА Хорнет \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166471",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T06:23:13+00:00",
+    "text": "Ставропольский край\n4 ( ОТБОЙ (7)\n‚27 № | ОПАСНОСТИ ПО БПЛА\n’ 4 ’ т т бб’ хХ",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ставропольский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_99423",
+    "channel": "locatorru",
+    "date": "2026-12-18T06:25:17+00:00",
+    "text": "Краснодарский край - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276415",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T06:25:26+00:00",
+    "text": "Краснодарский край\nОтбой опасности БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_99424",
+    "channel": "locatorru",
+    "date": "2026-12-18T06:25:36+00:00",
+    "text": "Хотим немного подвести итоги 2026 года и поблагодарить каждого из вас, кто на протяжении всего этого времени оставался с нами.\n\nС января по декабрь 2026 года, согласно имеющимся данным, было сбито и уничтожено:\n\n🔻Более 129 000 БПЛА;\n🔻94 крылатые ракеты «Фламинго»;\n🔻18 крылатых ракет Storm Shadow.\n\nК сожалению, не обошлось без трагических последствий. За этот период погибло более 610 мирных жителей, ещё свыше 4 100 человек получили ранения.\nЗа каждой цифрой стоят человеческие судьбы, переживания ",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
