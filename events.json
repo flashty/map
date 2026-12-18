@@ -1,71 +1,5 @@
 [
   {
-    "id": "kupolrussia_165639",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T10:35:46+00:00",
-    "text": "Валуйский МО \nБелгородская область \nБПЛА разведка",
-    "type": "drone",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275831_Валуйского",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T10:36:52+00:00",
-    "text": "Борки, Бабка \nВалуйского района \nБПЛА разведка \nБелгородская область",
-    "type": "drone",
-    "location_name": "Валуйского",
-    "region": "Белгородская область",
-    "lat": 50.211038,
-    "lon": 38.0997012
-  },
-  {
-    "id": "LPRalarm_275831_Борки",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T10:36:52+00:00",
-    "text": "Борки, Бабка \nВалуйского района \nБПЛА разведка \nБелгородская область",
-    "type": "drone",
-    "location_name": "Борки",
-    "region": "Белгородская область",
-    "lat": 50.148422,
-    "lon": 37.88591
-  },
-  {
-    "id": "LPRalarm_275832",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T10:37:17+00:00",
-    "text": "Скадовск \nТревога по БПЛА Хорнет.\nХерсонской области РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонской области",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275833",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T10:38:50+00:00",
-    "text": "Горловка, Красный Партизан, Пантелеймоновка, Ясиноватая и близлежащие \nОпасность по БПЛА Хорнет \nДНР \n\nОсобое внимание на дон трассе!",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165640",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T10:39:04+00:00",
-    "text": "Скадовский район \nСкадовск и ближайшее \nОпасность по БПЛА \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_165641",
     "channel": "kupolrussia",
     "date": "2026-12-17T10:39:34+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276456",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T08:47:54+00:00",
+    "text": "Лисичанск, Метелкино и близлежащие\nТревога по БПЛА сохраняется\n\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276457",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T08:50:14+00:00",
+    "text": "Авдеевка, Спартак, Донецк и близлежащие \nОпасность по БПЛА, единичные фиксации пока \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276458",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T08:51:58+00:00",
+    "text": "Новокиевка - Каланчак опасность по БПЛА Хорнет с севера \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276459_Батон",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T08:52:57+00:00",
+    "text": "Чаплынка, Каланчак с севера опасность по БПЛА Батон",
+    "type": "drone",
+    "location_name": "Батон",
+    "region": null,
+    "lat": 55.7690432,
+    "lon": 37.5767934
+  },
+  {
+    "id": "LPRalarm_276460",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T09:00:30+00:00",
+    "text": "Попасная и близлежащие\nВ направлении Первомайск\nТревога по БПЛА\n\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276461",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T09:01:20+00:00",
+    "text": "Севернее Скадовск в направлении примерно Каланчак, Армянск ракета или реактивный БПЛА",
+    "type": "missile",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
