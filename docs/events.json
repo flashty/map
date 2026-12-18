@@ -1,71 +1,5 @@
 [
   {
-    "id": "LPRalarm_275780",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T08:56:55+00:00",
-    "text": "Новоалексеевка и далее в направлении пост ГИБДД, Чонгар опасность по БПЛА \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165582",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T09:00:28+00:00",
-    "text": "Дзержинск\n\nХлопки с полигона\nОбстановка спокойная\nНе переживаем.",
-    "type": "unknown",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165583",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T09:05:27+00:00",
-    "text": "Мелитопольский район \nМелитополь \nЗапорожская область РФ \nопасность по БПЛА \nособое внимание трассы",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275781",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T09:08:46+00:00",
-    "text": "Токмакский район \nМелитопольский район \nБердянский район \nОпасность по БПЛА сохраняется \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_165584",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T09:11:38+00:00",
-    "text": "Белицкое и близлежащие \nДНР \nБПЛА разведка",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_275782",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T09:12:01+00:00",
-    "text": "Курская область и близлежащие\nАвиационно ракетно бомбовая опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_165585",
     "channel": "kupolrussia",
     "date": "2026-12-17T09:12:07+00:00",
@@ -21998,5 +21932,71 @@
     "region": "Республика Крым",
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "vrv_radar_115829",
+    "channel": "vrv_radar",
+    "date": "2026-12-18T04:19:11+00:00",
+    "text": "Краснодарский край\nРеспублика Адыгея\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115830",
+    "channel": "vrv_radar",
+    "date": "2026-12-18T04:21:21+00:00",
+    "text": "Отбой опасности и внимания по БПЛА по ранее объявленным регионам\nСпасибо ПВО 🤍",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276397",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T04:21:54+00:00",
+    "text": "Краснодарский край\nОтбой ракетной опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_166453",
+    "channel": "kupolrussia",
+    "date": "2026-12-18T04:22:28+00:00",
+    "text": "От нп Стульнево курсом на юг, фиксация БПЛА на электротяге\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276398",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T04:23:46+00:00",
+    "text": "Трасса Токмак Луначарское\nПриазовское Инзовка Приморск\nОпасность по БПЛА от нп Стульнево\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276399_Белгородский",
+    "channel": "LPRalarm",
+    "date": "2026-12-18T04:30:33+00:00",
+    "text": "Таврово\nУдарный Бпла в направлении\nБелгородский район \nБелгородская область",
+    "type": "drone",
+    "location_name": "Белгородский",
+    "region": "Белгородская область",
+    "lat": 50.5939358,
+    "lon": 36.5762397
   }
 ]
