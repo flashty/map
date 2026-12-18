@@ -2,10 +2,10 @@
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
-    "text": "Трасса Р280\nУчасток Приморск Луначарское Осипенко Червоное Поле\nОпасность по БПЛА от нп Андреевка\nЗапорожская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-18T04:58:34+00:00",
-    "expires_at": "2026-12-18T05:58:34+00:00",
+    "text": "Бердянский район \nЗапорожская область РФ \nопасность по БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-18T05:09:40+00:00",
+    "expires_at": "2026-12-18T06:09:40+00:00",
     "count": null,
     "count_approx": false
   },
@@ -19,16 +19,6 @@
     "count": null,
     "count_approx": false
   },
-  "белгородск": {
-    "display_name": "Белгородская область",
-    "type": "drone",
-    "text": "Таврово\nУдарный Бпла в направлении\nБелгородский район \nБелгородская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-18T04:30:33+00:00",
-    "expires_at": "2026-12-18T05:30:33+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "ростовск": {
     "display_name": "Ростовская область",
     "type": "missile",
@@ -36,6 +26,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-18T04:50:37+00:00",
     "expires_at": "2026-12-18T05:50:37+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "брянск": {
+    "display_name": "Брянская область",
+    "type": "drone",
+    "text": "Выгоничи и район, Брянская область - возможно единичные фиксации БПЛА. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-18T05:11:09+00:00",
+    "expires_at": "2026-12-18T06:11:09+00:00",
     "count": null,
     "count_approx": false
   }
