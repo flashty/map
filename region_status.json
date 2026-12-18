@@ -9,23 +9,13 @@
     "count": null,
     "count_approx": false
   },
-  "запорожск": {
-    "display_name": "Запорожская область",
-    "type": "drone",
-    "text": "Внимание \nДорожное направление Трасса Р-280\nАкимовка - Приморск\nОтмечается активность по ударным БПЛА \nЗапорожская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-18T11:30:34+00:00",
-    "expires_at": "2026-12-18T12:30:34+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
-    "text": "Брянская область\nПогарский район\nОпасность по БПЛА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-18T11:29:51+00:00",
-    "expires_at": "2026-12-18T12:29:51+00:00",
+    "text": "Брянская область, Курская область, Белгородская область - возможны единичные фиксации БПЛА. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-18T12:22:33+00:00",
+    "expires_at": "2026-12-18T13:22:33+00:00",
     "count": null,
     "count_approx": false
   },
@@ -56,6 +46,26 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-18T12:12:40+00:00",
     "expires_at": "2026-12-18T13:12:40+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "курск": {
+    "display_name": "Курская область",
+    "type": "drone",
+    "text": "Брянская область, Курская область, Белгородская область - возможны единичные фиксации БПЛА. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-18T12:22:33+00:00",
+    "expires_at": "2026-12-18T13:22:33+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Брянская область, Курская область, Белгородская область - возможны единичные фиксации БПЛА. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-18T12:22:33+00:00",
+    "expires_at": "2026-12-18T13:22:33+00:00",
     "count": null,
     "count_approx": false
   }
