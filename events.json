@@ -1,38 +1,5 @@
 [
   {
-    "id": "kupolrussia_166256_Симферопольский",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T22:17:26+00:00",
-    "text": "Симферопольский район \nОпасность по БПЛА \nРеспублика Крым",
-    "type": "drone",
-    "location_name": "Симферопольский",
-    "region": "Республика Крым",
-    "lat": 44.9423753,
-    "lon": 34.0968267
-  },
-  {
-    "id": "kupolrussia_166257",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T22:17:50+00:00",
-    "text": "Славяносербск \nОпасность по БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_166258",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T22:17:59+00:00",
-    "text": "Алексеевский МО\nИ далее в направлении Воронежской области\nТревога по БПЛА сохраняется\nБелгородская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Воронежской области",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_166259",
     "channel": "kupolrussia",
     "date": "2026-12-17T22:18:23+00:00",
@@ -21996,6 +21963,39 @@
     "type": "drone",
     "location_name": null,
     "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_167093",
+    "channel": "kupolrussia",
+    "date": "2026-12-19T09:31:45+00:00",
+    "text": "Керченский полуостров \nОтбой опасности БПЛА по ранее объявленным \nРеспублика Крым",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276875_Счастье",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T09:33:23+00:00",
+    "text": "Счастье, Станица Луганская, Луганск и близлежащие трассы опасность по БПЛА Хорнет",
+    "type": "drone",
+    "location_name": "Счастье",
+    "region": null,
+    "lat": 44.2833363,
+    "lon": 40.0108772
+  },
+  {
+    "id": "LPRalarm_276876",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T09:34:29+00:00",
+    "text": "Красноармейск, Селидово и близлежащие \nТревога по БПЛА Хорнет \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
     "lat": null,
     "lon": null
   }
