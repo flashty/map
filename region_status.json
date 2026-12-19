@@ -40,22 +40,22 @@
     "count_approx": false
   },
   "крым": {
-    "display_name": "Республика Крым",
+    "display_name": "Республики Крым",
     "type": "drone",
-    "text": "От мыса Чауда в направлении Опук, Заветное\nРеспублика Крым \nС моря тревога по БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-19T15:06:35+00:00",
-    "expires_at": "2026-12-19T16:06:35+00:00",
+    "text": "Одесская область запуски БПЛА в направлении Республики Крым",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-19T15:29:03+00:00",
+    "expires_at": "2026-12-19T16:29:03+00:00",
     "count": null,
     "count_approx": false
   },
   "тамбовск": {
     "display_name": "Тамбовская область",
-    "type": "drone",
-    "text": "Тамбовская область - опасность по БПЛА от РСЧС. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-19T15:13:19+00:00",
-    "expires_at": "2026-12-19T16:13:19+00:00",
+    "type": "alert",
+    "text": "Тамбовская область\n7 нопол `` ВНИМАНИЕ::*/\nее „ОБЪЯВЛЕН 1!\"\nу Е УРОВЕНЬ» /\n`- го ОПАСНОСТИ ``\n\nРоссии << ПО ь п И] А\nр РР в",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-19T15:18:19+00:00",
+    "expires_at": "2026-12-19T16:18:19+00:00",
     "count": null,
     "count_approx": false
   },
@@ -66,6 +66,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-19T15:15:05+00:00",
     "expires_at": "2026-12-19T16:15:05+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "одесск": {
+    "display_name": "Одесская область",
+    "type": "drone",
+    "text": "Одесская область запуски БПЛА в направлении Республики Крым",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-19T15:29:03+00:00",
+    "expires_at": "2026-12-19T16:29:03+00:00",
     "count": null,
     "count_approx": false
   }
