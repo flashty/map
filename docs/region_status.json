@@ -39,16 +39,6 @@
     "count": null,
     "count_approx": false
   },
-  "николаевск": {
-    "display_name": "Николаевской области",
-    "type": "drone",
-    "text": "Противник готовит запуски БПЛА из Николаевской области в направлении западных районов Херсонской области РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-19T08:50:29+00:00",
-    "expires_at": "2026-12-19T09:50:29+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "воронежск": {
     "display_name": "Воронежская область",
     "type": "drone",
@@ -56,6 +46,16 @@
     "channel": "radarrussiia",
     "updated_at": "2026-12-19T09:23:39+00:00",
     "expires_at": "2026-12-19T10:23:39+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "запорожск": {
+    "display_name": "Запорожская область",
+    "type": "drone",
+    "text": "Бердянкий район \nБердянск \nОпасность по БПЛА \nЗапорожская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-19T10:00:27+00:00",
+    "expires_at": "2026-12-19T11:00:27+00:00",
     "count": null,
     "count_approx": false
   }
