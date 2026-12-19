@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-19T11:27:32+00:00",
+        "last_updated": "2026-12-19T11:53:20+00:00",
+        "path_labels": [
+          "Строгановка",
+          "Джанкойский"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            37.4983079,
+            55.8072287
+          ],
+          [
+            37.5744389,
+            55.5394245
+          ]
+        ]
+      }
+    }
+  ]
 }
