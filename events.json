@@ -1,38 +1,5 @@
 [
   {
-    "id": "locatorru_99406_Таганрог",
-    "channel": "locatorru",
-    "date": "2026-12-17T21:29:13+00:00",
-    "text": "Таганрог, Азов и близлежащие, Ростовская область - опасность по БПЛА сохраняется.\n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Таганрог",
-    "region": "Ростовская область",
-    "lat": 47.215495,
-    "lon": 38.928362
-  },
-  {
-    "id": "kupolrussia_166186_Неклиновский",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T21:29:30+00:00",
-    "text": "Неклиновский район \nОпасность по БПЛА \nРостовская область",
-    "type": "drone",
-    "location_name": "Неклиновский",
-    "region": "Ростовская область",
-    "lat": 47.3415164,
-    "lon": 38.7288396
-  },
-  {
-    "id": "kupolrussia_166187",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T21:30:09+00:00",
-    "text": "Петровка\nСемисотка \nКаменское\nПринять меры безопасности \nРеспублика Крым",
-    "type": "alert",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_276242_Неклиновский",
     "channel": "LPRalarm",
     "date": "2026-12-17T21:30:26+00:00",
@@ -21998,5 +21965,38 @@
     "region": "Белгородская область",
     "lat": 51.0201731,
     "lon": 36.2197073
+  },
+  {
+    "id": "kupolrussia_167057",
+    "channel": "kupolrussia",
+    "date": "2026-12-19T04:50:29+00:00",
+    "text": "Брянка\nАлчевск и близлежащие \nОпасность по БПЛА \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276809",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T04:51:49+00:00",
+    "text": "Алчевск, Брянка, Первомайск и близлежащие\nОпасность по БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276810",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T04:59:30+00:00",
+    "text": "Республика Адыгея\nОтбой опасности БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Адыгея",
+    "lat": null,
+    "lon": null
   }
 ]
