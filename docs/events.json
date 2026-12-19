@@ -1,82 +1,5 @@
 [
   {
-    "id": "LPRalarm_276298_Азов",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T22:40:38+00:00",
-    "text": "Приморск, Азов, Луначарское кольцо, Бердянск, Осипенко и близлежащие населённые пункты множественные фиксации БПЛА и далее в Азовское море",
-    "type": "drone",
-    "location_name": "Азов",
-    "region": null,
-    "lat": 47.1139219,
-    "lon": 39.4259657
-  },
-  {
-    "id": "LPRalarm_276298_Осипенко",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T22:40:38+00:00",
-    "text": "Приморск, Азов, Луначарское кольцо, Бердянск, Осипенко и близлежащие населённые пункты множественные фиксации БПЛА и далее в Азовское море",
-    "type": "drone",
-    "location_name": "Осипенко",
-    "region": null,
-    "lat": 54.400865,
-    "lon": 22.1195489
-  },
-  {
-    "id": "kupolrussia_166286",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T22:40:50+00:00",
-    "text": "Фиксации БПЛА в направлении Наташино\nВоробьево и далее предположительно Суворовское \nЕвпатория \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_166287",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T22:40:51+00:00",
-    "text": "Оленевка \nТарханкут \nЕщё фиксации БПЛА с моря \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_166288",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T22:42:13+00:00",
-    "text": "Преображенка\nАрмянск\nПерекоп и близлежащие \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_166289",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T22:43:12+00:00",
-    "text": "Совиный\nГлазовка и близлежащие \nОпасность по БПЛА повторно \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_166290",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T22:43:23+00:00",
-    "text": "От Шевченково, Бердянского района, в сторону Бердянска \nТревога по БПЛА сохраняется\nМножественные фиксации\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_276299",
     "channel": "LPRalarm",
     "date": "2026-12-17T22:43:24+00:00",
@@ -21996,6 +21919,83 @@
     "type": "drone",
     "location_name": null,
     "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276899",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T11:12:13+00:00",
+    "text": "Новоторецкое Полтавка ДНР ракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_167117",
+    "channel": "kupolrussia",
+    "date": "2026-12-19T11:12:14+00:00",
+    "text": "Белокуракино и близлежащие \nОпасность по БПЛА \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_167118",
+    "channel": "kupolrussia",
+    "date": "2026-12-19T11:12:18+00:00",
+    "text": "Новосёловка, Чермалык Тельмановский район \nДНР \nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276900",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T11:12:23+00:00",
+    "text": "Червоное Поле от Осипенко и далее в направлении Урзуф, Мангуш  и близлежащие опасность по БПЛА\nВнимание трассы",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276901",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T11:12:34+00:00",
+    "text": "Горловка Енакиево ДНР и близлежащие ракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276902",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T11:13:24+00:00",
+    "text": "Горловка и близлежащие \nТревога по БПЛА, в том числе и на электротяге \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276903",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T11:15:07+00:00",
+    "text": "Белокуракино и близлежащие \nОпасность по БПЛА \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
     "lat": null,
     "lon": null
   }

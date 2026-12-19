@@ -2,10 +2,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Трасса \nСчастье - Луганск \nТревога по БПЛА Хорнет\nЛНР",
+    "text": "Белокуракино и близлежащие \nОпасность по БПЛА \nЛНР",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-19T10:58:39+00:00",
-    "expires_at": "2026-12-19T11:58:39+00:00",
+    "updated_at": "2026-12-19T11:15:07+00:00",
+    "expires_at": "2026-12-19T12:15:07+00:00",
     "count": null,
     "count_approx": false
   },
@@ -36,6 +36,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-19T10:51:11+00:00",
     "expires_at": "2026-12-19T11:51:11+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Горловка и близлежащие \nТревога по БПЛА, в том числе и на электротяге \nДНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-19T11:13:24+00:00",
+    "expires_at": "2026-12-19T12:13:24+00:00",
     "count": null,
     "count_approx": false
   }
