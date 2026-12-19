@@ -22,10 +22,10 @@
   "курск": {
     "display_name": "Курская область",
     "type": "drone",
-    "text": "Курская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-19T15:04:43+00:00",
-    "expires_at": "2026-12-19T16:04:43+00:00",
+    "text": "Большое Солдатское \nКурчатов \nДьяконово и близлежащие \nКурская область \nопасность по БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-19T15:42:48+00:00",
+    "expires_at": "2026-12-19T16:42:48+00:00",
     "count": null,
     "count_approx": false
   },
@@ -36,26 +36,6 @@
     "channel": "locatorru",
     "updated_at": "2026-12-19T15:08:02+00:00",
     "expires_at": "2026-12-19T16:08:02+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "крым": {
-    "display_name": "Республики Крым",
-    "type": "drone",
-    "text": "Одесская область запуски БПЛА в направлении Республики Крым",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-19T15:29:03+00:00",
-    "expires_at": "2026-12-19T16:29:03+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "тамбовск": {
-    "display_name": "Тамбовская область",
-    "type": "alert",
-    "text": "Тамбовская область\n7 нопол `` ВНИМАНИЕ::*/\nее „ОБЪЯВЛЕН 1!\"\nу Е УРОВЕНЬ» /\n`- го ОПАСНОСТИ ``\n\nРоссии << ПО ь п И] А\nр РР в",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-19T15:18:19+00:00",
-    "expires_at": "2026-12-19T16:18:19+00:00",
     "count": null,
     "count_approx": false
   },
@@ -76,6 +56,26 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-19T15:29:03+00:00",
     "expires_at": "2026-12-19T16:29:03+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Урзуф \nМангуш\nЯлта \nИ близлежащие \nОпасность по БПЛА \nДНР \nОт Запорожской области",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-19T15:33:39+00:00",
+    "expires_at": "2026-12-19T16:33:39+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "орловск": {
+    "display_name": "Орловскую область",
+    "type": "drone",
+    "text": "Большесолдатский район и далее Курчатов, Курск и близлежащие тревога по БПЛА \n\nИ в направлении на север на Орловскую область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-19T15:44:00+00:00",
+    "expires_at": "2026-12-19T16:44:00+00:00",
     "count": null,
     "count_approx": false
   }
