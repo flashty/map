@@ -1,93 +1,5 @@
 [
   {
-    "id": "kupolrussia_166159",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T20:57:30+00:00",
-    "text": "Запорожская область РФ \nТревога по БПЛА сохраняется",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_276224_Мирное",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T20:58:03+00:00",
-    "text": "Каланчак, Мирное, Ставки, АПП Армянск и близлежащие тревога по БПЛА с севера",
-    "type": "drone",
-    "location_name": "Мирное",
-    "region": null,
-    "lat": 52.438611,
-    "lon": 38.9416814
-  },
-  {
-    "id": "LPRalarm_276224_Ставки",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T20:58:03+00:00",
-    "text": "Каланчак, Мирное, Ставки, АПП Армянск и близлежащие тревога по БПЛА с севера",
-    "type": "drone",
-    "location_name": "Ставки",
-    "region": null,
-    "lat": 50.7501247,
-    "lon": 37.0874509
-  },
-  {
-    "id": "kupolrussia_166160_Севастополя",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T20:58:29+00:00",
-    "text": "Продолжаем фиксировать группы БПЛА в обход Севастополя",
-    "type": "drone",
-    "location_name": "Севастополя",
-    "region": null,
-    "lat": 48.7525209,
-    "lon": 44.538852
-  },
-  {
-    "id": "kupolrussia_166161",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T20:59:09+00:00",
-    "text": "От троицкого в направлении Вейделеевка -Ровеньки\nОпасность по БПЛА \nБелгородская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_166162_Невинномысск",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T20:59:34+00:00",
-    "text": "Невинномысск \nСтавропольский край \nПовторно\nС ВНИМАНИЕ\"!\nм оБЪЯВЛЕН\n№ <@ («КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’_ ОПАСНОСТИ\n_@ ПО БПЛА",
-    "type": "drone",
-    "location_name": "Невинномысск",
-    "region": "Ставропольский край",
-    "lat": 44.6245814,
-    "lon": 41.9475941
-  },
-  {
-    "id": "vrv_radar_115788_Таганрог",
-    "channel": "vrv_radar",
-    "date": "2026-12-17T21:00:13+00:00",
-    "text": "Таганрог\nРостовская область\nРабота ПВО по БПЛА",
-    "type": "drone",
-    "location_name": "Таганрог",
-    "region": "Ростовская область",
-    "lat": 47.215495,
-    "lon": 38.928362
-  },
-  {
-    "id": "vrv_radar_115789",
-    "channel": "vrv_radar",
-    "date": "2026-12-17T21:00:56+00:00",
-    "text": "Ивановская область\nВладимирская область\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Ивановская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_166163",
     "channel": "kupolrussia",
     "date": "2026-12-17T21:01:06+00:00",
@@ -21998,5 +21910,93 @@
     "region": "Воронежская область",
     "lat": 50.3121144,
     "lon": 39.2495873
+  },
+  {
+    "id": "LPRalarm_276795",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T02:17:39+00:00",
+    "text": "Саки и близлежащие, опасность по БПЛА. Трассы особое внимание\nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_167046",
+    "channel": "kupolrussia",
+    "date": "2026-12-19T02:17:43+00:00",
+    "text": "Сакский район\nТаврида\nТревога по БПЛА\n\nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115949",
+    "channel": "vrv_radar",
+    "date": "2026-12-19T02:25:21+00:00",
+    "text": "Нижегородская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Нижегородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115950",
+    "channel": "vrv_radar",
+    "date": "2026-12-19T02:26:00+00:00",
+    "text": "Калужская область\nСмоленская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Калужская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_99514",
+    "channel": "locatorru",
+    "date": "2026-12-19T02:26:23+00:00",
+    "text": "Калужская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Калужская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276796",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T02:28:07+00:00",
+    "text": "Воронежская область, отбой опасности БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Воронежская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_167047",
+    "channel": "kupolrussia",
+    "date": "2026-12-19T02:28:15+00:00",
+    "text": "Воронежская область\nОтбой беспилотной опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Воронежская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115951",
+    "channel": "vrv_radar",
+    "date": "2026-12-19T02:28:34+00:00",
+    "text": "Ивановская область\nВладимирская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ивановская область",
+    "lat": null,
+    "lon": null
   }
 ]
