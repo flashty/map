@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-19T15:08:00+00:00",
+        "last_updated": "2026-12-19T15:46:30+00:00",
+        "path_labels": [
+          "Феодосия",
+          "Суджа (Курская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.1164524,
+            51.7088258
+          ],
+          [
+            35.270946,
+            51.190585
+          ]
+        ]
+      }
+    }
+  ]
 }
