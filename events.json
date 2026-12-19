@@ -1,82 +1,5 @@
 [
   {
-    "id": "LPRalarm_276231",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T21:11:10+00:00",
-    "text": "Херсонская область РФ противник готовит запуски БПЛА в вашем направлении",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_276232",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T21:11:52+00:00",
-    "text": "Приморск меры безопасности при БПЛА \n\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_276233",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T21:13:20+00:00",
-    "text": "Ожидаем следующую многочисленную волну БПЛА на Приазовье Краснодарского края и Керченский полуостров с Азовского моря",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарского края",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_99405_Гостагаевская",
-    "channel": "locatorru",
-    "date": "2026-12-17T21:14:10+00:00",
-    "text": "Гостагаевская, Крымск, Абинск и близлежащие населённые пункты, Краснодарский край - опасность по БПЛА сохраняется.\n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Гостагаевская",
-    "region": "Краснодарский край",
-    "lat": 45.024044,
-    "lon": 37.502266
-  },
-  {
-    "id": "locatorru_99405_Крымск",
-    "channel": "locatorru",
-    "date": "2026-12-17T21:14:10+00:00",
-    "text": "Гостагаевская, Крымск, Абинск и близлежащие населённые пункты, Краснодарский край - опасность по БПЛА сохраняется.\n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Крымск",
-    "region": "Краснодарский край",
-    "lat": 44.9295889,
-    "lon": 37.9880177
-  },
-  {
-    "id": "locatorru_99405_Абинск",
-    "channel": "locatorru",
-    "date": "2026-12-17T21:14:10+00:00",
-    "text": "Гостагаевская, Крымск, Абинск и близлежащие населённые пункты, Краснодарский край - опасность по БПЛА сохраняется.\n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Абинск",
-    "region": "Краснодарский край",
-    "lat": 44.8649528,
-    "lon": 38.1578189
-  },
-  {
-    "id": "LPRalarm_276234_Раздольненский",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T21:15:31+00:00",
-    "text": "От Стерегущее Раздольненский район до Армянск с моря опасность по реактивному БПЛА",
-    "type": "drone",
-    "location_name": "Раздольненский",
-    "region": null,
-    "lat": 52.5519484,
-    "lon": 79.8417862
-  },
-  {
     "id": "kupolrussia_166171",
     "channel": "kupolrussia",
     "date": "2026-12-17T21:17:01+00:00",
@@ -21998,5 +21921,82 @@
     "region": "Белгородская область",
     "lat": 50.1495504,
     "lon": 38.4448028
+  },
+  {
+    "id": "vrv_radar_115957",
+    "channel": "vrv_radar",
+    "date": "2026-12-19T03:49:30+00:00",
+    "text": "Ростовская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276801",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T03:49:48+00:00",
+    "text": "Ростовская область\nОтбой опасности БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_99521",
+    "channel": "locatorru",
+    "date": "2026-12-19T03:50:20+00:00",
+    "text": "Отбой опасности по БПЛА во всех ранее объявленных регионах. \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "radar_plus_bpla_16780",
+    "channel": "radar_plus_bpla",
+    "date": "2026-12-19T03:52:17+00:00",
+    "text": "Отбой опасности БПЛА по всем ранее объявленным регионам.\n\nНаш ТГ | Канал в MAX",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_167049",
+    "channel": "kupolrussia",
+    "date": "2026-12-19T03:56:31+00:00",
+    "text": "Ростовская область \nОтбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_167050",
+    "channel": "kupolrussia",
+    "date": "2026-12-19T03:59:34+00:00",
+    "text": "Краснодарский край \nОтбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_167051",
+    "channel": "kupolrussia",
+    "date": "2026-12-19T04:00:13+00:00",
+    "text": "Республика Адыгея \nОтбой опасности по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Адыгея",
+    "lat": null,
+    "lon": null
   }
 ]
