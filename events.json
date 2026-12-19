@@ -1,93 +1,5 @@
 [
   {
-    "id": "LPRalarm_276263_Коктебель",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T21:53:54+00:00",
-    "text": "Коктебель, Орджоникидзе, Феодосия и близлежащие опасность по БПЛА с моря",
-    "type": "drone",
-    "location_name": "Коктебель",
-    "region": null,
-    "lat": 56.7289637,
-    "lon": 37.1489587
-  },
-  {
-    "id": "LPRalarm_276263_Орджоникидзе",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T21:53:54+00:00",
-    "text": "Коктебель, Орджоникидзе, Феодосия и близлежащие опасность по БПЛА с моря",
-    "type": "drone",
-    "location_name": "Орджоникидзе",
-    "region": null,
-    "lat": 44.9681687,
-    "lon": 37.7665215
-  },
-  {
-    "id": "vrv_radar_115797_Анапский",
-    "channel": "vrv_radar",
-    "date": "2026-12-17T21:53:54+00:00",
-    "text": "Анапский район\nКраснодарский край\nСбитие БПЛА",
-    "type": "all_clear",
-    "location_name": "Анапский",
-    "region": "Краснодарский край",
-    "lat": 45.0702704,
-    "lon": 37.755292
-  },
-  {
-    "id": "kupolrussia_166220",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T21:53:57+00:00",
-    "text": "Скадовский район \nСкадовск\nОпасность по БПЛА сохраняется \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_166221",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T21:54:14+00:00",
-    "text": "Луганск и близлежащие\nТревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_99408",
-    "channel": "locatorru",
-    "date": "2026-12-17T21:54:49+00:00",
-    "text": "Витязево и близлежащие, Краснодарский край - опасность по БПЛА сохраняется. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_166222",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T21:55:52+00:00",
-    "text": "Счастье и близлежащие\nТревога по БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_166223_Унечский",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T21:56:13+00:00",
-    "text": "Унечский район фиксации бпла от Рохманово на Мглин\nБрянская область",
-    "type": "drone",
-    "location_name": "Унечский",
-    "region": "Брянская область",
-    "lat": 52.8313819,
-    "lon": 32.8245377
-  },
-  {
     "id": "kupolrussia_166223_Мглин",
     "channel": "kupolrussia",
     "date": "2026-12-17T21:56:13+00:00",
@@ -21996,6 +21908,94 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_167071",
+    "channel": "kupolrussia",
+    "date": "2026-12-19T07:20:32+00:00",
+    "text": "Запад Нп Вербовое фиксация БПЛА курсом юг\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276843",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T07:21:25+00:00",
+    "text": "Токмак \nТрасса Токмак - Луначарское \nТокмакский район \nОпасность по БПЛА от нп Вербовое\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115962",
+    "channel": "vrv_radar",
+    "date": "2026-12-19T07:21:30+00:00",
+    "text": "Воронежская область\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
+    "type": "missile",
+    "location_name": null,
+    "region": "Воронежская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276844",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T07:21:45+00:00",
+    "text": "Скадовск и близлежащие опасность по БПЛА с севера \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_115963_Острогожский",
+    "channel": "vrv_radar",
+    "date": "2026-12-19T07:22:17+00:00",
+    "text": "Острогожский район\nВоронежская область\nФиксация реактивной цели\n\nКарта опасностей - radar-vrv.ru",
+    "type": "alert",
+    "location_name": "Острогожский",
+    "region": "Воронежская область",
+    "lat": 50.8584609,
+    "lon": 39.0772421
+  },
+  {
+    "id": "kupolrussia_167072",
+    "channel": "kupolrussia",
+    "date": "2026-12-19T07:28:43+00:00",
+    "text": "В направлении Лисичанск \nФиксация БПЛА на электротяге \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276845",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T07:28:47+00:00",
+    "text": "Белогоровка ЛНР в направлении Лисичанск БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276846",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T07:30:14+00:00",
+    "text": "Каланчак с севера тревога по БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
     "lat": null,
     "lon": null
   }
