@@ -150,6 +150,31 @@
       "type": "Feature",
       "properties": {
         "type": "drone",
+        "started_at": "2026-12-19T19:33:17+00:00",
+        "last_updated": "2026-12-19T20:01:47+00:00",
+        "path_labels": [
+          "Сердобский (Пензенская область)",
+          "Колышлейский (Пензенская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            44.2184561,
+            52.563163
+          ],
+          [
+            44.5090601,
+            52.7271773
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
         "started_at": "2026-12-19T19:33:22+00:00",
         "last_updated": "2026-12-19T19:33:22+00:00",
         "path_labels": [
