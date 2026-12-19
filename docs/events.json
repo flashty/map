@@ -1,38 +1,5 @@
 [
   {
-    "id": "LPRalarm_276241",
-    "channel": "LPRalarm",
-    "date": "2026-12-17T21:27:52+00:00",
-    "text": "Бановка и далее в направлении Азов, Луначарское кольцо, Бердянск и близлежащие тревога по БПЛА \nВнимание трасса\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_166185",
-    "channel": "kupolrussia",
-    "date": "2026-12-17T21:28:23+00:00",
-    "text": "Батальное и далее по направлению Семисотка опасность по БПЛА \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_115794_Неклиновский",
-    "channel": "vrv_radar",
-    "date": "2026-12-17T21:28:41+00:00",
-    "text": "Неклиновский район\nРостовская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Неклиновский",
-    "region": "Ростовская область",
-    "lat": 47.3415164,
-    "lon": 38.7288396
-  },
-  {
     "id": "locatorru_99406_Таганрог",
     "channel": "locatorru",
     "date": "2026-12-17T21:29:13+00:00",
@@ -21998,5 +21965,38 @@
     "region": null,
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "LPRalarm_276806",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T04:32:05+00:00",
+    "text": "Новороссийск\nТревога по Бпла\nМеры безопасности",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276807",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T04:33:02+00:00",
+    "text": "Республика Крым\nОтбой опасности БПЛА по ранее объявленным",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_276808_Ивнянский",
+    "channel": "LPRalarm",
+    "date": "2026-12-19T04:42:19+00:00",
+    "text": "Ивнянский район\nВнимание по БПЛА\nБелгородская область",
+    "type": "drone",
+    "location_name": "Ивнянский",
+    "region": "Белгородская область",
+    "lat": 51.0201731,
+    "lon": 36.2197073
   }
 ]
