@@ -2,30 +2,20 @@
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
-    "text": "Черниговка и далее на юго-восток тревога по БПЛА в т.ч. реактивным  \nЗапорожская область РФ",
+    "text": "Запорожская область РФ\nОпасность по БПЛА",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-20T02:36:56+00:00",
-    "expires_at": "2026-12-20T03:36:56+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "херсонск": {
-    "display_name": "Херсонская область",
-    "type": "missile",
-    "text": "Херсонская область РФ \nАвиационная ракетная бомбовая опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-20T01:47:48+00:00",
-    "expires_at": "2026-12-20T02:47:48+00:00",
+    "updated_at": "2026-12-20T02:48:22+00:00",
+    "expires_at": "2026-12-20T03:48:22+00:00",
     "count": null,
     "count_approx": false
   },
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
-    "text": "Бухта Рифов\nТревога по реактивным БПЛА \nРеспублика Крым",
+    "text": "Войково \nИ далее в направлении \nКерчь \nКрымский мост \nТревога по БПЛА сохраняется \nРеспублика Крым",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-20T02:40:43+00:00",
-    "expires_at": "2026-12-20T03:40:43+00:00",
+    "updated_at": "2026-12-20T02:51:51+00:00",
+    "expires_at": "2026-12-20T03:51:51+00:00",
     "count": null,
     "count_approx": false
   },
@@ -49,16 +39,6 @@
     "count": null,
     "count_approx": false
   },
-  "краснодарск": {
-    "display_name": "Краснодарский край",
-    "type": "drone",
-    "text": "Чушка \nТревога по БПЛА \nПовторно \nКраснодарский край",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-20T02:20:47+00:00",
-    "expires_at": "2026-12-20T03:20:47+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "архангельск": {
     "display_name": "Архангельская область",
     "type": "drone",
@@ -76,6 +56,36 @@
     "channel": "radar_plus_bpla",
     "updated_at": "2026-12-20T02:42:05+00:00",
     "expires_at": "2026-12-20T03:42:05+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Новопсков, Марковка и близлежащие \nТревога по БПЛА сохраняется \nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-20T02:46:54+00:00",
+    "expires_at": "2026-12-20T03:46:54+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "тамбовск": {
+    "display_name": "Тамбовская область",
+    "type": "drone",
+    "text": "Тамбовская область\nСЕ, (ВНИМАНИЕ!\n3 ОБЪЯВЛЕН +\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’ ОПАСНОСТИ\n_@ ПО БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-20T02:56:18+00:00",
+    "expires_at": "2026-12-20T03:56:18+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "воронежск": {
+    "display_name": "Воронежская область",
+    "type": "drone",
+    "text": "Воронежская область \nТревога по БПЛА, повторно",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-20T03:00:22+00:00",
+    "expires_at": "2026-12-20T04:00:22+00:00",
     "count": null,
     "count_approx": false
   }
