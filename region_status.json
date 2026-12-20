@@ -59,16 +59,6 @@
     "count": null,
     "count_approx": false
   },
-  "краснодарско": {
-    "display_name": "Краснодарского края",
-    "type": "drone",
-    "text": "Севастополь и далее в направлении ЮБК\nФиксации БПЛА с моря \n\nВозможно, пойдут в обход в направлении востока Крыма, Керченского полуострова, Причерноморье Краснодарского края",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-20T19:00:28+00:00",
-    "expires_at": "2026-12-20T20:00:28+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "краснодарск": {
     "display_name": "Краснодарский край",
     "type": "drone",
@@ -136,6 +126,16 @@
     "channel": "locatorru",
     "updated_at": "2026-12-20T19:56:09+00:00",
     "expires_at": "2026-12-20T20:56:09+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Стаханов и близлежащие, тревога по БПЛА\nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-20T20:00:31+00:00",
+    "expires_at": "2026-12-20T21:00:31+00:00",
     "count": null,
     "count_approx": false
   }
