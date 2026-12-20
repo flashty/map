@@ -1,34 +1,4 @@
 {
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "drone",
-    "text": "Опытное, Спартак, Яковлевка, Минеральное и близлежащие \nОпасность по БПЛА, единичные фиксации \nДНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-20T19:26:56+00:00",
-    "expires_at": "2026-12-20T20:26:56+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "луганск": {
-    "display_name": "Луганская область",
-    "type": "drone",
-    "text": "Красный Луч и близлежащие \nОпасность по БПЛА \nПовторно \nЛНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-20T18:52:18+00:00",
-    "expires_at": "2026-12-20T19:52:18+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "воронежск": {
-    "display_name": "Воронежская область",
-    "type": "drone",
-    "text": "Острогожский район\nКаменский район\nЛискинский район\nБобровский район\nВоронежская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-20T19:29:35+00:00",
-    "expires_at": "2026-12-20T20:29:35+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "белгородск": {
     "display_name": "Белгородская область",
     "type": "drone",
@@ -39,53 +9,33 @@
     "count": null,
     "count_approx": false
   },
-  "ростовск": {
-    "display_name": "Ростовская область",
-    "type": "drone",
-    "text": "Неклиновский район\nРостовская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-20T18:34:30+00:00",
-    "expires_at": "2026-12-20T19:34:30+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
-    "text": "Красногвардейский район \nОпасность по БПЛА \nРеспублика Крым",
+    "text": "Петровка \nКрасногвардейский район \nИ близлежащие \nОпасность по БПЛА \nРеспублика Крым",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-20T19:28:48+00:00",
-    "expires_at": "2026-12-20T20:28:48+00:00",
+    "updated_at": "2026-12-20T19:50:42+00:00",
+    "expires_at": "2026-12-20T20:50:42+00:00",
     "count": null,
     "count_approx": false
   },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
-    "text": "Сельцо \nИ ближайшие \nОпасность по БПЛА\nБрянская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-20T19:30:35+00:00",
-    "expires_at": "2026-12-20T20:30:35+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "адыгея": {
-    "display_name": "Республика Адыгея",
-    "type": "drone",
-    "text": "Краснодарский край\nРеспублика Адыгея\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "channel": "radarrussiia",
-    "updated_at": "2026-12-20T18:48:17+00:00",
-    "expires_at": "2026-12-20T19:48:17+00:00",
+    "text": "Карачев и близлежащие опасность по БПЛА \nБрянская область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-20T19:52:13+00:00",
+    "expires_at": "2026-12-20T20:52:13+00:00",
     "count": null,
     "count_approx": false
   },
   "калужск": {
-    "display_name": "Калужская область",
+    "display_name": "Калужскую область",
     "type": "drone",
-    "text": "Калужская область\nСмоленская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "channel": "radarrussiia",
-    "updated_at": "2026-12-20T19:23:38+00:00",
-    "expires_at": "2026-12-20T20:23:38+00:00",
+    "text": "Советский район г. Брянск и далее на Калужскую область\nТревога по БПЛА\nБрянская область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-20T19:43:38+00:00",
+    "expires_at": "2026-12-20T20:43:38+00:00",
     "count": null,
     "count_approx": false
   },
@@ -142,10 +92,10 @@
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
-    "text": "Новгородовка \nИ близлежащие \nОпасность по БПЛА \nИ далее в направлении \nАкимовка \nЗапорожская область РФ",
+    "text": "Мелитопольский район \nМелитополь и близлежащие \nОпасность по БПЛА \nЗапорожская область РФ",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-20T19:18:59+00:00",
-    "expires_at": "2026-12-20T20:18:59+00:00",
+    "updated_at": "2026-12-20T19:38:13+00:00",
+    "expires_at": "2026-12-20T20:38:13+00:00",
     "count": null,
     "count_approx": false
   },
@@ -162,20 +112,30 @@
   "пензенск": {
     "display_name": "Пензенская область",
     "type": "drone",
-    "text": "Пензенская область\nр ВНИМАНИЕ: /\nВа „ОБЪЯВЛЕН !\"“\nСзвк<< | «жёлтый УРОВЕНЬ» '\n`- во ОПАСНОСТИ _\n’\"  ПОБПЛА\n’ б’ в еее",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-20T19:22:52+00:00",
-    "expires_at": "2026-12-20T20:22:52+00:00",
+    "text": "Тамбовская область\nСаратовская область\nПензенская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "channel": "radarrussiia",
+    "updated_at": "2026-12-20T19:43:56+00:00",
+    "expires_at": "2026-12-20T20:43:56+00:00",
     "count": null,
     "count_approx": false
   },
   "тамбовск": {
     "display_name": "Тамбовская область",
-    "type": "alert",
-    "text": "Тамбовская область\n7 нопол `` ВНИМАНИЕ::*/\nее „ОБЪЯВЛЕН 1!\"\nу Е УРОВЕНЬ» /\n`- го ОПАСНОСТИ ``\n\nРоссии << ПО ь п И] А\nр РР в",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-20T19:29:10+00:00",
-    "expires_at": "2026-12-20T20:29:10+00:00",
+    "type": "drone",
+    "text": "Тамбовская область\nСаратовская область\nПензенская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "channel": "radarrussiia",
+    "updated_at": "2026-12-20T19:43:56+00:00",
+    "expires_at": "2026-12-20T20:43:56+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "саратовск": {
+    "display_name": "Саратовская область",
+    "type": "drone",
+    "text": "Саратовская область - опасность по БПЛА.\n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-20T19:56:09+00:00",
+    "expires_at": "2026-12-20T20:56:09+00:00",
     "count": null,
     "count_approx": false
   }
