@@ -1,71 +1,5 @@
 [
   {
-    "id": "LPRalarm_277128_Приморский",
-    "channel": "LPRalarm",
-    "date": "2026-12-19T19:06:01+00:00",
-    "text": "В направлении Батальное с Азовского моря ещё фиксации БПЛА \n\nВозможно уйдут на Феодосию, Приморский",
-    "type": "drone",
-    "location_name": "Приморский",
-    "region": null,
-    "lat": 52.931834,
-    "lon": 158.405383
-  },
-  {
-    "id": "kupolrussia_167411",
-    "channel": "kupolrussia",
-    "date": "2026-12-19T19:07:02+00:00",
-    "text": "Луганск \nТревога по БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_167412",
-    "channel": "kupolrussia",
-    "date": "2026-12-19T19:07:35+00:00",
-    "text": "Севастополь \nС моря с запада внимание по возможным МРШ, далее в направлении северо-запада",
-    "type": "unknown",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_167413",
-    "channel": "kupolrussia",
-    "date": "2026-12-19T19:08:09+00:00",
-    "text": "Противник готовит массовый запуск БПЛА от Днепропетровской области",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_167414",
-    "channel": "kupolrussia",
-    "date": "2026-12-19T19:08:43+00:00",
-    "text": "Желтое\nСлавяносербский МО \nТревога по БПЛА \n И далее в направлении \nЛуганск \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_167415",
-    "channel": "kupolrussia",
-    "date": "2026-12-19T19:08:44+00:00",
-    "text": "Запорожская область РФ \nТревога по БПЛА \nПринять меры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_277129",
     "channel": "LPRalarm",
     "date": "2026-12-19T19:09:00+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277662",
+    "channel": "LPRalarm",
+    "date": "2026-12-20T15:31:10+00:00",
+    "text": "Тревога по БПЛА повторно\nВалуйский МО \nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_116207",
+    "channel": "vrv_radar",
+    "date": "2026-12-20T15:31:58+00:00",
+    "text": "Таганрог и близлежащие\nРостовская область\nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Ростовская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277663",
+    "channel": "LPRalarm",
+    "date": "2026-12-20T15:34:16+00:00",
+    "text": "Валуйки \nУкрытий не покидать, идёт массированная атака БПЛА \nМеры безопасности \nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277664",
+    "channel": "LPRalarm",
+    "date": "2026-12-20T15:39:45+00:00",
+    "text": "Старобельск и близлежащие\nОтбой тревоги по БПЛА\nЛНР",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168254",
+    "channel": "kupolrussia",
+    "date": "2026-12-20T15:43:19+00:00",
+    "text": "Валуйки и близлежащие \nТревога по БПЛА сохраняется \nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168255",
+    "channel": "kupolrussia",
+    "date": "2026-12-20T15:45:28+00:00",
+    "text": "Белое и близлежащие \nОпасность по БПЛА Хорнет \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
     "lat": null,
     "lon": null
   }
