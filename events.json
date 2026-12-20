@@ -1,71 +1,5 @@
 [
   {
-    "id": "LPRalarm_277133",
-    "channel": "LPRalarm",
-    "date": "2026-12-19T19:16:01+00:00",
-    "text": "Трасса Приазовское - Приморск тревога по БПЛА по всей протяженности с севера \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_99564_От Анапа",
-    "channel": "locatorru",
-    "date": "2026-12-19T19:16:05+00:00",
-    "text": "От Анапа, Краснодарский край - БПЛА в направлении Су-Псех, Анапская, Цинобалка. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "От Анапа",
-    "region": "Краснодарский край",
-    "lat": 45.0008526,
-    "lon": 37.2855411
-  },
-  {
-    "id": "vrv_radar_115995_Темрюкский",
-    "channel": "vrv_radar",
-    "date": "2026-12-19T19:16:13+00:00",
-    "text": "Темрюкский район\nКраснодарский край\nМеры безопасности",
-    "type": "alert",
-    "location_name": "Темрюкский",
-    "region": "Краснодарский край",
-    "lat": 45.4964119,
-    "lon": 37.3098799
-  },
-  {
-    "id": "kupolrussia_167425_Темрюкский",
-    "channel": "kupolrussia",
-    "date": "2026-12-19T19:16:43+00:00",
-    "text": "Темрюкский район \nОпасность по БПЛА \nКраснодарский край",
-    "type": "drone",
-    "location_name": "Темрюкский",
-    "region": "Краснодарский край",
-    "lat": 45.4964119,
-    "lon": 37.3098799
-  },
-  {
-    "id": "kupolrussia_167426",
-    "channel": "kupolrussia",
-    "date": "2026-12-19T19:17:03+00:00",
-    "text": "Мыс Такиль \nЛенинский район \nТревога по БПЛА \nИ далее в направлении \nКерчь\nКрымский мост \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_277134",
-    "channel": "LPRalarm",
-    "date": "2026-12-19T19:18:00+00:00",
-    "text": "Керченский полуостров с Чёрного и Азовского моря опасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_277135",
     "channel": "LPRalarm",
     "date": "2026-12-19T19:18:40+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277675",
+    "channel": "LPRalarm",
+    "date": "2026-12-20T16:02:26+00:00",
+    "text": "Скадовский МО \nОпасность по БПЛА\nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277676",
+    "channel": "LPRalarm",
+    "date": "2026-12-20T16:03:21+00:00",
+    "text": "Александровск\nТепличное\nСабовка\nЮбилейное \nЛуганск\nТревога по БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168266",
+    "channel": "kupolrussia",
+    "date": "2026-12-20T16:05:08+00:00",
+    "text": "Екатериновка\n Тепличный и близлежащие \nЛНР \nопасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277677_Мелитопольский",
+    "channel": "LPRalarm",
+    "date": "2026-12-20T16:07:56+00:00",
+    "text": "Мелитополь, Мелитопольский район опасность по БПЛА",
+    "type": "drone",
+    "location_name": "Мелитопольский",
+    "region": null,
+    "lat": 59.9445151,
+    "lon": 30.3614269
+  },
+  {
+    "id": "LPRalarm_277677_Мелитополь",
+    "channel": "LPRalarm",
+    "date": "2026-12-20T16:07:56+00:00",
+    "text": "Мелитополь, Мелитопольский район опасность по БПЛА",
+    "type": "drone",
+    "location_name": "Мелитополь",
+    "region": null,
+    "lat": 55.7020859,
+    "lon": 49.1449216
+  },
+  {
+    "id": "kupolrussia_168267",
+    "channel": "kupolrussia",
+    "date": "2026-12-20T16:08:13+00:00",
+    "text": "Мелитополь \nМелитопольский район \nЗапорожская область РФ \nТревога по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
     "lat": null,
     "lon": null
   }
