@@ -1,60 +1,5 @@
 [
   {
-    "id": "LPRalarm_276911_Белгородский",
-    "channel": "LPRalarm",
-    "date": "2026-12-19T11:34:46+00:00",
-    "text": "г. Белгород и Белгородский район опасность по БПЛА сохраняется",
-    "type": "drone",
-    "location_name": "Белгородский",
-    "region": null,
-    "lat": 54.3750277,
-    "lon": 38.5167643
-  },
-  {
-    "id": "LPRalarm_276912_Валуйский",
-    "channel": "LPRalarm",
-    "date": "2026-12-19T11:35:01+00:00",
-    "text": "Валуйский район\nОпасность по БПЛА\nБелгородская область",
-    "type": "drone",
-    "location_name": "Валуйский",
-    "region": "Белгородская область",
-    "lat": 50.1632256,
-    "lon": 37.9638901
-  },
-  {
-    "id": "kupolrussia_167126",
-    "channel": "kupolrussia",
-    "date": "2026-12-19T11:35:14+00:00",
-    "text": "Белгород \nмеры безопасности \nфиксации БПЛА продолжаются",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_276913",
-    "channel": "LPRalarm",
-    "date": "2026-12-19T11:35:48+00:00",
-    "text": "Станица Луганская, Луганск и близлежащие \nТревога по БПЛА Хорнет\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_167127_Валуйский",
-    "channel": "kupolrussia",
-    "date": "2026-12-19T11:35:56+00:00",
-    "text": "Валуйки\nВалуйский район \nОпасность по БПЛА \nБелгородская область",
-    "type": "drone",
-    "location_name": "Валуйский",
-    "region": "Белгородская область",
-    "lat": 50.1632256,
-    "lon": 37.9638901
-  },
-  {
     "id": "kupolrussia_167128",
     "channel": "kupolrussia",
     "date": "2026-12-19T11:36:44+00:00",
@@ -21996,6 +21941,61 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Ульяновская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_116136",
+    "channel": "vrv_radar",
+    "date": "2026-12-20T04:48:20+00:00",
+    "text": "Самарская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Самарская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168059",
+    "channel": "kupolrussia",
+    "date": "2026-12-20T04:49:26+00:00",
+    "text": "Самарская область\n4 ( ОТБОЙ (7)\n‚27 № | ОПАСНОСТИ ПО БПЛА\n’ 4 ’ т т бб’ хХ",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Самарская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168060",
+    "channel": "kupolrussia",
+    "date": "2026-12-20T04:52:23+00:00",
+    "text": "Север\nСеверо-запад \nРеспублика Крым \nОтбой опасности БПЛА по ранее объявленным",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277434",
+    "channel": "LPRalarm",
+    "date": "2026-12-20T04:55:31+00:00",
+    "text": "Трасса Р280\nПриазовское Инзовка Приморск\nОпасность по БПЛА\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168061",
+    "channel": "kupolrussia",
+    "date": "2026-12-20T04:55:49+00:00",
+    "text": "Дорожное направление Приморск Владимировка опасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
     "lat": null,
     "lon": null
   }
