@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-20T17:01:45+00:00",
+        "last_updated": "2026-12-20T17:41:20+00:00",
+        "path_labels": [
+          "Борисовский (Белгородская область)",
+          "Грайворонский (Белгородская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.011682,
+            50.5951942
+          ],
+          [
+            35.5905721,
+            50.4309028
+          ]
+        ]
+      }
+    }
+  ]
 }
