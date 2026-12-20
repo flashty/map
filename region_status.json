@@ -9,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "луганск": {
-    "display_name": "Луганская область",
-    "type": "drone",
-    "text": "Антрацит и близлежащие\nТревога по БПЛА\nЛНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-20T04:05:53+00:00",
-    "expires_at": "2026-12-20T05:05:53+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "мордов": {
     "display_name": "Республика Мордовия",
     "type": "drone",
@@ -26,16 +16,6 @@
     "channel": "vrv_radar",
     "updated_at": "2026-12-20T04:25:37+00:00",
     "expires_at": "2026-12-20T05:25:37+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "нижегородск": {
-    "display_name": "Нижегородская область",
-    "type": "drone",
-    "text": "Нижегородская область\nм оБЪЯВЛЕН\n\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ `` ОПАСНОСТИ\n_@ ПО БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-20T04:04:03+00:00",
-    "expires_at": "2026-12-20T05:04:03+00:00",
     "count": null,
     "count_approx": false
   },
@@ -49,43 +29,13 @@
     "count": null,
     "count_approx": false
   },
-  "пензенск": {
-    "display_name": "Пензенская область",
-    "type": "drone",
-    "text": "Пензенская область \nСаратовская область\nСЕ, (ВНИМАНИЕ!\n3 ОБЪЯВЛЕН +\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’ ОПАСНОСТИ\n_@ ПО БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-20T04:11:53+00:00",
-    "expires_at": "2026-12-20T05:11:53+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "саратовск": {
-    "display_name": "Саратовская область",
-    "type": "drone",
-    "text": "Пензенская область \nСаратовская область\nСЕ, (ВНИМАНИЕ!\n3 ОБЪЯВЛЕН +\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ ’ ОПАСНОСТИ\n_@ ПО БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-20T04:11:53+00:00",
-    "expires_at": "2026-12-20T05:11:53+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "ставропольск": {
-    "display_name": "Ставропольский край",
-    "type": "alert",
-    "text": "Ставропольский край\n7 нопол `` ВНИМАНИЕ::*/\nее „ОБЪЯВЛЕН 1!\"\nу Е УРОВЕНЬ» /\n`- го ОПАСНОСТИ ``\n\nРоссии << ПО ь п И] А\nр РР в",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-20T04:43:23+00:00",
-    "expires_at": "2026-12-20T05:43:23+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "краснодарск": {
     "display_name": "Краснодарский край",
     "type": "drone",
-    "text": "Темрюкский район\nТревога по Бпла сохраняется\nКраснодарский край\nЕщё фиксации с моря",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-20T04:43:47+00:00",
-    "expires_at": "2026-12-20T05:43:47+00:00",
+    "text": "Анапский район\nКраснодарский край\nЕщё фиксация БПЛА",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-20T05:15:05+00:00",
+    "expires_at": "2026-12-20T06:15:05+00:00",
     "count": null,
     "count_approx": false
   }
