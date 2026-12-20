@@ -35,6 +35,31 @@
       "type": "Feature",
       "properties": {
         "type": "drone",
+        "started_at": "2026-12-20T00:27:22+00:00",
+        "last_updated": "2026-12-20T00:51:50+00:00",
+        "path_labels": [
+          "Динской (Краснодарский край)",
+          "Таманский (Краснодарский край)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.7762283,
+            45.3846223
+          ],
+          [
+            36.7855918,
+            45.1477141
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
         "started_at": "2026-12-20T00:43:37+00:00",
         "last_updated": "2026-12-20T00:43:37+00:00",
         "path_labels": [
