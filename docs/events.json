@@ -1,71 +1,5 @@
 [
   {
-    "id": "LPRalarm_276901",
-    "channel": "LPRalarm",
-    "date": "2026-12-19T11:12:34+00:00",
-    "text": "Горловка Енакиево ДНР и близлежащие ракетная опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_276902",
-    "channel": "LPRalarm",
-    "date": "2026-12-19T11:13:24+00:00",
-    "text": "Горловка и близлежащие \nТревога по БПЛА, в том числе и на электротяге \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_276903",
-    "channel": "LPRalarm",
-    "date": "2026-12-19T11:15:07+00:00",
-    "text": "Белокуракино и близлежащие \nОпасность по БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_167119",
-    "channel": "kupolrussia",
-    "date": "2026-12-19T11:19:28+00:00",
-    "text": "Белгородский МО \nБелгородская область \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_276904_Белгородский",
-    "channel": "LPRalarm",
-    "date": "2026-12-19T11:19:54+00:00",
-    "text": "Белгородский район\nОпасность по БПЛА сохраняется",
-    "type": "drone",
-    "location_name": "Белгородский",
-    "region": null,
-    "lat": 54.3750277,
-    "lon": 38.5167643
-  },
-  {
-    "id": "LPRalarm_276905",
-    "channel": "LPRalarm",
-    "date": "2026-12-19T11:22:29+00:00",
-    "text": "Золотарёвка в направлении Лисичанск БПЛА\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_276906",
     "channel": "LPRalarm",
     "date": "2026-12-19T11:23:19+00:00",
@@ -21998,5 +21932,71 @@
     "region": "Донецкая область",
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "kupolrussia_168050",
+    "channel": "kupolrussia",
+    "date": "2026-12-20T04:16:40+00:00",
+    "text": "Авдеевка \nДонецк и близлежащие \nТревога по БПЛА \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168051",
+    "channel": "kupolrussia",
+    "date": "2026-12-20T04:17:18+00:00",
+    "text": "Анапа\nТревога по БПЛА сохраняется \nКраснодарский край",
+    "type": "drone",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168052",
+    "channel": "kupolrussia",
+    "date": "2026-12-20T04:22:31+00:00",
+    "text": "Керчь \nМеры безопасности \nРеспублика Крым",
+    "type": "alert",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277429",
+    "channel": "LPRalarm",
+    "date": "2026-12-20T04:24:42+00:00",
+    "text": "Пантелеймоновка, Ясиноватая, Макеевка, Харцызск и близлежащие \nОпасность по БПЛА  \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277430",
+    "channel": "LPRalarm",
+    "date": "2026-12-20T04:25:37+00:00",
+    "text": "Керченский полуостров \nКерчь\nКрымский мост \nТревога по БПЛА сохраняется в т.ч. реактивным",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_116131_Атюрьевский",
+    "channel": "vrv_radar",
+    "date": "2026-12-20T04:25:37+00:00",
+    "text": "Атюрьевский район\nРеспублика Мордовия\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Атюрьевский",
+    "region": "Республика Мордовия",
+    "lat": 54.3061001,
+    "lon": 43.311772
   }
 ]
