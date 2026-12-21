@@ -1,60 +1,5 @@
 [
   {
-    "id": "vrv_radar_116146",
-    "channel": "vrv_radar",
-    "date": "2026-12-20T05:31:17+00:00",
-    "text": "Воронежская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Воронежская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_116147",
-    "channel": "vrv_radar",
-    "date": "2026-12-20T05:31:22+00:00",
-    "text": "Нижегородская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Нижегородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_168070_Славянский",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T05:31:44+00:00",
-    "text": "Славянский район \nОпасность по БПЛА сохраняется \nКраснодарский край",
-    "type": "drone",
-    "location_name": "Славянский",
-    "region": "Краснодарский край",
-    "lat": 44.6922114,
-    "lon": 40.5186028
-  },
-  {
-    "id": "vrv_radar_116148",
-    "channel": "vrv_radar",
-    "date": "2026-12-20T05:32:00+00:00",
-    "text": "Республика Марий Эл\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Марий",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_116149",
-    "channel": "vrv_radar",
-    "date": "2026-12-20T05:32:08+00:00",
-    "text": "Республика Татарстан\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Татарстан",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "vrv_radar_116150",
     "channel": "vrv_radar",
     "date": "2026-12-20T05:34:30+00:00",
@@ -21996,6 +21941,61 @@
     "type": "drone",
     "location_name": null,
     "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "radar_plus_bpla_16811",
+    "channel": "radar_plus_bpla",
+    "date": "2026-12-21T14:31:09+00:00",
+    "text": "Новых оповещений пока не поступало.\n\nПри возникновении непосредственной угрозы оповестим немедленно.\n\nБерегите себя и своих близких!",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278116",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T14:31:24+00:00",
+    "text": "Петровское и близлежащие\nОпасность по БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_116334",
+    "channel": "vrv_radar",
+    "date": "2026-12-21T14:34:51+00:00",
+    "text": "📡 Точные данные 24/7 — благодаря каждому из вас.\n\nМы не зарабатываем на безопасности, мы помогаем её обеспечить.\n\n🙌 Спасибо всем, кто ценит наш труд. Ваша поддержка помогает нам быть в строю каждую ночь.\n\nПоддержать канал: 👉 https://clck.ru/3VgBJu",
+    "type": "alert",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168766",
+    "channel": "kupolrussia",
+    "date": "2026-12-21T14:44:52+00:00",
+    "text": "Черниговка \nИ далее в направлении \nЗеленовка \nМариновка\nПриморск \nФиксации БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278117",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T14:44:57+00:00",
+    "text": "Старобельск и близлежащие\nТревога по БПЛА Хорнет\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
     "lat": null,
     "lon": null
   }
