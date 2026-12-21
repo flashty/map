@@ -1,35 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "type": "drone",
-        "started_at": "2026-12-21T11:57:59+00:00",
-        "last_updated": "2026-12-21T12:41:34+00:00",
-        "path_labels": [
-          "Калининский (Краснодарский край)",
-          "Азов",
-          "Таганрог"
-        ]
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            39.294868,
-            46.694134
-          ],
-          [
-            39.4259657,
-            47.1139219
-          ],
-          [
-            38.928362,
-            47.215495
-          ]
-        ]
-      }
-    }
-  ]
+  "features": []
 }
