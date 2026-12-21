@@ -1,82 +1,5 @@
 [
   {
-    "id": "kupolrussia_168056",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T04:41:38+00:00",
-    "text": "Кучугуры \nАхтанизовская\nФонталовская\nГолубицкая и близлежащие \nОпасность по БПЛА с моря\nПовторно \nКраснодарский край",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_277432",
-    "channel": "LPRalarm",
-    "date": "2026-12-20T04:41:52+00:00",
-    "text": "Отбой авиационной ракетной бомбовой опасности по всем ранее объявленным",
-    "type": "all_clear",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_116134_Анапский",
-    "channel": "vrv_radar",
-    "date": "2026-12-20T04:42:21+00:00",
-    "text": "Анапский район\nКраснодарский край\nЕщё сбитие БПЛА",
-    "type": "all_clear",
-    "location_name": "Анапский",
-    "region": "Краснодарский край",
-    "lat": 45.0702704,
-    "lon": 37.755292
-  },
-  {
-    "id": "kupolrussia_168057",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T04:43:23+00:00",
-    "text": "Ставропольский край\n7 нопол `` ВНИМАНИЕ::*/\nее „ОБЪЯВЛЕН 1!\"\nу Е УРОВЕНЬ» /\n`- го ОПАСНОСТИ ``\n\nРоссии << ПО ь п И] А\nр РР в",
-    "type": "alert",
-    "location_name": null,
-    "region": "Ставропольский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_277433_Темрюкский",
-    "channel": "LPRalarm",
-    "date": "2026-12-20T04:43:47+00:00",
-    "text": "Темрюкский район\nТревога по Бпла сохраняется\nКраснодарский край\nЕщё фиксации с моря",
-    "type": "drone",
-    "location_name": "Темрюкский",
-    "region": "Краснодарский край",
-    "lat": 45.4964119,
-    "lon": 37.3098799
-  },
-  {
-    "id": "vrv_radar_116135",
-    "channel": "vrv_radar",
-    "date": "2026-12-20T04:44:40+00:00",
-    "text": "Ульяновская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Ульяновская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_168058",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T04:45:06+00:00",
-    "text": "Ульяновская область\n4 ( ОТБОЙ (7)\n‚27 № | ОПАСНОСТИ ПО БПЛА\n’ 4 ’ т т бб’ хХ",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Ульяновская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "vrv_radar_116136",
     "channel": "vrv_radar",
     "date": "2026-12-20T04:48:20+00:00",
@@ -21996,6 +21919,83 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "radar_plus_bpla_16809",
+    "channel": "radar_plus_bpla",
+    "date": "2026-12-21T13:02:15+00:00",
+    "text": "⁣На данный момент вражеских БПЛА не фиксируем в воздушном пространстве России.\n\nВ случае фиксаций - оповестим.\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278099",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T13:06:39+00:00",
+    "text": "Трасса  Краснореченское - Голубовка - Верхняя Покровка\nОпасность по БПЛА Хорнет\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168752",
+    "channel": "kupolrussia",
+    "date": "2026-12-21T13:07:27+00:00",
+    "text": "Ровеньки\nСвердловск и близлежащие \nЛНР \nопасность по БПЛА \nособое внимание трассы",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278100",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T13:07:45+00:00",
+    "text": "Ровеньки и близлежащие\nТревога по БПЛА сохраняется и далее возможно в направлении Свердловск\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168753",
+    "channel": "kupolrussia",
+    "date": "2026-12-21T13:08:57+00:00",
+    "text": "Феодосия \nУчения \nРеспублика Крым",
+    "type": "unknown",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168754",
+    "channel": "kupolrussia",
+    "date": "2026-12-21T13:13:10+00:00",
+    "text": "Трасса Счастье - Новоайдар \nЛНР \nопасность по БПЛА на электро тяге",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278101",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T13:14:59+00:00",
+    "text": "Новоайдар - Счастье ЛНР \nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
     "lat": null,
     "lon": null
   }
