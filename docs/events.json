@@ -1,71 +1,5 @@
 [
   {
-    "id": "kupolrussia_167958_Темрюкский",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T01:38:32+00:00",
-    "text": "Пересыпь \nИ далее в направлении Ахтанизовская \nСоленый\nТемрюкский район \nТревога по БПЛА \nКраснодарский край",
-    "type": "drone",
-    "location_name": "Темрюкский",
-    "region": "Краснодарский край",
-    "lat": 45.4964119,
-    "lon": 37.3098799
-  },
-  {
-    "id": "kupolrussia_167959_Таманский",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T01:41:29+00:00",
-    "text": "Старотитаровская\nСенной \nВиноградный и далее в направлении Таманский, Тамань тревога по БПЛА \nКраснодарский край",
-    "type": "drone",
-    "location_name": "Таманский",
-    "region": "Краснодарский край",
-    "lat": 45.1477141,
-    "lon": 36.7855918
-  },
-  {
-    "id": "LPRalarm_277375",
-    "channel": "LPRalarm",
-    "date": "2026-12-20T01:41:31+00:00",
-    "text": "ЛДНР\nЗапорожская область РФ\nАвиационная ракетная бомбовая опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_167960",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T01:41:36+00:00",
-    "text": "Ахтанизовская \nСтаротитаровская \nВиноградный \nИ близлежащие \nКраснодарский край \nТревога по БПЛА \nИ далее в направлении\nТамань \nКрымский мост",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_167961",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T01:43:27+00:00",
-    "text": "ЛДНР \nЗапорожская область РФ \nАвиационная ракетно-бомбовая опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_167962",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T01:43:37+00:00",
-    "text": "Курортное\nБондаренково\nКерчь \nКрымский Мост \nРакетная опасность \nРеспублика Крым",
-    "type": "missile",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_277376",
     "channel": "LPRalarm",
     "date": "2026-12-20T01:43:40+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168686",
+    "channel": "kupolrussia",
+    "date": "2026-12-21T08:45:45+00:00",
+    "text": "Новоалексеевка\nХерсонская область РФ\nБПЛА над Московской трассой ищет цель",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277984",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T08:46:55+00:00",
+    "text": "Ещё фиксации БПЛА Новоалексеевка \n\nВесь транспорт в районе меры безопасности!",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277985_Чонгар",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T08:48:29+00:00",
+    "text": "Новоалексеевка - Геническ \nНовоалексеевка - Акимовка \nНовоалексеевка - Чонгар, АПП Джанкой \n\nТрассы тревога по БПЛА Хорнет. Ищут цели",
+    "type": "drone",
+    "location_name": "Чонгар",
+    "region": null,
+    "lat": 58.3597623,
+    "lon": 60.0444713
+  },
+  {
+    "id": "kupolrussia_168687",
+    "channel": "kupolrussia",
+    "date": "2026-12-21T08:51:28+00:00",
+    "text": "Новоалексеевка Херсонская область РФ с Новотроицка БПЛА направление Московская трасса",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277986",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T08:51:47+00:00",
+    "text": "Телпичное - Металлист и близлежащие\nОпасность по БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277987",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T08:53:18+00:00",
+    "text": "Обстановку на трассе Новороссия и вспомогательные дороги отслеживайте в наших каналах по Херсонской и Запорожской области РФ \n\n\nТГ:\nhttps://t.me/lpr1_Kherson_alarm\n\nMAX:\nhttps://max.ru/join/m8G4WK26u_2bRwnse9RLm6qbeNPLtWHlpaAoR0Z9WvU\n\nС Уважением, команда LPR тревог \n📡",
+    "type": "unknown",
+    "location_name": null,
+    "region": "Запорожской области",
     "lat": null,
     "lon": null
   }
