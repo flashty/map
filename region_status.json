@@ -1,14 +1,4 @@
 {
-  "ставропольск": {
-    "display_name": "Ставропольский край",
-    "type": "drone",
-    "text": "Невинномысск\nСтавропольский край\n3 оБЪЯВЛЕН\n\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ `` ОПАСНОСТИ\n_@ ПО БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-21T02:24:50+00:00",
-    "expires_at": "2026-12-21T03:24:50+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "адыгея": {
     "display_name": "Республика Адыгея",
     "type": "alert",
@@ -16,6 +6,16 @@
     "channel": "vrv_radar",
     "updated_at": "2026-12-21T03:06:20+00:00",
     "expires_at": "2026-12-21T04:06:20+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "северн": {
+    "display_name": "Республика Северная",
+    "type": "alert",
+    "text": "Моздок \nМоздокский район\nРеспублика Северная Осетия — Алания\nМеры безопасности\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "channel": "radarrussiia",
+    "updated_at": "2026-12-21T03:18:56+00:00",
+    "expires_at": "2026-12-21T04:18:56+00:00",
     "count": null,
     "count_approx": false
   }
