@@ -2,30 +2,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Счастье, Луганск и близлежащие\nОпасность по БПЛА с СЗ\nЛНР",
+    "text": "Трасса Малониколаевка - Успенка\nТревога по БПЛА\nЛНР",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-21T07:23:38+00:00",
-    "expires_at": "2026-12-21T08:23:38+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "брянск": {
-    "display_name": "Брянская область",
-    "type": "shelling",
-    "text": "Белая Берёзка обстрел, срочно в укрытия! Меры безопасности \nБрянская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-21T07:23:27+00:00",
-    "expires_at": "2026-12-21T08:23:27+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "белгородск": {
-    "display_name": "Белгородской области",
-    "type": "drone",
-    "text": "С. Покровка Ивнянского района Белгородской области, \nФиксация БПЛА в направлении Корочанского района",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-21T06:46:14+00:00",
-    "expires_at": "2026-12-21T07:46:14+00:00",
+    "updated_at": "2026-12-21T07:46:07+00:00",
+    "expires_at": "2026-12-21T08:46:07+00:00",
     "count": null,
     "count_approx": false
   },
@@ -46,6 +26,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-21T07:26:20+00:00",
     "expires_at": "2026-12-21T08:26:20+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "орловск": {
+    "display_name": "Орловская область",
+    "type": "drone",
+    "text": "Орловская область \nОпасность по БПЛА",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-21T07:42:35+00:00",
+    "expires_at": "2026-12-21T08:42:35+00:00",
     "count": null,
     "count_approx": false
   }
