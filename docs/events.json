@@ -1,60 +1,5 @@
 [
   {
-    "id": "vrv_radar_116112_Анапский",
-    "channel": "vrv_radar",
-    "date": "2026-12-20T03:04:46+00:00",
-    "text": "Анапский район\nКраснодарский край\nЕщё сбитие БПЛА",
-    "type": "all_clear",
-    "location_name": "Анапский",
-    "region": "Краснодарский край",
-    "lat": 45.0702704,
-    "lon": 37.755292
-  },
-  {
-    "id": "kupolrussia_168019",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T03:05:28+00:00",
-    "text": "Семисотка \nИ далее в направлении \nФеодосийский залив \nТревога по БПЛА \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_116113_Анапский",
-    "channel": "vrv_radar",
-    "date": "2026-12-20T03:06:54+00:00",
-    "text": "Анапский район\nКраснодарский край\nРабота ПВО по БПЛА",
-    "type": "drone",
-    "location_name": "Анапский",
-    "region": "Краснодарский край",
-    "lat": 45.0702704,
-    "lon": 37.755292
-  },
-  {
-    "id": "kupolrussia_168020",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T03:07:38+00:00",
-    "text": "Темрюк \nТревога по БПЛА \nВ том числе реактивным \nОт Голубицкая \nКраснодарский край",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_116114",
-    "channel": "vrv_radar",
-    "date": "2026-12-20T03:07:41+00:00",
-    "text": "Республика Башкортостан\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Башкортостан",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_277408",
     "channel": "LPRalarm",
     "date": "2026-12-20T03:07:43+00:00",
@@ -21996,6 +21941,61 @@
     "type": "drone",
     "location_name": null,
     "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168732",
+    "channel": "kupolrussia",
+    "date": "2026-12-21T11:17:13+00:00",
+    "text": "Курская область и близлежащие\nЛДНР\nОтбой авиационной, ракетной, бомбовой опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278050",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T11:21:09+00:00",
+    "text": "Трасса Сватово - Кременная - Рубежное \nОпасность по БПЛА Хорнет\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278051",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T11:26:58+00:00",
+    "text": "Запад Новокраснянки ещё один БПЛА ударного типа. Предположительно на старлинке\nКременской МО\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278052",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T11:28:00+00:00",
+    "text": "Курская область и близлежащие отбой авиационной ракетной бомбовой опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_168733",
+    "channel": "kupolrussia",
+    "date": "2026-12-21T11:29:28+00:00",
+    "text": "Опасность по БПЛА и ФПВ на участке трассы р—280 Акимовка- Мелитополь, Мелитополь-Владимировка, Владимировка-Приморск, Приморск-Бердянск, Бердянск-Червоное Поле \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
     "lat": null,
     "lon": null
   }
