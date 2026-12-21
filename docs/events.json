@@ -1,60 +1,5 @@
 [
   {
-    "id": "kupolrussia_167910",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T00:35:33+00:00",
-    "text": "Севастополь и близлежащие \nТревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_277342",
-    "channel": "LPRalarm",
-    "date": "2026-12-20T00:36:33+00:00",
-    "text": "Севастополь и близлежащие\nТревога по БПЛА с моря",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_167911",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T00:36:52+00:00",
-    "text": "Красногвардейский район \nМарьяновка и близлежащие \nОпасность по БПЛА \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_277343",
-    "channel": "LPRalarm",
-    "date": "2026-12-20T00:37:22+00:00",
-    "text": "Красногвардейский район\nОпасность по БПЛА сохраняется\nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_167912",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T00:37:27+00:00",
-    "text": "Керчь\nКерченский полуостров \nКрымский мост \nТревога по БПЛА сохраняется \nВ том числе реактивным",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_277344",
     "channel": "LPRalarm",
     "date": "2026-12-20T00:38:25+00:00",
@@ -21998,5 +21943,60 @@
     "region": null,
     "lat": 59.8187845,
     "lon": 30.1260769
+  },
+  {
+    "id": "kupolrussia_168656",
+    "channel": "kupolrussia",
+    "date": "2026-12-21T06:16:18+00:00",
+    "text": "дорога Акимовка - Приазовское\nЗапорожская область РФ \nопасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277930",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T06:17:02+00:00",
+    "text": "Трасса Р280\nУчасток Акимовка- Приазовское\nОпасность по БПЛА\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277931",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T06:18:27+00:00",
+    "text": "Мелитополь\nМелитопольский район\nОпасность по БПЛА\nАкимовка - Мелитополь в тч объездная - Приазовское\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277932",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T06:24:01+00:00",
+    "text": "Белая Берёзка меры безопасности\nБрянская область",
+    "type": "alert",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_277933",
+    "channel": "LPRalarm",
+    "date": "2026-12-21T06:27:18+00:00",
+    "text": "Трасса Дебальцево - Алчевск\nТревога по БПЛА\nЛДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
   }
 ]
