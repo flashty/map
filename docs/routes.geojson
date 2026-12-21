@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-21T07:44:13+00:00",
+        "last_updated": "2026-12-21T08:11:28+00:00",
+        "path_labels": [
+          "Болхов",
+          "Орёл"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.002232,
+            53.448994
+          ],
+          [
+            36.0642127,
+            52.9709262
+          ]
+        ]
+      }
+    }
+  ]
 }
