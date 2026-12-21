@@ -1,30 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "type": "drone",
-        "started_at": "2026-12-21T16:40:37+00:00",
-        "last_updated": "2026-12-21T17:11:42+00:00",
-        "path_labels": [
-          "Прибрежное",
-          "Наумовка"
-        ]
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            20.6234312,
-            54.7020927
-          ],
-          [
-            20.7036191,
-            54.878663
-          ]
-        ]
-      }
-    }
-  ]
+  "features": []
 }
