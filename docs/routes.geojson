@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-21T11:57:59+00:00",
+        "last_updated": "2026-12-21T12:23:14+00:00",
+        "path_labels": [
+          "Калининский (Краснодарский край)",
+          "Азов"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.294868,
+            46.694134
+          ],
+          [
+            39.4259657,
+            47.1139219
+          ]
+        ]
+      }
+    }
+  ]
 }
