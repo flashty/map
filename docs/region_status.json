@@ -1,14 +1,4 @@
 {
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "Лазурное \nСкадовский район \nХерсонская область РФ \nТревога по БПЛА \nИ далее в направлении \nЧерноморский \nРаздольненский район \nРеспублика Крым",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-22T03:08:28+00:00",
-    "expires_at": "2026-12-22T04:08:28+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
@@ -36,6 +26,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-22T03:44:56+00:00",
     "expires_at": "2026-12-22T04:44:56+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "От Горское в направлении Луганск БПЛА \nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-22T04:08:38+00:00",
+    "expires_at": "2026-12-22T05:08:38+00:00",
     "count": null,
     "count_approx": false
   }
