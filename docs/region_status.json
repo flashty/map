@@ -22,10 +22,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Белокуракино и близлежащие\nТревога по БПЛА\nЛНР",
+    "text": "От Фащевки в направлении Красный Кут, Вахрушево\nФиксация БПЛА\nЛНР",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-22T04:58:43+00:00",
-    "expires_at": "2026-12-22T05:58:43+00:00",
+    "updated_at": "2026-12-22T05:02:47+00:00",
+    "expires_at": "2026-12-22T06:02:47+00:00",
     "count": null,
     "count_approx": false
   },
@@ -36,6 +36,26 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-22T04:51:11+00:00",
     "expires_at": "2026-12-22T05:51:11+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Белгородский район\nТревога по Бпла\nБелгородская область",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-22T05:11:50+00:00",
+    "expires_at": "2026-12-22T06:11:50+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "орловск": {
+    "display_name": "Орловская область",
+    "type": "drone",
+    "text": "Орловская область \nОпасность по БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-22T05:10:58+00:00",
+    "expires_at": "2026-12-22T06:10:58+00:00",
     "count": null,
     "count_approx": false
   }
