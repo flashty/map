@@ -1,93 +1,5 @@
 [
   {
-    "id": "LPRalarm_277847_Володарское",
-    "channel": "LPRalarm",
-    "date": "2026-12-20T21:34:21+00:00",
-    "text": "Мангуш, Володарское, Мариуполь и далее на Новоазовск, Азовское море, Таганрог и близлежащие \n\nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": "Володарское",
-    "region": null,
-    "lat": 57.0848472,
-    "lon": 37.0682192
-  },
-  {
-    "id": "kupolrussia_168497",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T21:34:58+00:00",
-    "text": "Ялта ДНР \nМариуполь и близлежащие \nТревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_168498",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T21:35:31+00:00",
-    "text": "Бердянск \nТревога по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_277848",
-    "channel": "LPRalarm",
-    "date": "2026-12-20T21:35:48+00:00",
-    "text": "Светлодарск, Дебальцево, Углегорск, Енакиево и близлежащие \nТак же фиксации, меры безопасности \nДНР",
-    "type": "alert",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_168499",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T21:35:59+00:00",
-    "text": "Зоринск \nИ далее в направлении \nАлчевск \nЛутугино \nТревога по БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_277849",
-    "channel": "LPRalarm",
-    "date": "2026-12-20T21:36:28+00:00",
-    "text": "Юг ЛНР\nТревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_277850",
-    "channel": "LPRalarm",
-    "date": "2026-12-20T21:36:39+00:00",
-    "text": "Черноморский район Республика Крым с северо-востока от Железный Порт Скадовский район \n\nФиксация ракеты или реактивного БПЛА",
-    "type": "missile",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_168500",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T21:38:55+00:00",
-    "text": "Приазовье\nКраснодарский край \nРостовская область \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_277851",
     "channel": "LPRalarm",
     "date": "2026-12-20T21:39:26+00:00",
@@ -21996,6 +21908,94 @@
     "type": "drone",
     "location_name": null,
     "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278496",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T05:47:36+00:00",
+    "text": "Трасса Р280\nАкимовка Мелитополь, объездная Мелитополь Приазовское Инзовка Приморск Луначарское Осипенко Червоное Поле\nОпасность по БПЛА\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278497",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T05:52:56+00:00",
+    "text": "Белогоровка ЛНР - Лисичанск\nОпасность по БПЛА\n\n181 Обстановка 🟢 Чат | Обратная связь",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278498",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T05:53:48+00:00",
+    "text": "Белая Берёзка обстрел\nБрянская область\nМеры безопасности",
+    "type": "shelling",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169208",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T05:54:17+00:00",
+    "text": "Белая Березка \nПринять меры безопасности \nБрянская область",
+    "type": "alert",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278499",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T05:55:07+00:00",
+    "text": "Старобельск Евсуг Беловодск\nОпасность по БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169209",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T05:57:46+00:00",
+    "text": "Север Бердянска рн Андреевки фиксации БПЛА курсом Юго-Восток.\nПринять меры безопасности \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278500",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T05:58:19+00:00",
+    "text": "Бердянск, Луначарское Осипенко \nОпасность по БПЛА от Андреевки\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278501",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T06:00:13+00:00",
+    "text": "Артёмовск- Отрадовка\nОпасность по БПЛА\nЛДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
