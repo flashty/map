@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-22T10:35:32+00:00",
+        "last_updated": "2026-12-22T11:10:44+00:00",
+        "path_labels": [
+          "Белгородский (Белгородская область)",
+          "Шебекинский (Белгородская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.5762397,
+            50.5939358
+          ],
+          [
+            36.8728034,
+            50.438988
+          ]
+        ]
+      }
+    }
+  ]
 }
