@@ -1,82 +1,5 @@
 [
   {
-    "id": "kupolrussia_168555_Ейский",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T22:43:09+00:00",
-    "text": "Ещё фиксации БПЛА в направлении \nЕйский район \nКраснодарский край",
-    "type": "drone",
-    "location_name": "Ейский",
-    "region": "Краснодарский край",
-    "lat": 46.6101533,
-    "lon": 39.2410083
-  },
-  {
-    "id": "LPRalarm_277879",
-    "channel": "LPRalarm",
-    "date": "2026-12-20T22:45:42+00:00",
-    "text": "Новопсковский МО\nТревога по БПЛА\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_168556",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T22:46:39+00:00",
-    "text": "Восточнее Инзовки \nИ далее в направлении восток \nТревога по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_168557",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T22:48:10+00:00",
-    "text": "Бердянск с Севара \nИ далее в направлении Юга \nТревога по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_116236_Чертковский",
-    "channel": "vrv_radar",
-    "date": "2026-12-20T22:49:00+00:00",
-    "text": "Чертковский район\nРостовская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Чертковский",
-    "region": "Ростовская область",
-    "lat": 49.4049606,
-    "lon": 40.6115668
-  },
-  {
-    "id": "LPRalarm_277880",
-    "channel": "LPRalarm",
-    "date": "2026-12-20T22:49:10+00:00",
-    "text": "Бердянск и близлежащие. Тревога по БПЛА сохраняется.\nПродолжаются фиксации в направлении Азовского моря\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_116237_Шахты",
-    "channel": "vrv_radar",
-    "date": "2026-12-20T22:50:43+00:00",
-    "text": "Шахты\nРостовская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Шахты",
-    "region": "Ростовская область",
-    "lat": 47.7094622,
-    "lon": 40.2154859
-  },
-  {
     "id": "vrv_radar_116238_Куйбышевский",
     "channel": "vrv_radar",
     "date": "2026-12-20T22:50:56+00:00",
@@ -21996,6 +21919,83 @@
     "type": "drone",
     "location_name": null,
     "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169260_Севский",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T10:24:26+00:00",
+    "text": "Севский район \nБрянская область \nопасность по БПЛА",
+    "type": "drone",
+    "location_name": "Севский",
+    "region": "Брянская область",
+    "lat": 52.0922416,
+    "lon": 34.4204983
+  },
+  {
+    "id": "kupolrussia_169261",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T10:24:50+00:00",
+    "text": "Донецк\nДНР\nРакетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169262",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T10:25:19+00:00",
+    "text": "Орловская область \nвнимание по БПЛА от Брянской области",
+    "type": "drone",
+    "location_name": null,
+    "region": "Орловская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278596",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T10:26:19+00:00",
+    "text": "Донецк ДНР ракетная опасность и близлежащие",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278597",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T10:26:38+00:00",
+    "text": "Скадовск\nСкадовский район \nОтбой по БПЛА Хорнет\nХерсонская область РФ",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278598",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T10:27:10+00:00",
+    "text": "Стык Курской и Брянской области в направлении Орловской области опасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278599",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T10:28:31+00:00",
+    "text": "Каланчак, Чаплынка с севера внимание по БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
     "lat": null,
     "lon": null
   }
