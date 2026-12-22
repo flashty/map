@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-22T06:30:33+00:00",
+        "last_updated": "2026-12-22T06:57:27+00:00",
+        "path_labels": [
+          "Обоянский (Курская область)",
+          "Краснояружский (Белгородская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.0784146,
+            51.2346254
+          ],
+          [
+            35.5718561,
+            50.8175551
+          ]
+        ]
+      }
+    }
+  ]
 }
