@@ -9,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "drone",
-    "text": "От Константиновка ДНР в направлении южнее Лисичанск, на примерно Брянка, Первомайск \n\nФиксации БПЛА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-22T21:49:27+00:00",
-    "expires_at": "2026-12-22T22:49:27+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "ивановск": {
     "display_name": "Ивановская область",
     "type": "drone",
@@ -26,16 +16,6 @@
     "channel": "vrv_radar",
     "updated_at": "2026-12-22T22:40:51+00:00",
     "expires_at": "2026-12-22T23:40:51+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "рязанск": {
-    "display_name": "Рязанская область",
-    "type": "drone",
-    "text": "Пителино, Ермишь, Кадом, Рязанская область - внимание по пролётам БПЛА в сторону Выксунского района, Кулебакского района, Навашинского района, Нижегородской области. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-22T21:49:48+00:00",
-    "expires_at": "2026-12-22T22:49:48+00:00",
     "count": null,
     "count_approx": false
   },
@@ -109,26 +89,6 @@
     "count": null,
     "count_approx": false
   },
-  "брянск": {
-    "display_name": "Брянская область",
-    "type": "drone",
-    "text": "Брянская область, тревога по БПЛА сохраняется.\nЛетит много. Вся область.\nМеры безопасности",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-22T21:58:13+00:00",
-    "expires_at": "2026-12-22T22:58:13+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "вся": {
-    "display_name": "Вся область",
-    "type": "drone",
-    "text": "Брянская область, тревога по БПЛА сохраняется.\nЛетит много. Вся область.\nМеры безопасности",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-22T21:58:13+00:00",
-    "expires_at": "2026-12-22T22:58:13+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "херсонск": {
     "display_name": "Херсонская область",
     "type": "drone",
@@ -149,16 +109,6 @@
     "count": null,
     "count_approx": false
   },
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "В направлении Бухта Очеретай фиксация БПЛА с моря и далее \nОленевка \nТарханкут \nРеспублика Крым",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-22T22:42:56+00:00",
-    "expires_at": "2026-12-22T23:42:56+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "-": {
     "display_name": "Республика -",
     "type": "drone",
@@ -172,10 +122,10 @@
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
-    "text": "Токмакский район \nТокмак и близлежащие \nОпасность по БПЛА \nЗапорожская область РФ",
+    "text": "Приморский Посад \nСтрогановка и близлежащие \nОпасность по БПЛА \nЗапорожская область РФ",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-22T22:22:59+00:00",
-    "expires_at": "2026-12-22T23:22:59+00:00",
+    "updated_at": "2026-12-22T23:00:55+00:00",
+    "expires_at": "2026-12-23T00:00:55+00:00",
     "count": null,
     "count_approx": false
   },
@@ -186,6 +136,46 @@
     "channel": "locatorru",
     "updated_at": "2026-12-22T22:42:52+00:00",
     "expires_at": "2026-12-22T23:42:52+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Луганск \nТревога по БПЛА \nНад городом\nЛНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-22T23:01:18+00:00",
+    "expires_at": "2026-12-23T00:01:18+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "ростовск": {
+    "display_name": "Ростовская область",
+    "type": "drone",
+    "text": "Донецк Ростовская область, Каменск-Шахтинский, Гуково, Новошахтинск, Шахты, Красный Сулин \n\nИ близлежащие внимание по БПЛА от ЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-22T22:48:08+00:00",
+    "expires_at": "2026-12-22T23:48:08+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "московск": {
+    "display_name": "Московская область",
+    "type": "drone",
+    "text": "ГО Коломна\nМосковская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-22T22:56:38+00:00",
+    "expires_at": "2026-12-22T23:56:38+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "крым": {
+    "display_name": "Республика Крым",
+    "type": "drone",
+    "text": "Черноморское - Межводное\nОпасность по БПЛА \nРеспублика Крым",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-22T22:59:54+00:00",
+    "expires_at": "2026-12-22T23:59:54+00:00",
     "count": null,
     "count_approx": false
   }
