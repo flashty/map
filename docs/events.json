@@ -1,71 +1,5 @@
 [
   {
-    "id": "kupolrussia_168521",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T21:57:49+00:00",
-    "text": "Новощербиновская\nСтароминская и близлежащие \nОпасность по БПЛА \nКраснодарский край",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_168522",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T21:58:33+00:00",
-    "text": "ЛНР. Угроза атаки БПЛА. \nВ границах муниципальных округов: Краснодонский, Лутугинский, Славяносербский, и городов Луганск, Брянка, Кировск, Стаханов, Первомайск",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_168523",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T21:59:53+00:00",
-    "text": "Ясенская\nКопанская\nЕйск и близлежащие \nТревога по БПЛА \nКраснодарский край",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_168524",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T22:00:17+00:00",
-    "text": "Мариуполь и близлежащие \nТревога по БПЛА сохраняется \nМеры безопасности \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_168525",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T22:01:11+00:00",
-    "text": "Таганрогский залив \nТаганрог \nАзов\nБатайск и близлежащие \nОпасность по БПЛА \nРостовская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_277861_Мариуполя",
-    "channel": "LPRalarm",
-    "date": "2026-12-20T22:01:42+00:00",
-    "text": "Продолжаются массовые фиксации от Бердянского района, Мариуполя, в направление Азовского моря. Много. Меры безопасности.",
-    "type": "alert",
-    "location_name": "Мариуполя",
-    "region": null,
-    "lat": 55.5650513,
-    "lon": 36.790945
-  },
-  {
     "id": "locatorru_99740_Таганрог",
     "channel": "locatorru",
     "date": "2026-12-20T22:02:08+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169226",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T07:29:30+00:00",
+    "text": "Ракитянский МО\nОпасность по БПЛА \nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278534",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T07:29:38+00:00",
+    "text": "Опасность по БПЛА \nРакитянский МО \nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278535_Ракитянский",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T07:29:39+00:00",
+    "text": "Ракитянский район\nОпасность по БПЛА\nБелгородская область",
+    "type": "drone",
+    "location_name": "Ракитянский",
+    "region": "Белгородская область",
+    "lat": 50.8380326,
+    "lon": 35.9006134
+  },
+  {
+    "id": "kupolrussia_169227",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T07:29:53+00:00",
+    "text": "Старобельский район \nОпасность по БПЛА Хорнет \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278536",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T07:30:27+00:00",
+    "text": "Старобельск и близлежащие\nТревога по БПЛА Хорнет сохраняется\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169228",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T07:30:27+00:00",
+    "text": "Трасса Весёлое-Мелитополь\nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
     "lat": null,
     "lon": null
   }
