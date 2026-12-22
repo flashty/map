@@ -1,137 +1,5 @@
 [
   {
-    "id": "kupolrussia_168606",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T23:49:40+00:00",
-    "text": "Ильский \nАфипский \nИ близлежащие \nТревога по БПЛА \nКраснодарский край",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_168607",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T23:50:00+00:00",
-    "text": "Армавир и близлежащие \nТревога по БПЛА \nКраснодарский край",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_277898",
-    "channel": "LPRalarm",
-    "date": "2026-12-20T23:50:21+00:00",
-    "text": "Краснодар и близлежащие\nТревога по БПЛА\nМеры безопасности\nКраснодарский край",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_277899",
-    "channel": "LPRalarm",
-    "date": "2026-12-20T23:51:13+00:00",
-    "text": "Отбой по цели на Таманский полуостров\nПереход в режим повышенного внимания",
-    "type": "all_clear",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_168608",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T23:51:16+00:00",
-    "text": "Станица Елизаветинская \nИ далее в направлении \nКраснодар \nТревога по БПЛА \nКраснодарский край",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_116252_Краснодар",
-    "channel": "vrv_radar",
-    "date": "2026-12-20T23:51:35+00:00",
-    "text": "Краснодар\nКраснодарский край\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Краснодар",
-    "region": "Краснодарский край",
-    "lat": 45.0351532,
-    "lon": 38.9772396
-  },
-  {
-    "id": "kupolrussia_168609",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T23:52:23+00:00",
-    "text": "Раздольненский район \nОтбой опасности БПЛА по ранее объявленным \nРеспублика Крым",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_168610",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T23:53:34+00:00",
-    "text": "Станица Динская \nИ далее в направлении \nУсть Лабинск \nТревога по БПЛА \nКраснодарский край",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_116253",
-    "channel": "vrv_radar",
-    "date": "2026-12-20T23:54:33+00:00",
-    "text": "Ставропольский край\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Ставропольский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_99769_Кочубеевское",
-    "channel": "locatorru",
-    "date": "2026-12-20T23:54:54+00:00",
-    "text": "Кочубеевское, Невинномысск, Ставропольский край - внимание по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Кочубеевское",
-    "region": "Ставропольский край",
-    "lat": 44.6867318,
-    "lon": 41.825956
-  },
-  {
-    "id": "locatorru_99769_Невинномысск",
-    "channel": "locatorru",
-    "date": "2026-12-20T23:54:54+00:00",
-    "text": "Кочубеевское, Невинномысск, Ставропольский край - внимание по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Невинномысск",
-    "region": "Ставропольский край",
-    "lat": 44.6245814,
-    "lon": 41.9475941
-  },
-  {
-    "id": "kupolrussia_168611",
-    "channel": "kupolrussia",
-    "date": "2026-12-20T23:56:15+00:00",
-    "text": "Ставропольский край\nр ВНИМАНИЕ: /\nВа „ОБЪЯВЛЕН !\"“\nСзвк<< | «жёлтый УРОВЕНЬ» '\n`- во ОПАСНОСТИ _\n’\"  ПОБПЛА\n’ б’ в еее",
-    "type": "drone",
-    "location_name": null,
-    "region": "Ставропольский край",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "vrv_radar_116254_Гулькевичский",
     "channel": "vrv_radar",
     "date": "2026-12-20T23:58:38+00:00",
@@ -21998,5 +21866,137 @@
     "region": "Курская область",
     "lat": 51.6906587,
     "lon": 35.2839999
+  },
+  {
+    "id": "kupolrussia_169303",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T12:47:21+00:00",
+    "text": "Белгородский МО \nБелгородская область \nопасность по БПЛА сохраняется",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278653_Белгородский",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T12:47:33+00:00",
+    "text": "Белгородский район\nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": "Белгородский",
+    "region": null,
+    "lat": 54.3750277,
+    "lon": 38.5167643
+  },
+  {
+    "id": "LPRalarm_278654",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T12:47:58+00:00",
+    "text": "Горловка и близлежащие \nОпасность по БПЛА и возможным ФПВ с запада \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169305",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T12:49:01+00:00",
+    "text": "трасса Новоайдар - Денежниково\nЛНР \nопасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169306",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T12:49:41+00:00",
+    "text": "Курск и близлежащие \nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278655",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T12:51:14+00:00",
+    "text": "Новоайдар в направлении Счастье опасность по БПЛА Хорнет\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169307",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T12:54:04+00:00",
+    "text": "Курчатов и близлежащие \nМеры безопасности \nКурская область",
+    "type": "alert",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278657",
+    "channel": "LPRalarm",
+    "date": "2026-12-22T12:54:55+00:00",
+    "text": "г. Курск и близлежащие\nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169308",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T12:56:52+00:00",
+    "text": "Север\nРеспублика Крым \nОтбой опасности БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169309",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T12:57:23+00:00",
+    "text": "Витино\nМолочное\nУютное\nЗаозёрное \nЕвпатория \nОтбой опасности БПЛА по ранее объявленным \nРеспублика Крым",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169310",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T12:58:43+00:00",
+    "text": "‼️‼️‼️‼️Огромное спасибо Вам за поддержку нашей работы.‼️‼️‼️\n❤️❤️❤️\n\n👇👇👇\nВыразить благодарность администрации канала можно по ссылке, нажав на данный текст или ссылку ниже:\n\nhttps://pay.cloudtips.ru/p/991df385",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169311",
+    "channel": "kupolrussia",
+    "date": "2026-12-22T13:00:45+00:00",
+    "text": "Курск\nКурчатов\nЛьгов и близлежащие \nТревога по БПЛА сохраняется \nМеры безопасности",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
   }
 ]
