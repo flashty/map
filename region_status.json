@@ -1,14 +1,4 @@
 {
-  "херсонск": {
-    "display_name": "Херсонская область",
-    "type": "drone",
-    "text": "Лазурное \nСкадовский район \nХерсонская область РФ \nТревога по БПЛА \nИ далее в направлении \nЧерноморский \nРаздольненский район \nРеспублика Крым",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-22T03:08:28+00:00",
-    "expires_at": "2026-12-22T04:08:28+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
@@ -16,16 +6,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-22T03:08:28+00:00",
     "expires_at": "2026-12-22T04:08:28+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "афипск": {
-    "display_name": "Афипский край",
-    "type": "drone",
-    "text": "Афипский, Краснодарский край - опасность по БПЛА сохраняется. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-22T02:21:31+00:00",
-    "expires_at": "2026-12-22T03:21:31+00:00",
     "count": null,
     "count_approx": false
   },
@@ -42,10 +22,20 @@
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Донецк, Макеевка и близлежащие\nТревога по БПЛА\nДНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-22T03:13:15+00:00",
-    "expires_at": "2026-12-22T04:13:15+00:00",
+    "text": "Донецк и близлежащие \nТревога по БПЛА сохраняется \nДНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-22T03:26:08+00:00",
+    "expires_at": "2026-12-22T04:26:08+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "запорожск": {
+    "display_name": "Запорожская область",
+    "type": "drone",
+    "text": "Бердянск и близлежащие \nТревога по БПЛА, повторно \nЗапорожская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-22T03:29:38+00:00",
+    "expires_at": "2026-12-22T04:29:38+00:00",
     "count": null,
     "count_approx": false
   }
