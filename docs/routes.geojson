@@ -1,30 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "type": "drone",
-        "started_at": "2026-12-23T09:16:41+00:00",
-        "last_updated": "2026-12-23T09:42:42+00:00",
-        "path_labels": [
-          "Конаковский (Тверская область)",
-          "Талдомский (Московская область)"
-        ]
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            36.6726629,
-            56.5761575
-          ],
-          [
-            37.6381484,
-            56.7305651
-          ]
-        ]
-      }
-    }
-  ]
+  "features": []
 }
