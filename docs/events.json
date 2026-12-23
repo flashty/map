@@ -1,60 +1,5 @@
 [
   {
-    "id": "LPRalarm_278411",
-    "channel": "LPRalarm",
-    "date": "2026-12-22T00:09:22+00:00",
-    "text": "Красный Луч и близлежащие\nТревога по БПЛА. \nМеры безопасности\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_169128",
-    "channel": "kupolrussia",
-    "date": "2026-12-22T00:10:19+00:00",
-    "text": "Краснодар и близлежащие \nТревога по БПЛА сохраняется \nСоблюдайте меры безопасности \nКраснодарский край",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_278412",
-    "channel": "LPRalarm",
-    "date": "2026-12-22T00:11:46+00:00",
-    "text": "г. Краснодар и близлежащие\nТревога по БПЛА сохраняется. \nМеры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_169129",
-    "channel": "kupolrussia",
-    "date": "2026-12-22T00:15:35+00:00",
-    "text": "Ильский \nАфипский\nСеверская \nЭнем\nКраснодар \nТревога по БПЛА сохраняется \nКраснодарский край \nСоблюдайте меры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_99847_Новая Адыгея",
-    "channel": "locatorru",
-    "date": "2026-12-22T00:16:06+00:00",
-    "text": "Новая Адыгея, Яблоновский, Майкоп, Ханская, Республика Адыгея - опасность по БПЛА сохраняется. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Новая Адыгея",
-    "region": "Республика Адыгея",
-    "lat": 45.0247666,
-    "lon": 38.9331639
-  },
-  {
     "id": "locatorru_99847_Яблоновский",
     "channel": "locatorru",
     "date": "2026-12-22T00:16:06+00:00",
@@ -21993,6 +21938,61 @@
     "channel": "kupolrussia",
     "date": "2026-12-23T01:53:52+00:00",
     "text": "Хорлы\nТревога по БПЛА в том числе реактивные БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_116730",
+    "channel": "vrv_radar",
+    "date": "2026-12-23T02:03:35+00:00",
+    "text": "Республика Чувашия\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Чувашия",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169777",
+    "channel": "kupolrussia",
+    "date": "2026-12-23T02:03:59+00:00",
+    "text": "Республика Чувашия \nОтбой опасности БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Чувашия",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169778",
+    "channel": "kupolrussia",
+    "date": "2026-12-23T02:04:50+00:00",
+    "text": "Хорлы\nБПЛА разведчик \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169779",
+    "channel": "kupolrussia",
+    "date": "2026-12-23T02:13:55+00:00",
+    "text": "Черноморский район \nЧерноморск \nОтбой опасности БПЛА \nРежим повышенного внимания сохраняется.\nРеспублика Крым",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169780",
+    "channel": "kupolrussia",
+    "date": "2026-12-23T02:15:02+00:00",
+    "text": "Хорлы и близлежащие \nКаланчанский район \nЕщё фиксации БПЛА с моря\nПринять меры безопасности \nХерсонская область РФ",
     "type": "drone",
     "location_name": null,
     "region": "Херсонская область",
