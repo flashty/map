@@ -1,21 +1,11 @@
 {
-  "луганск": {
-    "display_name": "Луганская область",
-    "type": "drone",
-    "text": "Новоайдар и близлежащие \nТревога по БПЛА Хорнет \nМеры безопасности\nЛНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-23T11:16:53+00:00",
-    "expires_at": "2026-12-23T12:16:53+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "херсонск": {
     "display_name": "Херсонская область",
     "type": "drone",
-    "text": "Новоалексеевка БПЛА в направление Московская трасса\nХерсонская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-23T12:08:09+00:00",
-    "expires_at": "2026-12-23T13:08:09+00:00",
+    "text": "Чкалово - Новотроицкое тревога по БПЛА повторно \n\nХерсонская область РФ",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-23T12:28:44+00:00",
+    "expires_at": "2026-12-23T13:28:44+00:00",
     "count": null,
     "count_approx": false
   },
@@ -36,6 +26,26 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-23T11:50:40+00:00",
     "expires_at": "2026-12-23T12:50:40+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Белгородский МО \nОпасность по БПЛА \nБелгородская область",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-23T12:17:30+00:00",
+    "expires_at": "2026-12-23T13:17:30+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Углегорск - Юнокомунаровск\nОпасность по БПЛА \nМеры безопасности\nДНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-23T12:19:34+00:00",
+    "expires_at": "2026-12-23T13:19:34+00:00",
     "count": null,
     "count_approx": false
   }
