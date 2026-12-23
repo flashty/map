@@ -1,14 +1,4 @@
 {
-  "тверск": {
-    "display_name": "Тверская область",
-    "type": "drone",
-    "text": "Бельский район\nТверская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-22T23:24:42+00:00",
-    "expires_at": "2026-12-23T00:24:42+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "ивановск": {
     "display_name": "Ивановская область",
     "type": "drone",
@@ -26,26 +16,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-22T23:58:53+00:00",
     "expires_at": "2026-12-23T00:58:53+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "воронежск": {
-    "display_name": "Воронежская область",
-    "type": "drone",
-    "text": "Верхнехавский район\nВоронежская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-22T23:18:16+00:00",
-    "expires_at": "2026-12-23T00:18:16+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "тульск": {
-    "display_name": "Тульская область",
-    "type": "drone",
-    "text": "Ефремовский район\nКиреевский район\nТульская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-22T23:19:05+00:00",
-    "expires_at": "2026-12-23T00:19:05+00:00",
     "count": null,
     "count_approx": false
   },
@@ -82,20 +52,20 @@
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
-    "text": "Приазовское \nТревога по БПЛА повторно \nОсобое внимание трассы \nЗапорожская область РФ",
+    "text": "Приазовское с севера\nТревога по БПЛА \nЗапорожская область РФ",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-23T00:13:43+00:00",
-    "expires_at": "2026-12-23T01:13:43+00:00",
+    "updated_at": "2026-12-23T00:25:23+00:00",
+    "expires_at": "2026-12-23T01:25:23+00:00",
     "count": null,
     "count_approx": false
   },
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Луганск \nТревога по БПЛА сохраняется \nЕщё фиксации БПЛА в направлении \nПринять меры безопасности \nЛНР",
+    "text": "В направлении Молодогвардейска группа БПЛА \nЛНР",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-23T00:09:42+00:00",
-    "expires_at": "2026-12-23T01:09:42+00:00",
+    "updated_at": "2026-12-23T00:21:18+00:00",
+    "expires_at": "2026-12-23T01:21:18+00:00",
     "count": null,
     "count_approx": false
   },
@@ -116,26 +86,6 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-22T23:49:31+00:00",
     "expires_at": "2026-12-23T00:49:31+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "костромск": {
-    "display_name": "Костромская область",
-    "type": "drone",
-    "text": "Костромская область\nм оБЪЯВЛЕН\n\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ `` ОПАСНОСТИ\n_@ ПО БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-22T23:28:17+00:00",
-    "expires_at": "2026-12-23T00:28:17+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "тамбовск": {
-    "display_name": "Тамбовская область",
-    "type": "drone",
-    "text": "Первомайский район\nТамбовская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-22T23:18:24+00:00",
-    "expires_at": "2026-12-23T00:18:24+00:00",
     "count": null,
     "count_approx": false
   },
@@ -176,6 +126,26 @@
     "channel": "vrv_radar",
     "updated_at": "2026-12-22T23:54:19+00:00",
     "expires_at": "2026-12-23T00:54:19+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Валуйки и близлежащие, Белгородская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-23T00:21:39+00:00",
+    "expires_at": "2026-12-23T01:21:39+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "вологодск": {
+    "display_name": "Вологодская область",
+    "type": "drone",
+    "text": "Череповец, Вологодская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-23T00:24:17+00:00",
+    "expires_at": "2026-12-23T01:24:17+00:00",
     "count": null,
     "count_approx": false
   }
