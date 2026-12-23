@@ -1,14 +1,4 @@
 {
-  "ивановск": {
-    "display_name": "Ивановская область",
-    "type": "drone",
-    "text": "Комсомольский район\nИвановский район\nИваново\nИвановская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-22T23:51:34+00:00",
-    "expires_at": "2026-12-23T00:51:34+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "ярославск": {
     "display_name": "Ярославской области",
     "type": "drone",
@@ -19,33 +9,13 @@
     "count": null,
     "count_approx": false
   },
-  "владимирск": {
-    "display_name": "Владимирская область",
-    "type": "drone",
-    "text": "Камешковский район\nСуздальский район\nПокров\nВладимирская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-22T23:52:03+00:00",
-    "expires_at": "2026-12-23T00:52:03+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "нижегородск": {
-    "display_name": "Нижегородская область",
-    "type": "drone",
-    "text": "Володарский район\nНижегородская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-22T23:52:17+00:00",
-    "expires_at": "2026-12-23T00:52:17+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "калужск": {
     "display_name": "Калужская область",
     "type": "drone",
-    "text": "Жуковский район\nКалужская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-22T23:54:15+00:00",
-    "expires_at": "2026-12-23T00:54:15+00:00",
+    "text": "Калужская область \nТревога по БПЛА от Брянской области \nПовторно",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-23T00:53:14+00:00",
+    "expires_at": "2026-12-23T01:53:14+00:00",
     "count": null,
     "count_approx": false
   },
@@ -72,30 +42,10 @@
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
-    "text": "Брянская область \nТревога по БПЛА \nСрочно принять меры безопасности",
+    "text": "Клинцы и близлежащие \nТревога по БПЛА \nБрянская область",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-23T00:43:34+00:00",
-    "expires_at": "2026-12-23T01:43:34+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "рязанск": {
-    "display_name": "Рязанская область",
-    "type": "drone",
-    "text": "Рязанский район\nЗахаровский район\nРязанская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-22T23:54:15+00:00",
-    "expires_at": "2026-12-23T00:54:15+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "московск": {
-    "display_name": "Московская область",
-    "type": "drone",
-    "text": "ГО Кашира\nГО Орехово-Зуево\nМосковская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-22T23:52:55+00:00",
-    "expires_at": "2026-12-23T00:52:55+00:00",
+    "updated_at": "2026-12-23T00:56:18+00:00",
+    "expires_at": "2026-12-23T01:56:18+00:00",
     "count": null,
     "count_approx": false
   },
@@ -136,6 +86,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-23T00:42:54+00:00",
     "expires_at": "2026-12-23T01:42:54+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "орловск": {
+    "display_name": "Орловская область",
+    "type": "drone",
+    "text": "Орловская область \nОпасность по БПЛА от Брянской области сохраняется",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-23T00:52:39+00:00",
+    "expires_at": "2026-12-23T01:52:39+00:00",
     "count": null,
     "count_approx": false
   }
