@@ -1,4 +1,55 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-23T01:14:53+00:00",
+        "last_updated": "2026-12-23T01:35:50+00:00",
+        "path_labels": [
+          "Угранский (Смоленская область)",
+          "Мосальский (Калужская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.3736036,
+            54.7904822
+          ],
+          [
+            34.8591418,
+            54.5561768
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-23T01:16:21+00:00",
+        "last_updated": "2026-12-23T01:35:50+00:00",
+        "path_labels": [
+          "Мещовский (Калужская область)",
+          "Юхновский (Калужская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.2706268,
+            54.3627077
+          ],
+          [
+            35.2288543,
+            54.7218559
+          ]
+        ]
+      }
+    }
+  ]
 }
