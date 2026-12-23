@@ -1,82 +1,5 @@
 [
   {
-    "id": "vrv_radar_116386_Залегощенский",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T14:03:53+00:00",
-    "text": "Орловский район\nУрицкий район\nМценский район\nЗалегощенский район\nОрловская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Залегощенский",
-    "region": "Орловская область",
-    "lat": 52.7558806,
-    "lon": 36.9500702
-  },
-  {
-    "id": "vrv_radar_116387_Ульяновский",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T14:06:52+00:00",
-    "text": "Ульяновский район\nКалужская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Ульяновский",
-    "region": "Калужская область",
-    "lat": 53.7054494,
-    "lon": 35.6146918
-  },
-  {
-    "id": "kupolrussia_169332",
-    "channel": "kupolrussia",
-    "date": "2026-12-22T14:07:12+00:00",
-    "text": "Калужская область\nм оБЪЯВЛЕН\n\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ `` ОПАСНОСТИ\n_@ ПО БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Калужская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_116388_Дмитровский",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T14:07:52+00:00",
-    "text": "Дмитровский район\nОрловская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Дмитровский",
-    "region": "Орловская область",
-    "lat": 52.6670934,
-    "lon": 35.5664814
-  },
-  {
-    "id": "vrv_radar_116389_Тула",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T14:08:18+00:00",
-    "text": "Тула\nТульская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Тула",
-    "region": "Тульская область",
-    "lat": 54.1930321,
-    "lon": 37.61754
-  },
-  {
-    "id": "radar_plus_bpla_16821",
-    "channel": "radar_plus_bpla",
-    "date": "2026-12-22T14:12:04+00:00",
-    "text": "Белгородская область \nКурская область \nОрловская область \nМеры безопасности при БПЛА!\n\nКалужская область\nОпасность по БПЛА \n\nКурская область \nКурск/Курчатов \nВнимательно! \n\nОрловская область \nОрел \nМеры безопасности при сбитии!\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_278677",
-    "channel": "LPRalarm",
-    "date": "2026-12-22T14:12:15+00:00",
-    "text": "Скадовский МО \nОтбой опасности по БПЛА\nХерсонская область РФ",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_278678",
     "channel": "LPRalarm",
     "date": "2026-12-22T14:12:25+00:00",
@@ -21996,6 +21919,83 @@
     "type": "drone",
     "location_name": null,
     "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169914",
+    "channel": "kupolrussia",
+    "date": "2026-12-23T10:01:26+00:00",
+    "text": "Приморск и близлежащие \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169915",
+    "channel": "kupolrussia",
+    "date": "2026-12-23T10:02:02+00:00",
+    "text": "Бердянский район \nБердянск и близлежащие \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_100025",
+    "channel": "locatorru",
+    "date": "2026-12-23T10:05:20+00:00",
+    "text": "г.Череповец, Вологодская область / г.Ярославль, Ярославская область - отбой опасности по БПЛА. Переходим в режим внимание. \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Вологодская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169916",
+    "channel": "kupolrussia",
+    "date": "2026-12-23T10:10:16+00:00",
+    "text": "Новоалексеевка БПЛА в сторону пост ГАИ\nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278984",
+    "channel": "LPRalarm",
+    "date": "2026-12-23T10:10:19+00:00",
+    "text": "Высокая активность БПЛА район Новоалексеевка Херсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_169917",
+    "channel": "kupolrussia",
+    "date": "2026-12-23T10:13:48+00:00",
+    "text": "Новоалексеевка \nПост ГИБДД \nТревога по БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278985",
+    "channel": "LPRalarm",
+    "date": "2026-12-23T10:15:21+00:00",
+    "text": "Бабичево, Лантратовка, Троицкое ЛНР\nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
     "lat": null,
     "lon": null
   }
