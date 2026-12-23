@@ -19,16 +19,6 @@
     "count": null,
     "count_approx": false
   },
-  "калужск": {
-    "display_name": "Калужской областей",
-    "type": "drone",
-    "text": "От 30 БПЛА от Брянской области в направлении Тульской, Калужской, Смоленской областей и далее в сторону Тверской и Московской областей.\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2026-12-23T05:44:07+00:00",
-    "expires_at": "2026-12-23T06:44:07+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "тверск": {
     "display_name": "Тверская область",
     "type": "drone",
@@ -46,26 +36,6 @@
     "channel": "vrv_radar",
     "updated_at": "2026-12-23T05:46:49+00:00",
     "expires_at": "2026-12-23T06:46:49+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "смоленск": {
-    "display_name": "Смоленской областей",
-    "type": "drone",
-    "text": "От 30 БПЛА от Брянской области в направлении Тульской, Калужской, Смоленской областей и далее в сторону Тверской и Московской областей.\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2026-12-23T05:44:07+00:00",
-    "expires_at": "2026-12-23T06:44:07+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "тульск": {
-    "display_name": "Тульской областей",
-    "type": "drone",
-    "text": "От 30 БПЛА от Брянской области в направлении Тульской, Калужской, Смоленской областей и далее в сторону Тверской и Московской областей.\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2026-12-23T05:44:07+00:00",
-    "expires_at": "2026-12-23T06:44:07+00:00",
     "count": null,
     "count_approx": false
   },
@@ -106,6 +76,26 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-23T06:35:48+00:00",
     "expires_at": "2026-12-23T07:35:48+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Новоалексеевка, трасса \nХерсонская область РФ\nОпасность по БПЛА",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-23T06:44:51+00:00",
+    "expires_at": "2026-12-23T07:44:51+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Попасная и близлежащие\nТревога по БПЛА с запада\nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-23T06:44:36+00:00",
+    "expires_at": "2026-12-23T07:44:36+00:00",
     "count": null,
     "count_approx": false
   }
