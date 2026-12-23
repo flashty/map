@@ -1,82 +1,5 @@
 [
   {
-    "id": "LPRalarm_278678",
-    "channel": "LPRalarm",
-    "date": "2026-12-22T14:12:25+00:00",
-    "text": "Первомайск - Алчевск\nТревога по БПЛА\nОсобое внимание трассы\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_169333",
-    "channel": "kupolrussia",
-    "date": "2026-12-22T14:13:30+00:00",
-    "text": "Тульская область\nм оБЪЯВЛЕН\n\n№ <@ «КРАСНЫЙ УРОВЕНЬ»)\n\nУ `` ОПАСНОСТИ\n_@ ПО БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Тульская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_169334",
-    "channel": "kupolrussia",
-    "date": "2026-12-22T14:14:08+00:00",
-    "text": "Мценск и близлежащие \nтревога по БПЛА \nОрловская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Орловская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_278679",
-    "channel": "LPRalarm",
-    "date": "2026-12-22T14:14:18+00:00",
-    "text": "Новая Маячка, Старая Маячка и близлежащие \nОпасность по БПЛА \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_169335",
-    "channel": "kupolrussia",
-    "date": "2026-12-22T14:14:52+00:00",
-    "text": "Московская область\n7 нопол `` ВНИМАНИЕ::*/\nее „ОБЪЯВЛЕН 1!\"\nу Е УРОВЕНЬ» /\n`- го ОПАСНОСТИ ``\n\nРоссии << ПО ь п И] А\nр РР в",
-    "type": "alert",
-    "location_name": null,
-    "region": "Московская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_116390_Дмитровский",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T14:16:22+00:00",
-    "text": "Дмитровский район\nОрловская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Дмитровский",
-    "region": "Орловская область",
-    "lat": 52.6670934,
-    "lon": 35.5664814
-  },
-  {
-    "id": "radarrussiia_104668",
-    "channel": "radarrussiia",
-    "date": "2026-12-22T14:20:10+00:00",
-    "text": "Белгородская область \nКурская область \nОрловская область \nКалужская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "type": "drone",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_169336",
     "channel": "kupolrussia",
     "date": "2026-12-22T14:21:24+00:00",
@@ -21998,5 +21921,82 @@
     "region": "Луганская область",
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "LPRalarm_278986",
+    "channel": "LPRalarm",
+    "date": "2026-12-23T10:17:52+00:00",
+    "text": "Обстановку на трассе Новороссия и вспомогательные дороги отслеживайте в наших каналах по Херсонской и Запорожской области РФ \n\n\nТГ:\nhttps://t.me/lpr1_Kherson_alarm\n\nMAX:\nhttps://max.ru/join/m8G4WK26u_2bRwnse9RLm6qbeNPLtWHlpaAoR0Z9WvU\n\nЧат-бот для передачи нам информации о фиксациях БПЛА и ракет противника:\nhttp://t.me//LPR1_alarm_bot\n\n\nС Уважением, команда LPR тревог \n📡",
+    "type": "missile",
+    "location_name": null,
+    "region": "Запорожской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_116845_Череповецкий",
+    "channel": "vrv_radar",
+    "date": "2026-12-23T10:21:26+00:00",
+    "text": "Череповецкий район\nВологодская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Череповецкий",
+    "region": "Вологодская область",
+    "lat": 59.1176843,
+    "lon": 37.4798183
+  },
+  {
+    "id": "vrv_radar_116846_Кимрский",
+    "channel": "vrv_radar",
+    "date": "2026-12-23T10:21:37+00:00",
+    "text": "Кимрский район\nТверская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Кимрский",
+    "region": "Тверская область",
+    "lat": 57.0385963,
+    "lon": 37.1790279
+  },
+  {
+    "id": "radar_plus_bpla_16840",
+    "channel": "radar_plus_bpla",
+    "date": "2026-12-23T10:22:06+00:00",
+    "text": "Ямало-Ненецкий автономный округ - отбой опасности БПЛА\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ямало-Ненецкий автономный округ",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_278987",
+    "channel": "LPRalarm",
+    "date": "2026-12-23T10:22:38+00:00",
+    "text": "Новоалексеевка \nПост ГИБДД и близлежащие \nТревога по БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_100026",
+    "channel": "locatorru",
+    "date": "2026-12-23T10:24:58+00:00",
+    "text": "За полдня практически тишина. 🙏\nОгромное спасибо всем кто нам помогает!\n\n🫡Принять участие от сервиса Т-Банк — https://pay.cloudtips.ru/p/45774fc7",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_116847_Угличский",
+    "channel": "vrv_radar",
+    "date": "2026-12-23T10:29:41+00:00",
+    "text": "Угличский район\nЯрославская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Угличский",
+    "region": "Ярославская область",
+    "lat": 57.2253218,
+    "lon": 38.2265618
   }
 ]
