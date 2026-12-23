@@ -52,10 +52,10 @@
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
-    "text": "Мелитополь\nМелитопольский район\nОпасность по БПЛА\nЗапорожская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-23T03:11:10+00:00",
-    "expires_at": "2026-12-23T04:11:10+00:00",
+    "text": "Новобогдановка и далее на Юго-Восток \nФиксации БПЛА \nЗапорожская область РФ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-23T03:28:07+00:00",
+    "expires_at": "2026-12-23T04:28:07+00:00",
     "count": null,
     "count_approx": false
   },
@@ -76,6 +76,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-23T03:12:06+00:00",
     "expires_at": "2026-12-23T04:12:06+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "крым": {
+    "display_name": "Республики Крым",
+    "type": "drone",
+    "text": "Раздольненский, Черноморский районы\nРеспублики Крым\nВнимание по БПЛА",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-23T03:22:14+00:00",
+    "expires_at": "2026-12-23T04:22:14+00:00",
     "count": null,
     "count_approx": false
   }
