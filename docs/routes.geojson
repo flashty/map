@@ -1,4 +1,55 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-23T02:44:53+00:00",
+        "last_updated": "2026-12-23T03:08:18+00:00",
+        "path_labels": [
+          "Истра (Московская область)",
+          "Вся (Московская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.8595482,
+            55.9145993
+          ],
+          [
+            37.4927004,
+            55.9400998
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-23T02:48:29+00:00",
+        "last_updated": "2026-12-23T03:07:51+00:00",
+        "path_labels": [
+          "Солнечногорск (Московская область)",
+          "Клин (Московская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.9781536,
+            56.1853501
+          ],
+          [
+            36.7346463,
+            56.3353282
+          ]
+        ]
+      }
+    }
+  ]
 }
