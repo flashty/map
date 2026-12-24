@@ -1,82 +1,5 @@
 [
   {
-    "id": "kupolrussia_169686",
-    "channel": "kupolrussia",
-    "date": "2026-12-22T22:34:11+00:00",
-    "text": "Ещё фиксации БПЛА в направлении \nОленевка \nТарханкут с моря",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_116670_Зуево",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T22:34:16+00:00",
-    "text": "МО Шатура\nМО Луховицы\nМО Зарайск\nГО Коломна\nГО Кашира\nГО Ступино\nГО Орехово-Зуево\nМосковская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Зуево",
-    "region": "Московская область",
-    "lat": 56.3917719,
-    "lon": 37.0962111
-  },
-  {
-    "id": "vrv_radar_116671_Алексин",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T22:34:49+00:00",
-    "text": "Алексин\nТульская область\nМеры безопасности",
-    "type": "alert",
-    "location_name": "Алексин",
-    "region": "Тульская область",
-    "lat": 54.5028103,
-    "lon": 37.0667213
-  },
-  {
-    "id": "vrv_radar_116672_Можайский",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T22:35:10+00:00",
-    "text": "МО Можайский\nМосковская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Можайский",
-    "region": "Московская область",
-    "lat": 55.4977734,
-    "lon": 36.0306821
-  },
-  {
-    "id": "vrv_radar_116673_Малоярославецкий",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T22:36:13+00:00",
-    "text": "Малоярославецкий район\nМедынский район\nДзержинский район\nКалужская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Малоярославецкий",
-    "region": "Калужская область",
-    "lat": 54.8898368,
-    "lon": 36.4160867
-  },
-  {
-    "id": "vrv_radar_116673_Медынский",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T22:36:13+00:00",
-    "text": "Малоярославецкий район\nМедынский район\nДзержинский район\nКалужская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Медынский",
-    "region": "Калужская область",
-    "lat": 55.079008,
-    "lon": 35.8754388
-  },
-  {
-    "id": "vrv_radar_116673_Дзержинский",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T22:36:13+00:00",
-    "text": "Малоярославецкий район\nМедынский район\nДзержинский район\nКалужская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Дзержинский",
-    "region": "Калужская область",
-    "lat": 54.7265502,
-    "lon": 35.8404475
-  },
-  {
     "id": "vrv_radar_116674_Малоярославецкий",
     "channel": "vrv_radar",
     "date": "2026-12-22T22:36:32+00:00",
@@ -21996,6 +21919,83 @@
     "type": "unknown",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_170320",
+    "channel": "kupolrussia",
+    "date": "2026-12-24T20:03:30+00:00",
+    "text": "Селидово\nДНР\nракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279389",
+    "channel": "LPRalarm",
+    "date": "2026-12-24T20:04:22+00:00",
+    "text": "Селидово ДНР ракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_170321",
+    "channel": "kupolrussia",
+    "date": "2026-12-24T20:11:00+00:00",
+    "text": "ДНР\n ракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279390",
+    "channel": "LPRalarm",
+    "date": "2026-12-24T20:11:03+00:00",
+    "text": "Уманское ДНР ракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_170322",
+    "channel": "kupolrussia",
+    "date": "2026-12-24T20:11:06+00:00",
+    "text": "Уманское\nСелидово\nДНР\nракетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279391",
+    "channel": "LPRalarm",
+    "date": "2026-12-24T20:11:42+00:00",
+    "text": "Донецк ДНР и близлежащие возможна ракетная тревога",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279392",
+    "channel": "LPRalarm",
+    "date": "2026-12-24T20:14:52+00:00",
+    "text": "Экстренная информация РСЧС (Белгородская область): ОТБОЙ ОПАСНОСТИ АТАКИ БПЛА в Валуйском и Шебекинском МО 23:13.",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Белгородская область",
     "lat": null,
     "lon": null
   }
