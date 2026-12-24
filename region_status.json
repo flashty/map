@@ -1,14 +1,4 @@
 {
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "drone",
-    "text": "Новоэкономическое - Малиновка и близлежащие \nОпасность по БПЛА \nДНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-24T13:27:03+00:00",
-    "expires_at": "2026-12-24T14:27:03+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
@@ -16,6 +6,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-24T13:54:14+00:00",
     "expires_at": "2026-12-24T14:54:14+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Лисичанск в направлении Северодонецк ударный БПЛА\nМеры безопасности\nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-24T14:28:14+00:00",
+    "expires_at": "2026-12-24T15:28:14+00:00",
     "count": null,
     "count_approx": false
   }
