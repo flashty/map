@@ -1,82 +1,5 @@
 [
   {
-    "id": "kupolrussia_169667",
-    "channel": "kupolrussia",
-    "date": "2026-12-22T21:56:47+00:00",
-    "text": "Брянск\nТревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_169668_Советский",
-    "channel": "kupolrussia",
-    "date": "2026-12-22T21:57:13+00:00",
-    "text": "Советский район \nБрянская область \nТревога по БПЛА",
-    "type": "drone",
-    "location_name": "Советский",
-    "region": "Брянская область",
-    "lat": 52.7512957,
-    "lon": 32.2393222
-  },
-  {
-    "id": "vrv_radar_116659_Ярославль",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T21:57:17+00:00",
-    "text": "Ярославль\nЯрославская область\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Ярославль",
-    "region": "Ярославская область",
-    "lat": 57.6263877,
-    "lon": 39.8933705
-  },
-  {
-    "id": "LPRalarm_278847",
-    "channel": "LPRalarm",
-    "date": "2026-12-22T21:58:13+00:00",
-    "text": "Брянская область, тревога по БПЛА сохраняется.\nЛетит много. Вся область.\nМеры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_169669",
-    "channel": "kupolrussia",
-    "date": "2026-12-22T22:00:25+00:00",
-    "text": "Славяносербск и далее в направлении Луганск группа БПЛА \nПринять меры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_99964_Кстово",
-    "channel": "locatorru",
-    "date": "2026-12-22T22:00:30+00:00",
-    "text": "Кстово, Дзержинск, Мулино, Нижний Новгород и близлежащие, Нижегородская область - опасность по БПЛА. Есть фиксации БПЛА по вашему направлению.\n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Кстово",
-    "region": "Нижегородская область",
-    "lat": 56.149551,
-    "lon": 44.198032
-  },
-  {
-    "id": "locatorru_99964_Дзержинск",
-    "channel": "locatorru",
-    "date": "2026-12-22T22:00:30+00:00",
-    "text": "Кстово, Дзержинск, Мулино, Нижний Новгород и близлежащие, Нижегородская область - опасность по БПЛА. Есть фиксации БПЛА по вашему направлению.\n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": "Дзержинск",
-    "region": "Нижегородская область",
-    "lat": 56.2382157,
-    "lon": 43.4617405
-  },
-  {
     "id": "locatorru_99964_Мулино",
     "channel": "locatorru",
     "date": "2026-12-22T22:00:30+00:00",
@@ -21996,6 +21919,83 @@
     "type": "drone",
     "location_name": null,
     "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279358_Новоалексеевка",
+    "channel": "LPRalarm",
+    "date": "2026-12-24T12:46:29+00:00",
+    "text": "Трасса Мелитополь - Новоалексеевка опасность по БПЛА \n\nНовоалексеевка, Рыково особое внимание",
+    "type": "drone",
+    "location_name": "Новоалексеевка",
+    "region": null,
+    "lat": 54.288979,
+    "lon": 55.593761
+  },
+  {
+    "id": "LPRalarm_279359",
+    "channel": "LPRalarm",
+    "date": "2026-12-24T12:46:51+00:00",
+    "text": "Курская область опасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_170306",
+    "channel": "kupolrussia",
+    "date": "2026-12-24T12:47:00+00:00",
+    "text": "Курская область \nвнимание по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279360",
+    "channel": "LPRalarm",
+    "date": "2026-12-24T12:55:34+00:00",
+    "text": "Новоалексеевка с севера и близлежащие населенные пункты тревога по БПЛА Хорнет \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279361",
+    "channel": "LPRalarm",
+    "date": "2026-12-24T12:57:04+00:00",
+    "text": "ОПАСНОСТЬ АТАКИ БПЛА в Шебекинском МО\nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_170307",
+    "channel": "kupolrussia",
+    "date": "2026-12-24T12:57:11+00:00",
+    "text": "ОПАСНОСТЬ АТАКИ БПЛА в Шебекинском МО\nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279362",
+    "channel": "LPRalarm",
+    "date": "2026-12-24T12:59:37+00:00",
+    "text": "Валуйский округ опасность по БПЛА \nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
     "lat": null,
     "lon": null
   }
