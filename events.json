@@ -1,16 +1,5 @@
 [
   {
-    "id": "vrv_radar_116667_Сокольский",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T22:31:49+00:00",
-    "text": "Володарский район\nЧкаловск\nСокольский район\nНижегородская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Сокольский",
-    "region": "Нижегородская область",
-    "lat": 57.2131325,
-    "lon": 43.3311571
-  },
-  {
     "id": "kupolrussia_169685_Некрасовский",
     "channel": "kupolrussia",
     "date": "2026-12-22T22:31:51+00:00",
@@ -21996,6 +21985,17 @@
     "type": "drone",
     "location_name": null,
     "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279388",
+    "channel": "LPRalarm",
+    "date": "2026-12-24T18:36:06+00:00",
+    "text": "Район Врубовка в направлении Новотошковское идет БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
     "lat": null,
     "lon": null
   }
