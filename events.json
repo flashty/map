@@ -1,27 +1,5 @@
 [
   {
-    "id": "vrv_radar_116674_Малоярославецкий",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T22:36:32+00:00",
-    "text": "Малоярославецкий район\nКалужская область\nФиксация группы БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Малоярославецкий",
-    "region": "Калужская область",
-    "lat": 54.8898368,
-    "lon": 36.4160867
-  },
-  {
-    "id": "kupolrussia_169687",
-    "channel": "kupolrussia",
-    "date": "2026-12-22T22:37:03+00:00",
-    "text": "Зимогорье\nКрасный Луч \nТревога по БПЛА сохраняется\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "vrv_radar_116675_Ферзиковский",
     "channel": "vrv_radar",
     "date": "2026-12-22T22:37:26+00:00",
@@ -21996,6 +21974,28 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279393",
+    "channel": "LPRalarm",
+    "date": "2026-12-24T20:21:07+00:00",
+    "text": "ДНР по ранее объявленным отбой ракетной опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_170323",
+    "channel": "kupolrussia",
+    "date": "2026-12-24T20:25:50+00:00",
+    "text": "ДНР \nОтбой Ракетной опасности по ранее объявленным.\nУгроза обстрела сохраняется.",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Донецкая область",
     "lat": null,
     "lon": null
   }
