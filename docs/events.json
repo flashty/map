@@ -1,27 +1,5 @@
 [
   {
-    "id": "vrv_radar_116652_Липецкий",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T21:49:33+00:00",
-    "text": "Липецкий район\nЛипецкая область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Липецкий",
-    "region": "Липецкая область",
-    "lat": 52.6469042,
-    "lon": 39.4733083
-  },
-  {
-    "id": "kupolrussia_169662",
-    "channel": "kupolrussia",
-    "date": "2026-12-22T21:49:43+00:00",
-    "text": "Алчевск \nЛуганск \nСлавяносербск\nСчастье и близлежащие \nОпасность по БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "locatorru_99961",
     "channel": "locatorru",
     "date": "2026-12-22T21:49:48+00:00",
@@ -21998,5 +21976,27 @@
     "region": null,
     "lat": 49.4425265,
     "lon": 40.2125245
+  },
+  {
+    "id": "kupolrussia_170301",
+    "channel": "kupolrussia",
+    "date": "2026-12-24T10:38:17+00:00",
+    "text": "Метелкино\nАлександровка \nСеверодонецк и близлежащие \nОпасность по БПЛА \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279345",
+    "channel": "LPRalarm",
+    "date": "2026-12-24T10:39:29+00:00",
+    "text": "Северодонецк и близлежащие\nТревога по БПЛА в том числе на электротяге\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
   }
 ]
