@@ -1,60 +1,5 @@
 [
   {
-    "id": "vrv_radar_116662_Зубцовский",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T22:25:44+00:00",
-    "text": "Зубцовский район\nТверская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Зубцовский",
-    "region": "Тверская область",
-    "lat": 56.1263568,
-    "lon": 34.816375
-  },
-  {
-    "id": "vrv_radar_116663_Новомосковск",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T22:26:46+00:00",
-    "text": "Новомосковск\nТульская область\nРабота ПВО по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Новомосковск",
-    "region": "Тульская область",
-    "lat": 54.011013,
-    "lon": 38.290943
-  },
-  {
-    "id": "kupolrussia_169684",
-    "channel": "kupolrussia",
-    "date": "2026-12-22T22:27:09+00:00",
-    "text": "Оленевка \nПринять меры безопасности \nФиксация с моря\nРеспублика Крым",
-    "type": "alert",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_116664_Нижний Новгород",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T22:27:38+00:00",
-    "text": "Нижний Новгород\nНижегородская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Нижний Новгород",
-    "region": "Нижегородская область",
-    "lat": 56.3264816,
-    "lon": 44.0051395
-  },
-  {
-    "id": "LPRalarm_278855",
-    "channel": "LPRalarm",
-    "date": "2026-12-22T22:28:11+00:00",
-    "text": "Южнее Фащевки фиксации БПЛА в направлении Красный Луч / Миусинск\nМеры безопасности\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "vrv_radar_116665_Ярославский",
     "channel": "vrv_radar",
     "date": "2026-12-22T22:30:13+00:00",
@@ -21996,6 +21941,61 @@
     "type": "drone",
     "location_name": null,
     "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_100129",
+    "channel": "locatorru",
+    "date": "2026-12-24T18:01:46+00:00",
+    "text": "По фиксациям всё чисто. Запусков нет. В случае изменении оперативной обстановки, сообщим. \nДоброй и тихой ночи! 🫡\n\n📡Локатор России - @locatorru",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_116967",
+    "channel": "vrv_radar",
+    "date": "2026-12-24T18:06:48+00:00",
+    "text": "Астраханская область\nРеспублика Калмыкия\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
+    "type": "missile",
+    "location_name": null,
+    "region": "Астраханская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279386",
+    "channel": "LPRalarm",
+    "date": "2026-12-24T18:11:51+00:00",
+    "text": "Севернее Соледара ДНР на восток фиксация БПЛА в направлении Врубовка, Попасная и близлежащие\nМеры безопасности\nЛДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_170316",
+    "channel": "kupolrussia",
+    "date": "2026-12-24T18:14:11+00:00",
+    "text": "Астраханская область \nУчения",
+    "type": "unknown",
+    "location_name": null,
+    "region": "Астраханская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_170317",
+    "channel": "kupolrussia",
+    "date": "2026-12-24T18:15:20+00:00",
+    "text": "Соледар и далее на восток фиксация БПЛА на электротяге.\nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
     "lat": null,
     "lon": null
   }
