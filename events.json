@@ -1,38 +1,5 @@
 [
   {
-    "id": "vrv_radar_116688_Костромской",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T23:11:09+00:00",
-    "text": "Костромской район\nКостромская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Костромской",
-    "region": "Костромская область",
-    "lat": 57.769617,
-    "lon": 40.9297223
-  },
-  {
-    "id": "LPRalarm_278861",
-    "channel": "LPRalarm",
-    "date": "2026-12-22T23:11:31+00:00",
-    "text": "Новоконстантиновка и далее в Азовское море, тревога по БПЛА\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_116689_Комсомольский",
-    "channel": "vrv_radar",
-    "date": "2026-12-22T23:11:50+00:00",
-    "text": "Комсомольский район\nИвановская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Комсомольский",
-    "region": "Ивановская область",
-    "lat": 57.1075294,
-    "lon": 40.3594881
-  },
-  {
     "id": "kupolrussia_169712",
     "channel": "kupolrussia",
     "date": "2026-12-22T23:11:51+00:00",
@@ -21996,6 +21963,39 @@
     "type": "unknown",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279416",
+    "channel": "LPRalarm",
+    "date": "2026-12-25T08:21:43+00:00",
+    "text": "Новоэкономическое, Гродовка, Новогродовка и близлежащие \nОпасность по БПЛА Дартс \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279417",
+    "channel": "LPRalarm",
+    "date": "2026-12-25T08:23:07+00:00",
+    "text": "Трасса Дебальцево - Ясиноватая\nОпасность по БПЛА\nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279418",
+    "channel": "LPRalarm",
+    "date": "2026-12-25T08:26:18+00:00",
+    "text": "Ясиноватая, Криничная, Ханжёнково, Корсунь и близлежащие \nОпасность по БПЛА, в том числе и на электротяге \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
     "lat": null,
     "lon": null
   }
