@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-25T19:09:21+00:00",
+        "last_updated": "2026-12-25T19:32:54+00:00",
+        "path_labels": [
+          "Акимовский",
+          "Приазовье (Краснодарский край)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            38.6274314,
+            44.9954981
+          ],
+          [
+            38.1017316,
+            45.2696697
+          ]
+        ]
+      }
+    }
+  ]
 }
