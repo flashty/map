@@ -9,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "Межводное\nВодопойное и близлежащие \nВнимание по БПЛА с моря.\nРеспублика Крым \nЧерноморский район",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-25T19:39:49+00:00",
-    "expires_at": "2026-12-25T20:39:49+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
@@ -29,16 +19,6 @@
     "count": null,
     "count_approx": false
   },
-  "краснодарск": {
-    "display_name": "Краснодарский край",
-    "type": "drone",
-    "text": "Приазовье Краснодарский край \nВнимание по БПЛА с моря.\nВ том числе на электротяге",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-25T19:32:54+00:00",
-    "expires_at": "2026-12-25T20:32:54+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "днепропетровск": {
     "display_name": "Днепропетровской области",
     "type": "drone",
@@ -46,6 +26,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-25T20:06:50+00:00",
     "expires_at": "2026-12-25T21:06:50+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Донецк и близлежащие \nОпасность по БПЛА \nДНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-25T20:38:49+00:00",
+    "expires_at": "2026-12-25T21:38:49+00:00",
     "count": null,
     "count_approx": false
   }
