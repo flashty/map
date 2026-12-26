@@ -2,10 +2,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Белокуракинский округ\nТревога по БПЛА сохраняется\nЛНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-26T08:00:25+00:00",
-    "expires_at": "2026-12-26T09:00:25+00:00",
+    "text": "Цветные Пески в направлении Луганска фиксация БПЛА \nЛНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-26T08:08:45+00:00",
+    "expires_at": "2026-12-26T09:08:45+00:00",
     "count": null,
     "count_approx": false
   },
@@ -32,10 +32,10 @@
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Донецк Киевский, Куйбышевский районы и близлежащие \nТревога по БПЛА на электротяге \nДНР",
+    "text": "Трасса Дебальцево ДНР - Фащевка - Красный Луч\nТревога по БПЛА\nЛНР",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-26T07:11:46+00:00",
-    "expires_at": "2026-12-26T08:11:46+00:00",
+    "updated_at": "2026-12-26T08:02:27+00:00",
+    "expires_at": "2026-12-26T09:02:27+00:00",
     "count": null,
     "count_approx": false
   },
@@ -52,10 +52,10 @@
   "херсонск": {
     "display_name": "Херсонская область",
     "type": "drone",
-    "text": "Новоалексеевка - Рыково\nОпасность по БПЛА\nОсобое внимание трасса \nХерсонская область РФ",
+    "text": "Тарасовка Брилевка\nОпасность по БПЛА Хорнет\nХерсонская область РФ",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-26T07:39:35+00:00",
-    "expires_at": "2026-12-26T08:39:35+00:00",
+    "updated_at": "2026-12-26T08:14:24+00:00",
+    "expires_at": "2026-12-26T09:14:24+00:00",
     "count": null,
     "count_approx": false
   },
@@ -79,16 +79,6 @@
     "count": null,
     "count_approx": false
   },
-  "воронежск": {
-    "display_name": "Воронежская область",
-    "type": "drone",
-    "text": "Воронежская область \nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "channel": "radarrussiia",
-    "updated_at": "2026-12-26T07:13:34+00:00",
-    "expires_at": "2026-12-26T08:13:34+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "и": {
     "display_name": "Республикой и",
     "type": "drone",
@@ -102,10 +92,20 @@
   "пермск": {
     "display_name": "Пермский край",
     "type": "drone",
-    "text": "Пермь\nПермский край \nОпасность по БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-26T07:55:51+00:00",
-    "expires_at": "2026-12-26T08:55:51+00:00",
+    "text": "Новоильинский, Нытвенский район, Пермский край - возможно пролёты БПЛА с запада на восток. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-26T08:05:33+00:00",
+    "expires_at": "2026-12-26T09:05:33+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "астраханск": {
+    "display_name": "Астраханская область",
+    "type": "drone",
+    "text": "Астраханская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "channel": "radarrussiia",
+    "updated_at": "2026-12-26T08:06:08+00:00",
+    "expires_at": "2026-12-26T09:06:08+00:00",
     "count": null,
     "count_approx": false
   }

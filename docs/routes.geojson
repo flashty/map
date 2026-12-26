@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-26T07:54:46+00:00",
+        "last_updated": "2026-12-26T08:05:33+00:00",
+        "path_labels": [
+          "Култаево (Пермский край)",
+          "Новоильинский (Пермский край)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            55.9284617,
+            57.8946385
+          ],
+          [
+            55.4785538,
+            57.8966978
+          ]
+        ]
+      }
+    }
+  ]
 }
