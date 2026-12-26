@@ -1,82 +1,5 @@
 [
   {
-    "id": "LPRalarm_279175",
-    "channel": "LPRalarm",
-    "date": "2026-12-23T17:20:07+00:00",
-    "text": "Старобельск и близлежащие\nТревога по БПЛА повторно\n\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_170120",
-    "channel": "kupolrussia",
-    "date": "2026-12-23T17:20:24+00:00",
-    "text": "Ростовская область\nМиллеровский район, Слобода Колодези фиксации БПЛА и далее на восток.",
-    "type": "drone",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_279176_Брянск",
-    "channel": "LPRalarm",
-    "date": "2026-12-23T17:20:37+00:00",
-    "text": "Брянск и близлежащие населенные пункты тревога по БПЛА и барражирующим боеприпасам",
-    "type": "drone",
-    "location_name": "Брянск",
-    "region": null,
-    "lat": 53.2423778,
-    "lon": 34.3668288
-  },
-  {
-    "id": "kupolrussia_170121_Миллеровский",
-    "channel": "kupolrussia",
-    "date": "2026-12-23T17:20:37+00:00",
-    "text": "Миллеровский район \nОпасность по БПЛА \nПовторно \nРостовская область",
-    "type": "drone",
-    "location_name": "Миллеровский",
-    "region": "Ростовская область",
-    "lat": 49.0249872,
-    "lon": 40.2651861
-  },
-  {
-    "id": "kupolrussia_170122",
-    "channel": "kupolrussia",
-    "date": "2026-12-23T17:21:22+00:00",
-    "text": "Белая Калитва и близлежащие \nОпасность по БПЛА \nРостовская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_279177",
-    "channel": "LPRalarm",
-    "date": "2026-12-23T17:21:32+00:00",
-    "text": "Миллеровский район и далее на восток в направлении Волгоградской области повторно тревога по БПЛА \n\nЛНР продолжаются фиксации БПЛА в направлении Воронежской и Ростовской области",
-    "type": "drone",
-    "location_name": null,
-    "region": "Волгоградской области",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_170123",
-    "channel": "kupolrussia",
-    "date": "2026-12-23T17:21:45+00:00",
-    "text": "Каменск-Шахтинский \nМорозовск и близлежащие \nОпасность по БПЛА \nРостовская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_170124",
     "channel": "kupolrussia",
     "date": "2026-12-23T17:22:04+00:00",
@@ -21996,6 +21919,83 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Республика Удмуртия",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279735",
+    "channel": "LPRalarm",
+    "date": "2026-12-26T11:31:22+00:00",
+    "text": "А/дорога\nБехтери Новофедоровка Железный порт\nТревога по Бпла хорнет\nСкадовский район\nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279736",
+    "channel": "LPRalarm",
+    "date": "2026-12-26T11:37:08+00:00",
+    "text": "Зоринск, Артемовск и далее в направлении Перевальск, Алчевск\nТревога по БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279737",
+    "channel": "LPRalarm",
+    "date": "2026-12-26T11:37:43+00:00",
+    "text": "Трасса \nДебальцево - Зоринск \nТревога по БПЛА\nЛДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_170755",
+    "channel": "kupolrussia",
+    "date": "2026-12-26T11:38:56+00:00",
+    "text": "Токмак и далее на юг\nЗапорожская область РФ \nОпасность по БПЛА, в т.ч. на электротяге",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279738",
+    "channel": "LPRalarm",
+    "date": "2026-12-26T11:40:15+00:00",
+    "text": "Токмак\nТокмакский район\nОпасность по БПЛА и далее в направлении Мелитопольского района\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279739",
+    "channel": "LPRalarm",
+    "date": "2026-12-26T11:44:28+00:00",
+    "text": "А/ дорога\nМирное - Новогоровка - Таврия - Покровское - Токмак\nОпасность по ФПВ \nЗапорожская область РФ",
+    "type": "alert",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_279740",
+    "channel": "LPRalarm",
+    "date": "2026-12-26T11:45:36+00:00",
+    "text": "Николаевская область в направлении примерно Каховка Херсонская область РФ фиксации БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Николаевская область",
     "lat": null,
     "lon": null
   }
