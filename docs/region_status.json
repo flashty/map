@@ -12,20 +12,10 @@
   "курск": {
     "display_name": "Курская область",
     "type": "drone",
-    "text": "Льгов, Курчатов и близлежащие \nОпасность по БПЛА \nКурская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-26T22:56:03+00:00",
-    "expires_at": "2026-12-26T23:56:03+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "орловск": {
-    "display_name": "Орловская область",
-    "type": "drone",
-    "text": "Троснянский район\nОрловская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-26T22:15:13+00:00",
-    "expires_at": "2026-12-26T23:15:13+00:00",
+    "text": "Курчатов, Курск и близлежащие, Курская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-26T23:15:44+00:00",
+    "expires_at": "2026-12-27T00:15:44+00:00",
     "count": null,
     "count_approx": false
   },
@@ -41,11 +31,11 @@
   },
   "краснодарск": {
     "display_name": "Краснодарский край",
-    "type": "drone",
-    "text": "Школьный, Крымский район, Краснодарский край - фиксация БПЛА в направлении Варнавинского водохранилища. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-26T23:00:21+00:00",
-    "expires_at": "2026-12-27T00:00:21+00:00",
+    "type": "alert",
+    "text": "Крымский район\nКраснодарский край\nМеры безопасности",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-26T23:13:00+00:00",
+    "expires_at": "2026-12-27T00:13:00+00:00",
     "count": null,
     "count_approx": false
   },
@@ -69,16 +59,6 @@
     "count": null,
     "count_approx": false
   },
-  "рязанск": {
-    "display_name": "Рязанская область",
-    "type": "drone",
-    "text": "Скопинский район\nРязанская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-26T22:49:58+00:00",
-    "expires_at": "2026-12-26T23:49:58+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "адыгея": {
     "display_name": "Республика Адыгея",
     "type": "drone",
@@ -86,6 +66,26 @@
     "channel": "locatorru",
     "updated_at": "2026-12-26T22:52:32+00:00",
     "expires_at": "2026-12-26T23:52:32+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "крым": {
+    "display_name": "Республика Крым",
+    "type": "drone",
+    "text": "Керченский полуостров\nОпасность по БПЛА\nРеспублика Крым",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-26T23:10:49+00:00",
+    "expires_at": "2026-12-27T00:10:49+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "волгоградск": {
+    "display_name": "Волгоградская область",
+    "type": "drone",
+    "text": "Светлоярский район\nВолгоградская область\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-26T23:11:31+00:00",
+    "expires_at": "2026-12-27T00:11:31+00:00",
     "count": null,
     "count_approx": false
   }
