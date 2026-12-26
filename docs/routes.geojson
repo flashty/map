@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-26T12:40:02+00:00",
+        "last_updated": "2026-12-26T12:59:35+00:00",
+        "path_labels": [
+          "Россошанский (Воронежская область)",
+          "Подгоренский (Воронежская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.6627682,
+            50.1186442
+          ],
+          [
+            39.638832,
+            50.403614
+          ]
+        ]
+      }
+    }
+  ]
 }
