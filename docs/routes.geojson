@@ -1,30 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "type": "drone",
-        "started_at": "2026-12-26T08:47:13+00:00",
-        "last_updated": "2026-12-26T09:01:29+00:00",
-        "path_labels": [
-          "Уральский (Пермский край)",
-          "Нытвенский (Пермский край)"
-        ]
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            55.5175276,
-            57.9333616
-          ],
-          [
-            55.3084344,
-            58.108438
-          ]
-        ]
-      }
-    }
-  ]
+  "features": []
 }
