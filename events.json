@@ -1,38 +1,5 @@
 [
   {
-    "id": "vrv_radar_117137_Козловский",
-    "channel": "vrv_radar",
-    "date": "2026-12-26T05:35:30+00:00",
-    "text": "Козловский район\nРеспублика Чувашия\nФиксации БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Козловский",
-    "region": "Республика Чувашия",
-    "lat": 55.817448,
-    "lon": 48.0863509
-  },
-  {
-    "id": "vrv_radar_117138",
-    "channel": "vrv_radar",
-    "date": "2026-12-26T05:35:36+00:00",
-    "text": "Кировская область\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Кировская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_170615",
-    "channel": "kupolrussia",
-    "date": "2026-12-26T05:35:53+00:00",
-    "text": "Кировская область \nОтбой Ракетной опасности",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Кировская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "vrv_radar_117139_Зеленодольский",
     "channel": "vrv_radar",
     "date": "2026-12-26T05:35:58+00:00",
@@ -21996,6 +21963,39 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Белгородской областей",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280082",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T07:01:37+00:00",
+    "text": "Курская область\nХомутовка и близлежащие\nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280083",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T07:04:32+00:00",
+    "text": "Новороссийск\nОтбой опасности БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_100474",
+    "channel": "locatorru",
+    "date": "2026-12-27T07:07:10+00:00",
+    "text": "🫡Помочь нашей команде можно через сервис Т-Банк(оплата по СБП) \nhttps://pay.cloudtips.ru/p/45774fc7\n\nСпасибо большое за помощь и тёплые слова в адрес нашей команды. Всех видим и бесконечно благодарим для нас это многое значит.🙏❤️",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
