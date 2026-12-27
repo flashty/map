@@ -1,82 +1,5 @@
 [
   {
-    "id": "LPRalarm_279727",
-    "channel": "LPRalarm",
-    "date": "2026-12-26T11:00:25+00:00",
-    "text": "Старобельск и близлежащие\nТревога по БПЛА сохраняется\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_170750",
-    "channel": "kupolrussia",
-    "date": "2026-12-26T11:01:43+00:00",
-    "text": "Донецк\nОпасность по БПЛА\nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_117202",
-    "channel": "vrv_radar",
-    "date": "2026-12-26T11:03:08+00:00",
-    "text": "Пермь и близлежащие \nПермский край\nМеры безопасности",
-    "type": "alert",
-    "location_name": null,
-    "region": "Пермский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_279728",
-    "channel": "LPRalarm",
-    "date": "2026-12-26T11:04:01+00:00",
-    "text": "Боровское , Лисичанск и близлежащие\nТревога по БПЛА\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "radarrussiia_104809",
-    "channel": "radarrussiia",
-    "date": "2026-12-26T11:06:16+00:00",
-    "text": "Пермь и близлежащие \nПермский край\nМеры безопасности\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "type": "alert",
-    "location_name": null,
-    "region": "Пермский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_170751",
-    "channel": "kupolrussia",
-    "date": "2026-12-26T11:09:00+00:00",
-    "text": "Запад Крыма \nМыс Тарханкут и близлежащие \nОтбой беспилотной опасности по ранее объявленным",
-    "type": "all_clear",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_170752",
-    "channel": "kupolrussia",
-    "date": "2026-12-26T11:11:29+00:00",
-    "text": "Каменка, Камыш-Заря и близлежашие\nОпасность по БПЛА на электротяге\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_279729",
     "channel": "LPRalarm",
     "date": "2026-12-26T11:12:39+00:00",
@@ -21996,6 +21919,83 @@
     "type": "drone",
     "location_name": null,
     "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280239",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T15:34:54+00:00",
+    "text": "Старобельск и близлежащие\nТревога по БПЛА на электротяге\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_171377",
+    "channel": "kupolrussia",
+    "date": "2026-12-27T15:36:01+00:00",
+    "text": "Старобельск \nСтаробельский МО \nОпасность по БПЛА Хорнет \nОсобе внимание трассы \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280240",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T15:41:25+00:00",
+    "text": "Трасса Енакиево-Никишино, район нп Ольховатка\nДНР \nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280241_Новоозерное",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T15:42:17+00:00",
+    "text": "От севернее Тарханкут в направлении Новоозерное, Евпатория и далее \n\nТревога по реактивным БПЛА \nИ близлежащие населенные пункты по указанному пути",
+    "type": "drone",
+    "location_name": "Новоозерное",
+    "region": null,
+    "lat": 53.4770285,
+    "lon": 85.613183
+  },
+  {
+    "id": "kupolrussia_171378",
+    "channel": "kupolrussia",
+    "date": "2026-12-27T15:43:25+00:00",
+    "text": "Черноморский р-н \nРаздольненский р-н \nКрасноперекопский р-н \nРеспублика Крым \nС моря тревога по реактивным БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280242",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T15:43:33+00:00",
+    "text": "Отбой тревоги по реактивным БПЛА Тарханкут - Новоозерное - Евпатория",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280243",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T15:44:47+00:00",
+    "text": "Северо-запад Крыма тревога по реактивным БПЛА в направлении Черноморское с моря. И далее в тыл в направлении Евпатория, Саки \n\nПовторно",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
