@@ -1,93 +1,5 @@
 [
   {
-    "id": "LPRalarm_279689",
-    "channel": "LPRalarm",
-    "date": "2026-12-26T09:15:00+00:00",
-    "text": "Старобельск и близлежащие\nТревога по БПЛА повторно\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_170706",
-    "channel": "kupolrussia",
-    "date": "2026-12-26T09:17:07+00:00",
-    "text": "Северодонецк \nИ далее в направлении Белогоровки\nТревога по БПЛА Хорнет\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_279690",
-    "channel": "LPRalarm",
-    "date": "2026-12-26T09:19:16+00:00",
-    "text": "Северск ДНР в направлении Лисичанск идет БПЛА\nЛДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_170707",
-    "channel": "kupolrussia",
-    "date": "2026-12-26T09:21:51+00:00",
-    "text": "Р—280 \nАкимовка- Мелитополь Мелитополь-Владимировка Владимировка-Приморск Приморск-Бердянск Бердянск-Червоное Поле\nЗапорожская область РФ \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_170708",
-    "channel": "kupolrussia",
-    "date": "2026-12-26T09:21:56+00:00",
-    "text": "Опасность БПЛА и ФПВ на участке трассы Р-280\nАкимовка- Мелитополь, Мелитополь-Владимировка, Владимировка-Приморск, Приморск-Бердянск, Бердянск-Червоное Поле \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_100283",
-    "channel": "locatorru",
-    "date": "2026-12-26T09:22:19+00:00",
-    "text": "г.Пермь и район, Пермский край - угроза атаки БПЛА сохраняется. Продолжаются фиксации БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Пермский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_117198_Пермь",
-    "channel": "vrv_radar",
-    "date": "2026-12-26T09:22:59+00:00",
-    "text": "Пермь\nПермский край\nРабота ПВО по БПЛА",
-    "type": "drone",
-    "location_name": "Пермь",
-    "region": "Пермский край",
-    "lat": 58.0108531,
-    "lon": 56.2318528
-  },
-  {
-    "id": "LPRalarm_279691",
-    "channel": "LPRalarm",
-    "date": "2026-12-26T09:23:08+00:00",
-    "text": "Северодонецк в направлении Метелкино \nТревога по БПЛА\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_170709_Пермь",
     "channel": "kupolrussia",
     "date": "2026-12-26T09:24:22+00:00",
@@ -21996,6 +21908,94 @@
     "type": "drone",
     "location_name": null,
     "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280205_Шебекинский",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T13:16:10+00:00",
+    "text": "Вознесеновка\nШебекинский район\nОбстрел\nБелгородская область",
+    "type": "shelling",
+    "location_name": "Шебекинский",
+    "region": "Белгородская область",
+    "lat": 50.438988,
+    "lon": 36.8728034
+  },
+  {
+    "id": "LPRalarm_280206",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T13:23:38+00:00",
+    "text": "Малиновка, Отрадное, Октябрьский, КПП Октябрьский,займите укрытие. В вашем направлении Ударный БПЛА\nБелгородский район\nБелгородской области",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280207",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T13:24:19+00:00",
+    "text": "Трасса М2 КПП Октябрьский-Политотдельский\nТревога по Бпла\nБелгородский район\nБелгородской области",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_171349",
+    "channel": "kupolrussia",
+    "date": "2026-12-27T13:25:40+00:00",
+    "text": "Внуково и близлежащие \nРеспублика Крым \nвнимание по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280208",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T13:25:52+00:00",
+    "text": "Лисичанск, Северодонецк и близлежащие\nТревога по БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280209",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T13:29:38+00:00",
+    "text": "Красная Поляна, Внуково\nЧерноморский район\nРеспублика Крым\nОпасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280210",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T13:30:28+00:00",
+    "text": "Трасса \nСофиевка Чкалово Новотроицкое \nТревога по БПЛА Хорнет \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_171350",
+    "channel": "kupolrussia",
+    "date": "2026-12-27T13:30:54+00:00",
+    "text": "Софиевка \nЧкалово и ближайшее \nХерсонская область РФ \nопасность по БПЛА Хорнет",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
     "lat": null,
     "lon": null
   }
