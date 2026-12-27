@@ -1,49 +1,5 @@
 [
   {
-    "id": "radarrussiia_104780",
-    "channel": "radarrussiia",
-    "date": "2026-12-26T06:02:47+00:00",
-    "text": "Пермский край\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "type": "drone",
-    "location_name": null,
-    "region": "Пермский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_100238",
-    "channel": "locatorru",
-    "date": "2026-12-26T06:02:56+00:00",
-    "text": "Республика Мордовия - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Республика Мордовия",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_117151",
-    "channel": "vrv_radar",
-    "date": "2026-12-26T06:03:25+00:00",
-    "text": "Республика Удмуртия\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Республика Удмуртия",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_170627",
-    "channel": "kupolrussia",
-    "date": "2026-12-26T06:04:24+00:00",
-    "text": "Бузулук \nОренбургская область фиксации БПЛА в направлении Сорочинск по трассе и далее Оренбург",
-    "type": "drone",
-    "location_name": null,
-    "region": "Оренбургская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "locatorru_100239",
     "channel": "locatorru",
     "date": "2026-12-26T06:04:25+00:00",
@@ -21998,5 +21954,49 @@
     "region": "Херсонская область",
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "kupolrussia_171227",
+    "channel": "kupolrussia",
+    "date": "2026-12-27T08:51:37+00:00",
+    "text": "Шахтёрск \nТорез и близлежащие \nОпасность по БПЛА \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280103",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T08:52:24+00:00",
+    "text": "Донецк, Макеевка, Харцызск, Зугрэс, Шахтёрск, Торез, Снежное и близлежащие \nОпасность по БПЛА \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280104_Макеевка",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T08:52:55+00:00",
+    "text": "Трасса Красный Луч-Макеевка, район нп Шахтерск\nОпасность по БПЛА , в направлении Нп Северное\nЛДНР",
+    "type": "drone",
+    "location_name": "Макеевка",
+    "region": null,
+    "lat": 52.0719529,
+    "lon": 35.7811403
+  },
+  {
+    "id": "LPRalarm_280105_Лазурное",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T08:57:53+00:00",
+    "text": "Скадовск, Лазурное, Железный Порт \nОпасность по БПЛА Хорнет с севера",
+    "type": "drone",
+    "location_name": "Лазурное",
+    "region": null,
+    "lat": 50.493057,
+    "lon": 38.077286
   }
 ]
