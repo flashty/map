@@ -2,10 +2,10 @@
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Черниговка Запорожская область РФ на восток в направлении Червоное Поле, юг ДНР \n\nОпасность по БПЛА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-27T08:12:11+00:00",
-    "expires_at": "2026-12-27T09:12:11+00:00",
+    "text": "Енакиево, Шахтерск \nОпасность по БПЛА\nДНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-27T08:18:52+00:00",
+    "expires_at": "2026-12-27T09:18:52+00:00",
     "count": null,
     "count_approx": false
   },
@@ -26,6 +26,26 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-27T08:12:11+00:00",
     "expires_at": "2026-12-27T09:12:11+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Нижнее, Желобок и далее в направлении Смелое\nТревога по БПЛА\nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-27T08:19:45+00:00",
+    "expires_at": "2026-12-27T09:19:45+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Чкалово - Чаплынка\nОпасность по БПЛА\nХерсонская область РФ",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-27T08:30:29+00:00",
+    "expires_at": "2026-12-27T09:30:29+00:00",
     "count": null,
     "count_approx": false
   }
