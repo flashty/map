@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-27T12:28:53+00:00",
+        "last_updated": "2026-12-27T12:51:48+00:00",
+        "path_labels": [
+          "Почепский (Брянская область)",
+          "Жирятинский (Брянская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            33.493436,
+            52.9262598
+          ],
+          [
+            33.646144,
+            53.2206546
+          ]
+        ]
+      }
+    }
+  ]
 }
