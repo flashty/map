@@ -2,20 +2,10 @@
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
-    "text": "Черниговка\nИ далее в направлении \nБердянск \nТревога по БПЛА \nЗапорожская область РФ",
+    "text": "Приморск\nАзов\nШевченко и близлежащие \nТревога по БПЛА в том числе реактивные БПЛА \nЗапорожская область РФ",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-27T21:17:56+00:00",
-    "expires_at": "2026-12-27T22:17:56+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "воронежск": {
-    "display_name": "Воронежской области",
-    "type": "missile",
-    "text": "Для Воронежской области в настоящий момент ракетной угрозы не фиксируем",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-27T21:29:16+00:00",
-    "expires_at": "2026-12-27T22:29:16+00:00",
+    "updated_at": "2026-12-27T21:44:59+00:00",
+    "expires_at": "2026-12-27T22:44:59+00:00",
     "count": null,
     "count_approx": false
   },
@@ -26,56 +16,6 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-27T21:26:32+00:00",
     "expires_at": "2026-12-27T22:26:32+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "саратовск": {
-    "display_name": "Саратовская область",
-    "type": "drone",
-    "text": "Волгоградская область\nСаратовская область\nПензенская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "channel": "radarrussiia",
-    "updated_at": "2026-12-27T20:38:03+00:00",
-    "expires_at": "2026-12-27T21:38:03+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "белгородск": {
-    "display_name": "Белгородская область",
-    "type": "missile",
-    "text": "Старый Оскол \nРакетная опасность \nБелгородская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-27T21:29:14+00:00",
-    "expires_at": "2026-12-27T22:29:14+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "пензенск": {
-    "display_name": "Пензенская область",
-    "type": "drone",
-    "text": "Волгоградская область\nСаратовская область\nПензенская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "channel": "radarrussiia",
-    "updated_at": "2026-12-27T20:38:03+00:00",
-    "expires_at": "2026-12-27T21:38:03+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "луганск": {
-    "display_name": "Луганская область",
-    "type": "drone",
-    "text": "Ароповка ЛНР \nФиксации БПЛА в направлении Белокуракино",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-27T20:45:07+00:00",
-    "expires_at": "2026-12-27T21:45:07+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "тамбовск": {
-    "display_name": "Тамбовская область",
-    "type": "missile",
-    "text": "Липецкая область, Воронежская область, Тамбовская область - ракетная опасность! \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-27T21:26:33+00:00",
-    "expires_at": "2026-12-27T22:26:33+00:00",
     "count": null,
     "count_approx": false
   },
@@ -99,53 +39,23 @@
     "count": null,
     "count_approx": false
   },
-  "курск": {
-    "display_name": "Курская область",
-    "type": "missile",
-    "text": "Курская, Орловская область ракетная тревога",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-27T21:30:41+00:00",
-    "expires_at": "2026-12-27T22:30:41+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "липецк": {
-    "display_name": "Липецкая область",
-    "type": "missile",
-    "text": "Орловская область\nЛипецкая область\nРакетная опасность\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "channel": "radarrussiia",
-    "updated_at": "2026-12-27T21:30:34+00:00",
-    "expires_at": "2026-12-27T22:30:34+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "орловск": {
-    "display_name": "Орловская область",
-    "type": "missile",
-    "text": "Курская, Орловская область ракетная тревога",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-27T21:30:41+00:00",
-    "expires_at": "2026-12-27T22:30:41+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "тульск": {
-    "display_name": "Тульская область",
-    "type": "missile",
-    "text": "Тульская область\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-27T21:30:38+00:00",
-    "expires_at": "2026-12-27T22:30:38+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "московск": {
     "display_name": "Московская область",
     "type": "missile",
-    "text": "Московская область\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-27T21:30:44+00:00",
-    "expires_at": "2026-12-27T22:30:44+00:00",
+    "text": "Тульская область\nМосковская область\nРакетная опасность\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "channel": "radarrussiia",
+    "updated_at": "2026-12-27T21:32:49+00:00",
+    "expires_at": "2026-12-27T22:32:49+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "краснодарск": {
+    "display_name": "Краснодарский край",
+    "type": "drone",
+    "text": "Группа БПЛА обходит Севастополь по морю идёт в сторону Новороссийск, Сочи, Краснодарский край.\n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-27T21:41:12+00:00",
+    "expires_at": "2026-12-27T22:41:12+00:00",
     "count": null,
     "count_approx": false
   }
