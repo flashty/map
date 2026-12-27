@@ -39,26 +39,6 @@
     "count": null,
     "count_approx": false
   },
-  "орловск": {
-    "display_name": "Орловская область",
-    "type": "drone",
-    "text": "Орловская область \nОпасность по БПЛА",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-27T12:33:17+00:00",
-    "expires_at": "2026-12-27T13:33:17+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "воронежск": {
-    "display_name": "Воронежская область",
-    "type": "drone",
-    "text": "Воронежская область \nОпасность по БПЛА",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-27T12:43:44+00:00",
-    "expires_at": "2026-12-27T13:43:44+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "запорожск": {
     "display_name": "Запорожская область",
     "type": "drone",
@@ -72,10 +52,10 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Лисичанск, Северодонецк и близлежащие\nТревога по БПЛА\nЛНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-27T13:25:52+00:00",
-    "expires_at": "2026-12-27T14:25:52+00:00",
+    "text": "Сватово и близлежащие \nОпасность по БПЛА \nЛНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-27T13:40:05+00:00",
+    "expires_at": "2026-12-27T14:40:05+00:00",
     "count": null,
     "count_approx": false
   },
@@ -86,6 +66,26 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-27T13:29:38+00:00",
     "expires_at": "2026-12-27T14:29:38+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "краснодарск": {
+    "display_name": "Краснодарский край",
+    "type": "drone",
+    "text": "Краснодарский край\nРеспублика Адыгея \nОпасность по БПЛА",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-27T13:45:16+00:00",
+    "expires_at": "2026-12-27T14:45:16+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "адыгея": {
+    "display_name": "Республика Адыгея",
+    "type": "drone",
+    "text": "Краснодарский край\nРеспублика Адыгея \nОпасность по БПЛА",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-27T13:45:16+00:00",
+    "expires_at": "2026-12-27T14:45:16+00:00",
     "count": null,
     "count_approx": false
   }
