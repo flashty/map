@@ -1,82 +1,5 @@
 [
   {
-    "id": "locatorru_100287",
-    "channel": "locatorru",
-    "date": "2026-12-26T10:42:57+00:00",
-    "text": "Пермский край - предварительно отбились. Ожидаем отбой. \n\n📡Локатор России - @locatorru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Пермский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_170746",
-    "channel": "kupolrussia",
-    "date": "2026-12-26T10:48:45+00:00",
-    "text": "Оленевка \nТарханкут \nОпасность по БПЛА с моря \nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_279719",
-    "channel": "LPRalarm",
-    "date": "2026-12-26T10:50:05+00:00",
-    "text": "Курская область\nОтбой опасности БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_170747",
-    "channel": "kupolrussia",
-    "date": "2026-12-26T10:50:07+00:00",
-    "text": "Курская область \nОтбой опасности по БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_279720",
-    "channel": "LPRalarm",
-    "date": "2026-12-26T10:50:33+00:00",
-    "text": "Оленевка, Тарханкут, Маяк и близлежащие\nОпасность по БПЛА с моря\nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_100288",
-    "channel": "locatorru",
-    "date": "2026-12-26T10:51:03+00:00",
-    "text": "Курская область, Белгородская область, Воронежская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_170748",
-    "channel": "kupolrussia",
-    "date": "2026-12-26T10:51:09+00:00",
-    "text": "Воронежская область \nОтбой опасности БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Воронежская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "vrv_radar_117201",
     "channel": "vrv_radar",
     "date": "2026-12-26T10:51:15+00:00",
@@ -21998,5 +21921,82 @@
     "region": null,
     "lat": 57.0678755,
     "lon": 30.0873156
+  },
+  {
+    "id": "LPRalarm_280228",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T14:45:53+00:00",
+    "text": "Запуски БПЛА Одесса продолжаются",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280229",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T14:46:57+00:00",
+    "text": "Перекресток Корчма, Каланчак и близлежащие опасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280230",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T14:50:41+00:00",
+    "text": "Новопсков и близлежащие \nОпасность по БПЛА \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280231",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T14:58:56+00:00",
+    "text": "Даровка, Раздольное, Новоукраинка, Тарасовка, Хорлы и близлежащие \nХерсонская область РФ \n\nТревога по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_171373",
+    "channel": "kupolrussia",
+    "date": "2026-12-27T14:59:11+00:00",
+    "text": "Каланчак и близлежащие \nТревога по БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280232",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T14:59:42+00:00",
+    "text": "Армянск, Красноперекопск, Раздольное Раздольненский район \nРеспублика Крым \n\nВнимание по возможным БПЛА с моря от Херсонской области РФ из района Хорлы",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280233",
+    "channel": "LPRalarm",
+    "date": "2026-12-27T15:00:06+00:00",
+    "text": "Каланчак и близлежащие тревога по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
   }
 ]
