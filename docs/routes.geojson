@@ -25,6 +25,31 @@
           ]
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-28T05:24:58+00:00",
+        "last_updated": "2026-12-28T05:56:35+00:00",
+        "path_labels": [
+          "Апшеронск",
+          "Счастье"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.733173,
+            44.4674401
+          ],
+          [
+            40.0108772,
+            44.2833363
+          ]
+        ]
+      }
     }
   ]
 }
