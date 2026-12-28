@@ -1,49 +1,5 @@
 [
   {
-    "id": "LPRalarm_280100_Титан",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T08:37:08+00:00",
-    "text": "Чаплынка с востока тревога по БПЛА \n\nОсобое внимание АПП Перекоп, Титан, Армянск, АПП Армянск, Каланчак и близлежащие",
-    "type": "drone",
-    "location_name": "Титан",
-    "region": null,
-    "lat": 67.560455,
-    "lon": 33.639561
-  },
-  {
-    "id": "LPRalarm_280101",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T08:37:19+00:00",
-    "text": "Криничная, Харцызск, Зугрэс и близлежащие \nОпасность по БПЛА \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_171224",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T08:37:27+00:00",
-    "text": "Чаплынка и близлежащие \nХерсонская область РФ \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280102",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T08:39:00+00:00",
-    "text": "Новокиевка - в направлении Каланчак \n\nТревога по БПЛА \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_171225",
     "channel": "kupolrussia",
     "date": "2026-12-27T08:39:16+00:00",
@@ -21996,6 +21952,50 @@
     "type": "all_clear",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_171908",
+    "channel": "kupolrussia",
+    "date": "2026-12-28T09:16:38+00:00",
+    "text": "Новая Полтавка\nДНР \nРакетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280632",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T09:16:57+00:00",
+    "text": "Новая Полтавка\nДНР \nРакетная опасность",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_171909",
+    "channel": "kupolrussia",
+    "date": "2026-12-28T09:18:22+00:00",
+    "text": "Покровск\nРакетная опасность \nДНР",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280633",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T09:19:50+00:00",
+    "text": "Покровск\nРакетная опасность \nДНР",
+    "type": "missile",
+    "location_name": null,
+    "region": "Донецкая область",
     "lat": null,
     "lon": null
   }
