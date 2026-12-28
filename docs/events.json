@@ -1,60 +1,5 @@
 [
   {
-    "id": "LPRalarm_280128",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T09:50:55+00:00",
-    "text": "Полтавка и близлежащие \nРакетная опасность \nДНР",
-    "type": "missile",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280129_Новоалексеевка",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T09:52:34+00:00",
-    "text": "Новотроицкое с северо-запада от Чкалово и далее в направлении Новоалексеевка, Геническ \nТревога по БПЛА",
-    "type": "drone",
-    "location_name": "Новоалексеевка",
-    "region": null,
-    "lat": 54.288979,
-    "lon": 55.593761
-  },
-  {
-    "id": "kupolrussia_171260",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T09:53:07+00:00",
-    "text": "Трасса \nНовотроицкое -Новоалексеевка \nОпасность по БПЛА \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_171261",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T09:54:21+00:00",
-    "text": "Рыково \nГеническ и близлежащие \nОпасность по БПЛА с Северо-запада \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280130",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T09:55:58+00:00",
-    "text": "Юрьевка - Луганск\nОтбой тревоги по БПЛА\nЛНР",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_280131",
     "channel": "LPRalarm",
     "date": "2026-12-27T09:56:08+00:00",
@@ -21996,6 +21941,61 @@
     "type": "drone",
     "location_name": null,
     "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280669",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T11:03:45+00:00",
+    "text": "Бехтери и далее в направлении Железный Порт, Лазурное, Скадовск опасность по БПЛА Хорнет \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280670",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T11:03:49+00:00",
+    "text": "Чулаковка - Бехтери\nТревога по БПЛА Хорнет \nХерсонской области РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_171939",
+    "channel": "kupolrussia",
+    "date": "2026-12-28T11:04:10+00:00",
+    "text": "Бехтери и близлежащие \nХерсонская область РФ \nопасность по БПЛА Хорнет",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280671_Рубежное",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T11:15:10+00:00",
+    "text": "Трасса Северодонецк - Рубежное, район нп Рубежное, с ЮЗ приближается 2 БПЛА\n\n181 Обстановка 🟢 Чат | Обратная связь",
+    "type": "drone",
+    "location_name": "Рубежное",
+    "region": null,
+    "lat": 52.481653,
+    "lon": 32.2917909
+  },
+  {
+    "id": "LPRalarm_280672",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T11:15:16+00:00",
+    "text": "Бехтери и далее на Лазурное, Железный Порт, Скадовск \n\nОтбой опасности по БПЛА. \nРежим повышенного внимания сохраняется \n\nХерсонская область РФ",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Херсонская область",
     "lat": null,
     "lon": null
   }
