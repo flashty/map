@@ -12,10 +12,10 @@
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Нп Часов Яр\nОпасность по БПЛА в направлении нп Светлодарск\nДНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-28T15:32:19+00:00",
-    "expires_at": "2026-12-28T16:32:19+00:00",
+    "text": "Красное-Клещеевка\nАртёмовский МО\nДНР\nТревога по БПЛА \nИ далее возможно \nВ направлении \nКодема \nСветлодарск",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-28T16:24:12+00:00",
+    "expires_at": "2026-12-28T17:24:12+00:00",
     "count": null,
     "count_approx": false
   },
@@ -26,16 +26,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-28T15:43:20+00:00",
     "expires_at": "2026-12-28T16:43:20+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "воронежск": {
-    "display_name": "Воронежская область",
-    "type": "drone",
-    "text": "Воронежская область - опасность по БПЛА. \n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-28T15:33:07+00:00",
-    "expires_at": "2026-12-28T16:33:07+00:00",
     "count": null,
     "count_approx": false
   },
@@ -56,6 +46,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-28T16:15:26+00:00",
     "expires_at": "2026-12-28T17:15:26+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "херсонск": {
+    "display_name": "Херсонская область",
+    "type": "drone",
+    "text": "Трасса \nЧулаковка-Бехтери\nХерсонская область РФ \nТревога по БПЛА Хорнет",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-28T16:20:51+00:00",
+    "expires_at": "2026-12-28T17:20:51+00:00",
     "count": null,
     "count_approx": false
   }
