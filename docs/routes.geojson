@@ -1,4 +1,105 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-28T18:16:08+00:00",
+        "last_updated": "2026-12-28T18:53:40+00:00",
+        "path_labels": [
+          "Трубчевский",
+          "Суземский (Брянская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            33.7892267,
+            52.5867776
+          ],
+          [
+            34.0616231,
+            52.410945
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-28T18:16:51+00:00",
+        "last_updated": "2026-12-28T18:47:57+00:00",
+        "path_labels": [
+          "Выгоничский (Брянская область)",
+          "Супонево (Брянская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            33.970228,
+            53.0368833
+          ],
+          [
+            34.309715,
+            53.203522
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-28T18:28:26+00:00",
+        "last_updated": "2026-12-28T18:47:57+00:00",
+        "path_labels": [
+          "Почепский (Брянская область)",
+          "Выгоничи (Брянская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            33.493436,
+            52.9262598
+          ],
+          [
+            34.0683,
+            53.0978
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-28T18:37:36+00:00",
+        "last_updated": "2026-12-28T18:47:57+00:00",
+        "path_labels": [
+          "Брянск",
+          "Сельцо (Брянская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.3668288,
+            53.2423778
+          ],
+          [
+            34.1065866,
+            53.3709842
+          ]
+        ]
+      }
+    }
+  ]
 }
