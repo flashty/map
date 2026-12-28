@@ -1,38 +1,5 @@
 [
   {
-    "id": "LPRalarm_280260",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T16:15:46+00:00",
-    "text": "Троицкий МО, Сватовский МО, Кременской МО\nТревога по БПЛА\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280261",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T16:18:05+00:00",
-    "text": "Бабичево\nТроицкий МО \nТревога по Бпла\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280262",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T16:20:52+00:00",
-    "text": "Вейделевский, Ровеньской районы\nБелгородская область \nОпасность по БПЛА от ЛНР и далее в направлении Воронежской области",
-    "type": "drone",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_280263",
     "channel": "LPRalarm",
     "date": "2026-12-27T16:22:27+00:00",
@@ -21996,6 +21963,39 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280826_Унеча",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T22:33:35+00:00",
+    "text": "Унеча, в направлении Почеп, опасность по БПЛА\nБрянская область",
+    "type": "drone",
+    "location_name": "Унеча",
+    "region": "Брянская область",
+    "lat": 52.8449574,
+    "lon": 32.6700113
+  },
+  {
+    "id": "LPRalarm_280826_Почеп",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T22:33:35+00:00",
+    "text": "Унеча, в направлении Почеп, опасность по БПЛА\nБрянская область",
+    "type": "drone",
+    "location_name": "Почеп",
+    "region": "Брянская область",
+    "lat": 52.9287784,
+    "lon": 33.4544207
+  },
+  {
+    "id": "kupolrussia_172083",
+    "channel": "kupolrussia",
+    "date": "2026-12-28T22:45:14+00:00",
+    "text": "Крынки и далее по направлению \nВеликие Копани \nБлилевка \nКаланчак\nФиксации БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
     "lat": null,
     "lon": null
   }
