@@ -1,49 +1,5 @@
 [
   {
-    "id": "LPRalarm_280058",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T04:03:09+00:00",
-    "text": "Северодонецк и близлежащие\nОпасность по БПЛА\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_171178_Утриш",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T04:06:32+00:00",
-    "text": "Новороссийск \nБ.Утриш, Мысхако, Военная гавань\nТревога по БПЛА сохраняется. Соблюдайте меры безопасности",
-    "type": "drone",
-    "location_name": "Утриш",
-    "region": null,
-    "lat": 44.7604842,
-    "lon": 37.3854412
-  },
-  {
-    "id": "kupolrussia_171178_Мысхако",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T04:06:32+00:00",
-    "text": "Новороссийск \nБ.Утриш, Мысхако, Военная гавань\nТревога по БПЛА сохраняется. Соблюдайте меры безопасности",
-    "type": "drone",
-    "location_name": "Мысхако",
-    "region": null,
-    "lat": 44.6587755,
-    "lon": 37.7583424
-  },
-  {
-    "id": "kupolrussia_171179_Анапа",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T04:26:40+00:00",
-    "text": "Анапа, Витязево и близлежащие \nКраснодарский край \nЕще фиксации БПЛА в направлении",
-    "type": "drone",
-    "location_name": "Анапа",
-    "region": "Краснодарский край",
-    "lat": 44.894272,
-    "lon": 37.316887
-  },
-  {
     "id": "radar_plus_bpla_16888",
     "channel": "radar_plus_bpla",
     "date": "2026-12-27T04:28:26+00:00",
@@ -21996,6 +21952,50 @@
     "type": "all_clear",
     "location_name": null,
     "region": "Ставропольский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_171867",
+    "channel": "kupolrussia",
+    "date": "2026-12-28T06:09:25+00:00",
+    "text": "Республика Крым \nСевастополь \nОтбой беспилотной опасности по ранее объявленным \n\nТревога по БЭК от Евпатории до Севастополя сохраняется.",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280580",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T06:09:37+00:00",
+    "text": "Туапсе и близлежащие \nТревога по БПЛА \nМеры безопасности \n\nКраснодарский край",
+    "type": "drone",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_171868",
+    "channel": "kupolrussia",
+    "date": "2026-12-28T06:13:10+00:00",
+    "text": "Джубга\nГолубая бухта и близлежащие \nТревога по БПЛА \nПовторно \nКраснодарский край",
+    "type": "drone",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_171869",
+    "channel": "kupolrussia",
+    "date": "2026-12-28T06:14:40+00:00",
+    "text": "Трасса \nЛуганск-Краснодон\nОпасность по БПЛА на электротяге \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
     "lat": null,
     "lon": null
   }
