@@ -1,115 +1,5 @@
 [
   {
-    "id": "kupolrussia_171225",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T08:39:16+00:00",
-    "text": "дорога Каланчак - Армянск - Чаплынка \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_171226",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T08:42:24+00:00",
-    "text": "Новокиевка и далее на юг \nХерсонская область РФ \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_171227",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T08:51:37+00:00",
-    "text": "Шахтёрск \nТорез и близлежащие \nОпасность по БПЛА \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280103",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T08:52:24+00:00",
-    "text": "Донецк, Макеевка, Харцызск, Зугрэс, Шахтёрск, Торез, Снежное и близлежащие \nОпасность по БПЛА \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280104_Макеевка",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T08:52:55+00:00",
-    "text": "Трасса Красный Луч-Макеевка, район нп Шахтерск\nОпасность по БПЛА , в направлении Нп Северное\nЛДНР",
-    "type": "drone",
-    "location_name": "Макеевка",
-    "region": null,
-    "lat": 52.0719529,
-    "lon": 35.7811403
-  },
-  {
-    "id": "LPRalarm_280105_Лазурное",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T08:57:53+00:00",
-    "text": "Скадовск, Лазурное, Железный Порт \nОпасность по БПЛА Хорнет с севера",
-    "type": "drone",
-    "location_name": "Лазурное",
-    "region": null,
-    "lat": 50.493057,
-    "lon": 38.077286
-  },
-  {
-    "id": "locatorru_100476",
-    "channel": "locatorru",
-    "date": "2026-12-27T09:00:43+00:00",
-    "text": "Краснодарский край, Республика Адыгея, Ставропольский край - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_171228",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T09:01:56+00:00",
-    "text": "трасса Новотроицкое - Новоалексеевка - Чонгар - Новый Мир\nХерсонская область РФ \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280106",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T09:02:31+00:00",
-    "text": "Перекресток Корчма и далее в возможных направлениях:\n- Каланчак \n- Хорлы \n- Скадовск \n\nОпасность по БПЛА \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280107_Мирное",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T09:03:13+00:00",
-    "text": "Новопавловка - Каланчак, Мирное, АПП Армянск, Армянск \n\nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": "Мирное",
-    "region": null,
-    "lat": 52.438611,
-    "lon": 38.9416814
-  },
-  {
     "id": "kupolrussia_171229",
     "channel": "kupolrussia",
     "date": "2026-12-27T09:04:08+00:00",
@@ -21998,5 +21888,115 @@
     "region": "Донецкая область",
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "kupolrussia_171910",
+    "channel": "kupolrussia",
+    "date": "2026-12-28T09:35:08+00:00",
+    "text": "Запорожская область РФ \nЛДНР \nотбой авиационной ракетно бомбовой опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280634",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T09:35:35+00:00",
+    "text": "Район Дебальцево \nОпасность по БПЛА и далее в направлении нп Никишино-Енакиево\nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280635",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T09:36:00+00:00",
+    "text": "Запорожская область РФ \nЛДНР \nОтбой авиационно ракетно бомбовой опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280636",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T09:39:51+00:00",
+    "text": "Чаплынка, Каланчак опасность по БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "radar_plus_bpla_16913",
+    "channel": "radar_plus_bpla",
+    "date": "2026-12-28T09:40:09+00:00",
+    "text": "На данный момент вражеских БПЛА не фиксируем в воздушном пространстве России.\n\nВ случае фиксаций - оповестим.\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_171911",
+    "channel": "kupolrussia",
+    "date": "2026-12-28T09:40:24+00:00",
+    "text": "Станично-Луганский МО \nНовоайдарский МО \nСтаробельский МО \nСватовский МО \nЛНР \nопасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280637",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T09:40:39+00:00",
+    "text": "Новоайдарский район\nТревога по БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_171912",
+    "channel": "kupolrussia",
+    "date": "2026-12-28T09:41:41+00:00",
+    "text": "Новониколаевка и близлежащие \nХерсонская область РФ \nопасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280639",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T09:42:05+00:00",
+    "text": "Лазурное, Красное, Скадовск с севера опасность по БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_100675_Спасибо",
+    "channel": "locatorru",
+    "date": "2026-12-28T09:42:51+00:00",
+    "text": "🫡 Поддержать нашу команду можно с помощью сервиса Т-Банк (оплата по СБП):\n\nhttps://pay.cloudtips.ru/p/45774fc7\n\nОт всей души благодарим каждого за оказанную поддержку, добрые слова и внимание к нашей команде.\n\nМы видим каждое ваше сообщение, каждое проявление участия и искренне ценим вашу помощь. Ваша поддержка имеет для нас огромное значение и придаёт сил продолжать нашу работу.\n\nСпасибо, что вы с нами! 🙏❤️",
+    "type": "unknown",
+    "location_name": "Спасибо",
+    "region": null,
+    "lat": 59.9104475,
+    "lon": 30.3077264
   }
 ]
