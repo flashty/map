@@ -1,60 +1,5 @@
 [
   {
-    "id": "LPRalarm_280264",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T16:33:55+00:00",
-    "text": "Троицкое и близлежащие\nТревога по БПЛА. Меры безопасности\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280265",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T16:35:46+00:00",
-    "text": "Первомайск, Брянка, Алчевск\nТревога по БПЛА\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280266_Валуйский",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T16:36:45+00:00",
-    "text": "Валуйский район\nМассовый пролет ударных БПЛА в тыл\nБелгородская область",
-    "type": "drone",
-    "location_name": "Валуйский",
-    "region": "Белгородская область",
-    "lat": 50.1632256,
-    "lon": 37.9638901
-  },
-  {
-    "id": "kupolrussia_171399",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T16:37:02+00:00",
-    "text": "Белгородская область \nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280267",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T16:37:47+00:00",
-    "text": "Воронежская область тревога по БПЛА от Белгородской области",
-    "type": "drone",
-    "location_name": null,
-    "region": "Воронежская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_171400",
     "channel": "kupolrussia",
     "date": "2026-12-27T16:39:06+00:00",
@@ -21998,5 +21943,60 @@
     "region": null,
     "lat": 49.4425265,
     "lon": 40.2125245
+  },
+  {
+    "id": "vrv_radar_117657",
+    "channel": "vrv_radar",
+    "date": "2026-12-28T23:01:38+00:00",
+    "text": "Список отдельных каналов оповещений по городам, существует риск блокировки основного канала, советуем подписаться на свой город:\n\nСписок в TG\nСписок в MAX",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_172086",
+    "channel": "kupolrussia",
+    "date": "2026-12-28T23:02:38+00:00",
+    "text": "Тарханкут \nОленевка и близлежащие \nОпасность по БПЛА \nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280829",
+    "channel": "LPRalarm",
+    "date": "2026-12-28T23:05:01+00:00",
+    "text": "Оленевка, ещё БПЛА с моря\nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_172087",
+    "channel": "kupolrussia",
+    "date": "2026-12-28T23:07:16+00:00",
+    "text": "Навля\nВыгоничи\nБрянск \nЖирятино и близлежащие \nОпасность по БПЛА сохраняется \nБрянская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_172088",
+    "channel": "kupolrussia",
+    "date": "2026-12-28T23:07:50+00:00",
+    "text": "Оленевка \nТарханкут \nМаяк\nТревога по БПЛА \nПринять меры безопасности \nРеспублика Крым",
+    "type": "drone",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
   }
 ]
