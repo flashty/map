@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-29T13:07:24+00:00",
+        "last_updated": "2026-12-29T13:33:28+00:00",
+        "path_labels": [
+          "Белгородский (Белгородская область)",
+          "Бутово (Белгородская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.5762397,
+            50.5939358
+          ],
+          [
+            36.1727243,
+            50.7665717
+          ]
+        ]
+      }
+    }
+  ]
 }
