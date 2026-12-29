@@ -12,20 +12,10 @@
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
-    "text": "Гришино\nСары-Баш \nВойково и близлежащие \nОпасность по БПЛА \nРеспублика Крым",
+    "text": "Первомайский район \nРеспублика Крым \nОпасность по БПЛА \nПринять меры безопасности",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-29T00:14:31+00:00",
-    "expires_at": "2026-12-29T01:14:31+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "донецк": {
-    "display_name": "Донецкая область",
-    "type": "missile",
-    "text": "ДНР юг\nРакетная опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-28T23:20:26+00:00",
-    "expires_at": "2026-12-29T00:20:26+00:00",
+    "updated_at": "2026-12-29T00:29:31+00:00",
+    "expires_at": "2026-12-29T01:29:31+00:00",
     "count": null,
     "count_approx": false
   },
@@ -91,11 +81,11 @@
   },
   "татарст": {
     "display_name": "Республика Татарстан",
-    "type": "missile",
-    "text": "Республика Татарстан\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-29T00:10:46+00:00",
-    "expires_at": "2026-12-29T01:10:46+00:00",
+    "type": "alert",
+    "text": "Республика Татарстан\nЕ А ВНИМАНИЕ!)\n> И ГаВЫХ\nОПАСНОСТЬ",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-29T00:19:56+00:00",
+    "expires_at": "2026-12-29T01:19:56+00:00",
     "count": null,
     "count_approx": false
   },
@@ -106,6 +96,16 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-29T00:07:27+00:00",
     "expires_at": "2026-12-29T01:07:27+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "оренбургск": {
+    "display_name": "Оренбургская область",
+    "type": "missile",
+    "text": "Оренбургская область \nРакетная опасность",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-29T00:26:50+00:00",
+    "expires_at": "2026-12-29T01:26:50+00:00",
     "count": null,
     "count_approx": false
   }
