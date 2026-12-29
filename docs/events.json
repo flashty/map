@@ -1,60 +1,5 @@
 [
   {
-    "id": "LPRalarm_280336_Бпла",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T18:21:29+00:00",
-    "text": "Новороссийск\nМеры безопасности\nТревога по Бпла",
-    "type": "drone",
-    "location_name": "Бпла",
-    "region": null,
-    "lat": 57.6328742,
-    "lon": 39.8309382
-  },
-  {
-    "id": "kupolrussia_171507",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T18:21:48+00:00",
-    "text": "Счастье \nЛуганск и близлежащие \nТревога по БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_171508",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T18:21:56+00:00",
-    "text": "Лисичанск \nТрехизбенка\nКрасный Лиман \nСлавяносербск \nСчастье \nстаница Луганская и близлежащие \nЛНР \nтревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280337",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T18:22:20+00:00",
-    "text": "В направлении Новороссийск реактивные БПЛА с моря",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_171509",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T18:22:45+00:00",
-    "text": "Краснодарский край \nОпасность по БПЛА в том числе реактивные БПЛА \nПовторно",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_171510",
     "channel": "kupolrussia",
     "date": "2026-12-27T18:23:46+00:00",
@@ -21996,6 +21941,61 @@
     "type": "drone",
     "location_name": null,
     "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280868",
+    "channel": "LPRalarm",
+    "date": "2026-12-29T05:03:37+00:00",
+    "text": "Матяшево и близлежащие на юг \nОпасность по БПЛА Баба Яга \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_117704",
+    "channel": "vrv_radar",
+    "date": "2026-12-29T05:13:13+00:00",
+    "text": "⚡️ В течение прошедшей ночи дежурными силами ПВО перехвачен и уничтожен 21 украинский беспилотный летательный аппарат самолетного типа над территориями Брянской области и Республики Крым.\n\n🔹 MAКС – территория СВОих",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Брянской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_100704_Чувашская Республика",
+    "channel": "locatorru",
+    "date": "2026-12-29T05:14:12+00:00",
+    "text": "Чувашская Республика, Республика Татарстан - отбой ракетной опасности! \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": "Чувашская Республика",
+    "region": "Республика Татарстан",
+    "lat": 55.0571155,
+    "lon": 48.0856726
+  },
+  {
+    "id": "locatorru_100703",
+    "channel": "locatorru",
+    "date": "2026-12-29T05:14:12+00:00",
+    "text": "Ульяновская область, Самарская область - отбой ракетной опасности! \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Ульяновская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_100702",
+    "channel": "locatorru",
+    "date": "2026-12-29T05:14:12+00:00",
+    "text": "Пензенская область, Саратовская область - отбой ракетной опасности! \n\n📡Локатор России - @locatorru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Пензенская область",
     "lat": null,
     "lon": null
   }
