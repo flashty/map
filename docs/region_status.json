@@ -2,10 +2,10 @@
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Новый Донбасс и близлежащие\nТревога по БПЛА Баба Яга\nДНР",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-29T19:51:52+00:00",
-    "expires_at": "2026-12-29T20:51:52+00:00",
+    "text": "Район Плещеевка (Щербиновка)  и далее в направлении Курдюмовка, Озаряновка, Зайцево, Доломитное, Гольмовский, Светлодарск и близлежащие \nОпасность по БПЛА \nДНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-29T20:15:27+00:00",
+    "expires_at": "2026-12-29T21:15:27+00:00",
     "count": null,
     "count_approx": false
   },
@@ -19,26 +19,6 @@
     "count": null,
     "count_approx": false
   },
-  "брянск": {
-    "display_name": "Брянская область",
-    "type": "missile",
-    "text": "Трубчевский район \nРакетная опасность \nБрянская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-29T19:56:00+00:00",
-    "expires_at": "2026-12-29T20:56:00+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "воронежск": {
-    "display_name": "Воронежская область",
-    "type": "alert",
-    "text": "Калачеевский район\nВоронежская область\nФиксация реактивной цели\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-29T19:53:24+00:00",
-    "expires_at": "2026-12-29T20:53:24+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "калужск": {
     "display_name": "Калужская область",
     "type": "drone",
@@ -49,43 +29,13 @@
     "count": null,
     "count_approx": false
   },
-  "ростовск": {
-    "display_name": "Ростовская область",
-    "type": "drone",
-    "text": "Новошахтинск, Шахты, Красный Сулин, Гуково, Лиховской, Донецк, Каменск-Шахтинский и близлежащие, Ростовская область - пролеты БПЛА  на восток, юго-восток.\n\n📡Локатор России - @locatorru",
-    "channel": "locatorru",
-    "updated_at": "2026-12-29T19:41:27+00:00",
-    "expires_at": "2026-12-29T20:41:27+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "курск": {
-    "display_name": "Курская область",
-    "type": "missile",
-    "text": "Курская область ракетная опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-29T19:48:29+00:00",
-    "expires_at": "2026-12-29T20:48:29+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "луганск": {
-    "display_name": "Луганская область",
-    "type": "drone",
-    "text": "Попасная и далее в направлении Стаханов и близлежащие \nОпасность по БПЛА \nЛНР",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-29T20:00:53+00:00",
-    "expires_at": "2026-12-29T21:00:53+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "крым": {
     "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "Армянск \nОпасность по БПЛА с Перекопского залива\nРеспублика Крым",
+    "type": "alert",
+    "text": "Первомайское\nПринять меры безопасности \nРеспублика Крым",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-29T20:00:46+00:00",
-    "expires_at": "2026-12-29T21:00:46+00:00",
+    "updated_at": "2026-12-29T20:15:09+00:00",
+    "expires_at": "2026-12-29T21:15:09+00:00",
     "count": null,
     "count_approx": false
   },
@@ -109,16 +59,6 @@
     "count": null,
     "count_approx": false
   },
-  "волгоградск": {
-    "display_name": "Волгоградская область",
-    "type": "alert",
-    "text": "Серафимовичский район\nВолгоградская область\nФиксация реактивной цели\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-29T19:53:13+00:00",
-    "expires_at": "2026-12-29T20:53:13+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "саратовск": {
     "display_name": "Саратовская область",
     "type": "missile",
@@ -129,43 +69,13 @@
     "count": null,
     "count_approx": false
   },
-  "липецк": {
-    "display_name": "Липецкая область",
-    "type": "missile",
-    "text": "Липецкая область \nТамбовская область \nСаратовская область \nПензенская область \n\nРакетная опасность.\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2026-12-29T19:52:17+00:00",
-    "expires_at": "2026-12-29T20:52:17+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "тамбовск": {
-    "display_name": "Тамбовская область",
-    "type": "missile",
-    "text": "Липецкая область \nТамбовская область \nСаратовская область \nПензенская область \n\nРакетная опасность.\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2026-12-29T19:52:17+00:00",
-    "expires_at": "2026-12-29T20:52:17+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "пензенск": {
     "display_name": "Пензенская область",
-    "type": "missile",
-    "text": "Липецкая область \nТамбовская область \nСаратовская область \nПензенская область \n\nРакетная опасность.\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2026-12-29T19:52:17+00:00",
-    "expires_at": "2026-12-29T20:52:17+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "тульск": {
-    "display_name": "Тульская область",
-    "type": "missile",
-    "text": "Тульская область\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
-    "channel": "vrv_radar",
-    "updated_at": "2026-12-29T19:50:44+00:00",
-    "expires_at": "2026-12-29T20:50:44+00:00",
+    "type": "drone",
+    "text": "Пензенская область\nр оаи ® ВНИМАНИЕ...)\nс „ОБЪЯВЛЕН !\"\\^\nУ 54 УРОВЕНЬ» \\\n\n’ ПОБПЛА ``‘\n9’ 7 Я’ Я’ 9’ Я’ Я’ Я’ Я’ У Я’ бб’.",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-29T20:11:52+00:00",
+    "expires_at": "2026-12-29T21:11:52+00:00",
     "count": null,
     "count_approx": false
   },
@@ -182,20 +92,110 @@
   "ульяновск": {
     "display_name": "Ульяновская область",
     "type": "missile",
-    "text": "Самарская область \nУльяновская область \nРакетная опасность\n= м ВНИМАНИЕ!\nис РАКЕТНАЯ /* \\\n7 > ТаьХ\n\nОПАСНОСТЬ",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-29T19:57:29+00:00",
-    "expires_at": "2026-12-29T20:57:29+00:00",
+    "text": "Самарская область\nУльяновская область\n\nРакетная опасность.\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "channel": "radar_plus_bpla",
+    "updated_at": "2026-12-29T20:04:18+00:00",
+    "expires_at": "2026-12-29T21:04:18+00:00",
     "count": null,
     "count_approx": false
   },
   "самарск": {
     "display_name": "Самарская область",
     "type": "missile",
-    "text": "Самарская область \nУльяновская область \nРакетная опасность\n= м ВНИМАНИЕ!\nис РАКЕТНАЯ /* \\\n7 > ТаьХ\n\nОПАСНОСТЬ",
+    "text": "Тольятти, Самара и близлежащие, Самарская область - особое внимание по ракетной опасности. \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-29T20:11:52+00:00",
+    "expires_at": "2026-12-29T21:11:52+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "татарст": {
+    "display_name": "Республика Татарстан",
+    "type": "missile",
+    "text": "⁣Республика Татарстан \nЧувашская Республика\n\nРакетная опасность.\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "channel": "radar_plus_bpla",
+    "updated_at": "2026-12-29T20:14:13+00:00",
+    "expires_at": "2026-12-29T21:14:13+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "курск": {
+    "display_name": "Курская область",
+    "type": "drone",
+    "text": "Дмитриев и близлежащие \nОпасность по реактивным БПЛА \nКурская область",
     "channel": "kupolrussia",
-    "updated_at": "2026-12-29T19:57:29+00:00",
-    "expires_at": "2026-12-29T20:57:29+00:00",
+    "updated_at": "2026-12-29T20:06:46+00:00",
+    "expires_at": "2026-12-29T21:06:46+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "чуваш": {
+    "display_name": "Республика Чувашия",
+    "type": "missile",
+    "text": "Республика Чувашия\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-29T20:08:25+00:00",
+    "expires_at": "2026-12-29T21:08:25+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "астраханск": {
+    "display_name": "Астраханская область",
+    "type": "missile",
+    "text": "Астраханская область\nРеспублика Калмыкия\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-29T20:12:02+00:00",
+    "expires_at": "2026-12-29T21:12:02+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "калмык": {
+    "display_name": "Республика Калмыкия",
+    "type": "missile",
+    "text": "Астраханская область\nРеспублика Калмыкия\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
+    "channel": "vrv_radar",
+    "updated_at": "2026-12-29T20:12:02+00:00",
+    "expires_at": "2026-12-29T21:12:02+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "марий": {
+    "display_name": "Республика Марий",
+    "type": "missile",
+    "text": "Республика Марий Эл - ракетная опасность! \n\n📡Локатор России - @locatorru",
+    "channel": "locatorru",
+    "updated_at": "2026-12-29T20:13:54+00:00",
+    "expires_at": "2026-12-29T21:13:54+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "ракетн": {
+    "display_name": "Республика\n\nРакетная",
+    "type": "missile",
+    "text": "⁣Республика Татарстан \nЧувашская Республика\n\nРакетная опасность.\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "channel": "radar_plus_bpla",
+    "updated_at": "2026-12-29T20:14:13+00:00",
+    "expires_at": "2026-12-29T21:14:13+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "ростовск": {
+    "display_name": "Ростовская область",
+    "type": "drone",
+    "text": "Ростовская область тревога по БПЛА все районы от ЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-29T20:15:06+00:00",
+    "expires_at": "2026-12-29T21:15:06+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Краснодонский МО\nЛутугинский МО \nСлавяносербский МО \nЛуганск \nБрянка\nКировск\nСтаханов \nПервомайск\nопасность по БПЛА \nЛНР",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-29T20:15:31+00:00",
+    "expires_at": "2026-12-29T21:15:31+00:00",
     "count": null,
     "count_approx": false
   }
