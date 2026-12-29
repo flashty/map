@@ -1,4 +1,55 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "missile",
+        "started_at": "2026-12-29T00:54:51+00:00",
+        "last_updated": "2026-12-29T00:54:51+00:00",
+        "path_labels": [
+          "Курская область",
+          "Воронежской области"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.12588265476281,
+            51.70340320764268
+          ],
+          [
+            40.31197993693381,
+            50.96086308382576
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "missile",
+        "started_at": "2026-12-29T00:55:53+00:00",
+        "last_updated": "2026-12-29T00:55:53+00:00",
+        "path_labels": [
+          "Курская область",
+          "Воронежская область"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            36.12588265476281,
+            51.70340320764268
+          ],
+          [
+            40.31197993693381,
+            50.96086308382576
+          ]
+        ]
+      }
+    }
+  ]
 }
