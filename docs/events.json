@@ -1,82 +1,5 @@
 [
   {
-    "id": "kupolrussia_171584",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T19:52:58+00:00",
-    "text": "Тверская область\n= ВНИМАНИЕ! |)\n> ТаьХ\nОПАСНОСТЬ",
-    "type": "alert",
-    "location_name": null,
-    "region": "Тверская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_171585",
-    "channel": "kupolrussia",
-    "date": "2026-12-27T19:55:23+00:00",
-    "text": "Мелитополь \nМелитопольский район \nТревога по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280395",
-    "channel": "LPRalarm",
-    "date": "2026-12-27T19:55:50+00:00",
-    "text": "Красноармейск и близлежащие \nТревога по БПЛА, в том числе и на электротяге \nДНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Донецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_117416",
-    "channel": "vrv_radar",
-    "date": "2026-12-27T19:56:35+00:00",
-    "text": "Калужская область\nСмоленская область\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
-    "type": "missile",
-    "location_name": null,
-    "region": "Калужская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_117417_Смоленский",
-    "channel": "vrv_radar",
-    "date": "2026-12-27T19:56:51+00:00",
-    "text": "Смоленский район\nСмоленская область\nФиксация реактивной цели\n\nКарта опасностей - radar-vrv.ru",
-    "type": "alert",
-    "location_name": "Смоленский",
-    "region": "Смоленская область",
-    "lat": 54.7818636,
-    "lon": 32.0403808
-  },
-  {
-    "id": "vrv_radar_117419",
-    "channel": "vrv_radar",
-    "date": "2026-12-27T19:57:24+00:00",
-    "text": "Тульская область\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Тульская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_117420_Майкоп",
-    "channel": "vrv_radar",
-    "date": "2026-12-27T19:57:57+00:00",
-    "text": "Майкоп\nРеспублика Адыгея\nРабота ПВО по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Майкоп",
-    "region": "Республика Адыгея",
-    "lat": 44.6062079,
-    "lon": 40.104053
-  },
-  {
     "id": "radar_plus_bpla_16897",
     "channel": "radar_plus_bpla",
     "date": "2026-12-27T19:58:16+00:00",
@@ -21998,5 +21921,82 @@
     "region": "Запорожская область",
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "LPRalarm_280984",
+    "channel": "LPRalarm",
+    "date": "2026-12-29T09:54:12+00:00",
+    "text": "Лисичанск, Северодонецк и близлежащие\nТревога по БПЛА сохраняется\nДороги закрыты\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_172265",
+    "channel": "kupolrussia",
+    "date": "2026-12-29T09:55:12+00:00",
+    "text": "Красное \nВладимировка\nСкадовск и близлежащие \nОпасность по БПЛА Хорнет \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_172266",
+    "channel": "kupolrussia",
+    "date": "2026-12-29T09:56:31+00:00",
+    "text": "Дмитровка и далее по направлению Азовское \nБердянск \nФиксации БПЛА \nЗапорожская область РФ \nОсобое внимание трассы",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280985",
+    "channel": "LPRalarm",
+    "date": "2026-12-29T09:57:12+00:00",
+    "text": "Бердянск и близлежащие опасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280986",
+    "channel": "LPRalarm",
+    "date": "2026-12-29T09:57:45+00:00",
+    "text": "Скадовск от Красное тревога по БПЛА \nХерсонская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_280987",
+    "channel": "LPRalarm",
+    "date": "2026-12-29T10:00:01+00:00",
+    "text": "Северодонецк - Боровское - Боброво\nТревога по БПЛА\n\n181 Обстановка 🟢 Чат | Обратная связь",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_172267_Щигровский",
+    "channel": "kupolrussia",
+    "date": "2026-12-29T10:00:56+00:00",
+    "text": "Щигровский район\nВнимание по БПЛА \nКурская область",
+    "type": "drone",
+    "location_name": "Щигровский",
+    "region": "Курская область",
+    "lat": 51.915431,
+    "lon": 36.8039912
   }
 ]
