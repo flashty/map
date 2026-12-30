@@ -5,6 +5,31 @@
       "type": "Feature",
       "properties": {
         "type": "drone",
+        "started_at": "2026-12-30T12:32:29+00:00",
+        "last_updated": "2026-12-30T13:03:50+00:00",
+        "path_labels": [
+          "Рыльск (Курская область)",
+          "Курчатовский (Курская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            34.683506,
+            51.570538
+          ],
+          [
+            35.5408005,
+            51.6821602
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
         "started_at": "2026-12-30T12:45:27+00:00",
         "last_updated": "2026-12-30T12:56:35+00:00",
         "path_labels": [
