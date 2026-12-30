@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-30T05:57:19+00:00",
+        "last_updated": "2026-12-30T06:20:19+00:00",
+        "path_labels": [
+          "Октябрьский (Курская область)",
+          "Суджанский (Курская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.4096397,
+            51.6497406
+          ],
+          [
+            35.2216449,
+            51.2464362
+          ]
+        ]
+      }
+    }
+  ]
 }
