@@ -1,60 +1,5 @@
 [
   {
-    "id": "LPRalarm_280866",
-    "channel": "LPRalarm",
-    "date": "2026-12-29T04:37:48+00:00",
-    "text": "Курская область и близлежащие\nАвиационно ракетно бомбовая опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280867",
-    "channel": "LPRalarm",
-    "date": "2026-12-29T04:38:09+00:00",
-    "text": "Курская область\nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_172176",
-    "channel": "kupolrussia",
-    "date": "2026-12-29T04:38:16+00:00",
-    "text": "Курская область и близлежащие \nавиационная ракетно бомбовая опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_172177",
-    "channel": "kupolrussia",
-    "date": "2026-12-29T04:38:22+00:00",
-    "text": "Курская область \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_117703",
-    "channel": "vrv_radar",
-    "date": "2026-12-29T04:41:40+00:00",
-    "text": "Краснодарский край\nРеспублика Адыгея\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_172178",
     "channel": "kupolrussia",
     "date": "2026-12-29T04:48:11+00:00",
@@ -21996,6 +21941,61 @@
     "type": "drone",
     "location_name": null,
     "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_281551",
+    "channel": "LPRalarm",
+    "date": "2026-12-30T02:01:09+00:00",
+    "text": "Коренево и близлежащие\nТревога по БПЛА\nКурская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173010",
+    "channel": "kupolrussia",
+    "date": "2026-12-30T02:06:27+00:00",
+    "text": "Севастополь \nОтбой беспилотной опасности по ранее объявленным \n\nРежим повышенного внимания сохраняем",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_281552",
+    "channel": "LPRalarm",
+    "date": "2026-12-30T02:08:06+00:00",
+    "text": "Севастополь и близлежащие\nОтбой опасности по БПЛА. \nРежим повышенного внимания сохраняем",
+    "type": "all_clear",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173011",
+    "channel": "kupolrussia",
+    "date": "2026-12-30T02:08:28+00:00",
+    "text": "Черноморское и близлежащие \nРеспублика Крым \nОтбой беспилотной опасности",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Крым",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_281553",
+    "channel": "LPRalarm",
+    "date": "2026-12-30T02:09:05+00:00",
+    "text": "Черноморский район\nОтбой опасности по БПЛА\nРеспублика Крым",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Республика Крым",
     "lat": null,
     "lon": null
   }
