@@ -1,27 +1,5 @@
 [
   {
-    "id": "LPRalarm_281547",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T01:17:40+00:00",
-    "text": "Трасса Р-280\nПриазовское - Приморск из района Инзовка тревога по БПЛА\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173002",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T01:18:14+00:00",
-    "text": "Инзовка \nЗапорожская область РФ \nТревога по БПЛА \nИ далее на юг \nВ направлении \nАзовского моря",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_173003",
     "channel": "kupolrussia",
     "date": "2026-12-30T01:32:24+00:00",
@@ -21998,5 +21976,27 @@
     "region": null,
     "lat": 59.9312847,
     "lon": 30.4176541
+  },
+  {
+    "id": "vrv_radar_117974",
+    "channel": "vrv_radar",
+    "date": "2026-12-30T22:48:12+00:00",
+    "text": "Воронежская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Воронежская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173678",
+    "channel": "kupolrussia",
+    "date": "2026-12-30T22:50:13+00:00",
+    "text": "Авиация противника с Ровенской области на юго-восток",
+    "type": "aviation",
+    "location_name": null,
+    "region": "Ровенской области",
+    "lat": null,
+    "lon": null
   }
 ]
