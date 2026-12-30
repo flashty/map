@@ -155,6 +155,31 @@
       "type": "Feature",
       "properties": {
         "type": "drone",
+        "started_at": "2026-12-30T17:31:13+00:00",
+        "last_updated": "2026-12-30T18:07:03+00:00",
+        "path_labels": [
+          "Славянский (Краснодарский край)",
+          "Северский"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            40.5186028,
+            44.6922114
+          ],
+          [
+            39.916274,
+            45.2258796
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
         "started_at": "2026-12-30T17:43:00+00:00",
         "last_updated": "2026-12-30T17:59:16+00:00",
         "path_labels": [
