@@ -85,31 +85,6 @@
       "type": "Feature",
       "properties": {
         "type": "drone",
-        "started_at": "2026-12-30T17:18:57+00:00",
-        "last_updated": "2026-12-30T17:43:00+00:00",
-        "path_labels": [
-          "Голубицкая",
-          "Анапа (Краснодарский край)"
-        ]
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            37.2765537,
-            45.3207387
-          ],
-          [
-            37.316887,
-            44.894272
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "type": "drone",
         "started_at": "2026-12-30T17:21:01+00:00",
         "last_updated": "2026-12-30T18:00:02+00:00",
         "path_labels": [
@@ -362,6 +337,31 @@
           [
             39.294868,
             46.694134
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-30T18:15:20+00:00",
+        "last_updated": "2026-12-30T18:34:02+00:00",
+        "path_labels": [
+          "Динская (Краснодарский край)",
+          "Нововеличковская"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.2249757,
+            45.2168713
+          ],
+          [
+            38.8377083,
+            45.2787805
           ]
         ]
       }
