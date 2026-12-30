@@ -1,14 +1,4 @@
 {
-  "курск": {
-    "display_name": "Курская область",
-    "type": "missile",
-    "text": "Курская область и близлежащие \nАвиационно ракетно бомбовая опасность",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-30T04:37:40+00:00",
-    "expires_at": "2026-12-30T05:37:40+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "крым": {
     "display_name": "Республика Крым",
     "type": "drone",
@@ -46,6 +36,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-30T04:38:18+00:00",
     "expires_at": "2026-12-30T05:38:18+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Старобельск и близлежащие\nОпасность по БПЛА Хорнет\n\nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-30T04:57:57+00:00",
+    "expires_at": "2026-12-30T05:57:57+00:00",
     "count": null,
     "count_approx": false
   }
