@@ -1,71 +1,5 @@
 [
   {
-    "id": "locatorru_100707",
-    "channel": "locatorru",
-    "date": "2026-12-29T05:44:38+00:00",
-    "text": "Калужская область - отбой опасности по БПЛА. \n\n📡Локатор России - @locatorru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Калужская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_100708",
-    "channel": "locatorru",
-    "date": "2026-12-29T05:45:01+00:00",
-    "text": "Брянская область, Курская область, Орловская область - опасность по БПЛА ещё действует. \n\n📡Локатор России - @locatorru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280872",
-    "channel": "LPRalarm",
-    "date": "2026-12-29T05:45:43+00:00",
-    "text": "Каланчак и близлежащие, прибрежная зона южнее Каланчак, Армянск с запада от залива\n\nОпасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280873",
-    "channel": "LPRalarm",
-    "date": "2026-12-29T05:46:23+00:00",
-    "text": "Хорлы и близлежащие опасность по БПЛА с севера \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_172182",
-    "channel": "kupolrussia",
-    "date": "2026-12-29T05:59:04+00:00",
-    "text": "Чаплынка и далее на восток \nХерсонская область РФ \nопасность по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_280874",
-    "channel": "LPRalarm",
-    "date": "2026-12-29T05:59:10+00:00",
-    "text": "Чаплынка и близлежащие тревога по БПЛА \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_172183",
     "channel": "kupolrussia",
     "date": "2026-12-29T05:59:31+00:00",
@@ -21998,5 +21932,71 @@
     "region": null,
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "kupolrussia_173018_Камышовая",
+    "channel": "kupolrussia",
+    "date": "2026-12-30T03:36:34+00:00",
+    "text": "Севастополь \nМыс Херсонес, Фиолент \nБухты Казачья, Камышовая, Стрелецкая \nС моря с запада фиксации БПЛА в направлении",
+    "type": "drone",
+    "location_name": "Камышовая",
+    "region": null,
+    "lat": 53.787285,
+    "lon": 90.693909
+  },
+  {
+    "id": "kupolrussia_173019",
+    "channel": "kupolrussia",
+    "date": "2026-12-30T03:39:27+00:00",
+    "text": "Запад Крыма \nМыс Тарханкут и близлежащие населённые пункты \nТревога по БПЛА с моря",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_281562_Белгороде",
+    "channel": "LPRalarm",
+    "date": "2026-12-30T03:39:39+00:00",
+    "text": "ОТБОЙ ОПАСНОСТИ АТАКИ БПЛА в г. Белгороде, Валуйском и Волоконовском МО 06:38.",
+    "type": "all_clear",
+    "location_name": "Белгороде",
+    "region": null,
+    "lat": 54.3958901,
+    "lon": 38.5279843
+  },
+  {
+    "id": "LPRalarm_281563",
+    "channel": "LPRalarm",
+    "date": "2026-12-30T03:40:22+00:00",
+    "text": "От Часов яр в направлении Светлодарск\nОпасность по БПЛА\nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173020",
+    "channel": "kupolrussia",
+    "date": "2026-12-30T03:40:24+00:00",
+    "text": "Светлодарск \nДебальцево и близлежащие \nТревога по БПЛА \nЛДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_281564_Бпла",
+    "channel": "LPRalarm",
+    "date": "2026-12-30T03:44:48+00:00",
+    "text": "Севастополь\nМеры безопасности\nТревога по Бпла",
+    "type": "drone",
+    "location_name": "Бпла",
+    "region": null,
+    "lat": 57.6328742,
+    "lon": 39.8309382
   }
 ]
