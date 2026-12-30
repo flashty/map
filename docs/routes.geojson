@@ -1,4 +1,80 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-30T15:54:59+00:00",
+        "last_updated": "2026-12-30T16:26:05+00:00",
+        "path_labels": [
+          "Приазовье (Краснодарский край)",
+          "Абинский (Краснодарский край)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            38.1017316,
+            45.2696697
+          ],
+          [
+            38.288214,
+            44.8852141
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-30T15:56:27+00:00",
+        "last_updated": "2026-12-30T16:29:00+00:00",
+        "path_labels": [
+          "Танаис (Ростовская область)",
+          "Миус"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.3361112,
+            47.266577
+          ],
+          [
+            38.8847522,
+            47.8137359
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-30T15:56:27+00:00",
+        "last_updated": "2026-12-30T16:27:18+00:00",
+        "path_labels": [
+          "Порт Азов (Ростовская область)",
+          "Староминский (Краснодарский край)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.4015986,
+            47.1159665
+          ],
+          [
+            39.0460579,
+            46.5062382
+          ]
+        ]
+      }
+    }
+  ]
 }
