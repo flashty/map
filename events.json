@@ -1,27 +1,5 @@
 [
   {
-    "id": "LPRalarm_281567",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T03:59:06+00:00",
-    "text": "Прибрежная зона от Тарханкут до Севастополя тревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173023",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T04:01:45+00:00",
-    "text": "Севастополь \nМыс Херсонес, Фиолент \nБалаклава и далее на ЮБК\nТревога по МРШ со сбросами",
-    "type": "alert",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_173024",
     "channel": "kupolrussia",
     "date": "2026-12-30T04:03:03+00:00",
@@ -21998,5 +21976,27 @@
     "region": "Запорожская область",
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "LPRalarm_282236",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T08:24:20+00:00",
+    "text": "Горловка восточные районы города и близлежащие \nОпасность по БПЛА на электротяге, новые фиксации \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282237_Лисичанск",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T08:29:22+00:00",
+    "text": "Лисичанск, Северодонецк и близлежащие\nТревога по БПЛА\n\n181 Обстановка 🟢 Чат | Обратная связь",
+    "type": "drone",
+    "location_name": "Лисичанск",
+    "region": null,
+    "lat": 49.4425265,
+    "lon": 40.2125245
   }
 ]
