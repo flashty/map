@@ -2,20 +2,20 @@
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Новгородское и близлежащие \nОпасность по БПЛА \nДНР",
+    "text": "Енакиево, Ждановка, Кировское и близлежащие \nОпасность по БПЛА \nДНР",
     "channel": "LPRalarm",
-    "updated_at": "2026-12-31T12:07:53+00:00",
-    "expires_at": "2026-12-31T13:07:53+00:00",
+    "updated_at": "2026-12-31T12:57:55+00:00",
+    "expires_at": "2026-12-31T13:57:55+00:00",
     "count": null,
     "count_approx": false
   },
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Попасная \nЛНР \nопасность по БПЛА",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-31T12:35:39+00:00",
-    "expires_at": "2026-12-31T13:35:39+00:00",
+    "text": "Лисичанск, Северодонецк и близлежащие\nТревога по БПЛА\nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-31T12:57:49+00:00",
+    "expires_at": "2026-12-31T13:57:49+00:00",
     "count": null,
     "count_approx": false
   },
@@ -29,26 +29,6 @@
     "count": null,
     "count_approx": false
   },
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "Каланчак\nХерсонская область РФ и далее предположительно в направлении Армянск\nРеспублика Крым \nОпасность по БПЛА Хорнет",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-31T11:51:58+00:00",
-    "expires_at": "2026-12-31T12:51:58+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "запорожск": {
-    "display_name": "Запорожская область",
-    "type": "drone",
-    "text": "Токмак и далее на юг в направлении Приазовское, Приморск опасность по БПЛА \nЗапорожская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-31T11:58:47+00:00",
-    "expires_at": "2026-12-31T12:58:47+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "курск": {
     "display_name": "Курская область",
     "type": "drone",
@@ -56,16 +36,6 @@
     "channel": "kupolrussia",
     "updated_at": "2026-12-31T12:27:18+00:00",
     "expires_at": "2026-12-31T13:27:18+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "брянск": {
-    "display_name": "Брянская область",
-    "type": "drone",
-    "text": "Навля и близлежащие \nОпасность по БПЛА \nБрянская область",
-    "channel": "kupolrussia",
-    "updated_at": "2026-12-31T12:00:17+00:00",
-    "expires_at": "2026-12-31T13:00:17+00:00",
     "count": null,
     "count_approx": false
   },
