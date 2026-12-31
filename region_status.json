@@ -1,14 +1,4 @@
 {
-  "воронежск": {
-    "display_name": "Воронежская область",
-    "type": "drone",
-    "text": "Кантемировский район в направлении Богучар возможны единичные фиксации БПЛА противника от ЛНР \n\nВоронежская область",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-31T18:08:07+00:00",
-    "expires_at": "2026-12-31T19:08:07+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
@@ -16,6 +6,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-31T18:26:27+00:00",
     "expires_at": "2026-12-31T19:26:27+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "курск": {
+    "display_name": "Курская область",
+    "type": "drone",
+    "text": "Суджанский район\nИ далее в направлении на Курск\nВнимание по БПЛА\nКурская область",
+    "channel": "kupolrussia",
+    "updated_at": "2026-12-31T19:03:11+00:00",
+    "expires_at": "2026-12-31T20:03:11+00:00",
     "count": null,
     "count_approx": false
   }
