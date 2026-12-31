@@ -1,93 +1,5 @@
 [
   {
-    "id": "LPRalarm_281582",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T04:47:23+00:00",
-    "text": "Воронежская область\nОтбой опасности БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Воронежская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173039",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T04:47:35+00:00",
-    "text": "Воронежская область \nОтбой опасности БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Воронежская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281583",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T04:49:15+00:00",
-    "text": "Курская область отбой ракетной опасности",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173040",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T04:50:36+00:00",
-    "text": "Курская область \nОтбой Ракетной опасности.",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281584",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T04:57:57+00:00",
-    "text": "Старобельск и близлежащие\nОпасность по БПЛА Хорнет\n\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281585",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T04:59:51+00:00",
-    "text": "Скадовский МО \nОпасность по БПЛА.",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281586",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T05:00:25+00:00",
-    "text": "Доброе утро, наши дорогие друзья!\n\nМирного и тихого неба над головой \n❤️❤️❤️\n\nСпасибо огромное \nhttps://pay.cloudtips.ru/p/f2a9c1d8",
-    "type": "unknown",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173041",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T05:02:10+00:00",
-    "text": "Республика Крым \nСевастополь \nОтбой опасности БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_281587",
     "channel": "LPRalarm",
     "date": "2026-12-30T05:02:59+00:00",
@@ -21998,5 +21910,93 @@
     "region": "Брянская область",
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "kupolrussia_173696",
+    "channel": "kupolrussia",
+    "date": "2026-12-31T10:02:55+00:00",
+    "text": "Артёмовск \nОпасность по БПЛА Хорнет \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173697_Клинцовский",
+    "channel": "kupolrussia",
+    "date": "2026-12-31T10:04:08+00:00",
+    "text": "Великая Тополь\nКлинцовский район \nВ вашем направлении БПЛА Дартс \nБрянская область",
+    "type": "drone",
+    "location_name": "Клинцовский",
+    "region": "Брянская область",
+    "lat": 52.7061238,
+    "lon": 32.0310118
+  },
+  {
+    "id": "kupolrussia_173698",
+    "channel": "kupolrussia",
+    "date": "2026-12-31T10:05:23+00:00",
+    "text": "Климово\nХохлова и близлежащие \nОпасность по БПЛА в том числе на электротяге \nБрянская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282259_Клинцовский",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T10:06:16+00:00",
+    "text": "Великая Топаль Клинцовский район Брянская область \nОпасность по БПЛА Дартс в вашем направлении",
+    "type": "drone",
+    "location_name": "Клинцовский",
+    "region": "Брянская область",
+    "lat": 52.7061238,
+    "lon": 32.0310118
+  },
+  {
+    "id": "LPRalarm_282259_Великая Топаль",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T10:06:16+00:00",
+    "text": "Великая Топаль Клинцовский район Брянская область \nОпасность по БПЛА Дартс в вашем направлении",
+    "type": "drone",
+    "location_name": "Великая Топаль",
+    "region": "Брянская область",
+    "lat": 52.5403564,
+    "lon": 32.3596801
+  },
+  {
+    "id": "LPRalarm_282260",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T10:06:46+00:00",
+    "text": "Климово и близлежащие тревога по БПЛА Дартс \nБрянская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173699",
+    "channel": "kupolrussia",
+    "date": "2026-12-31T10:12:51+00:00",
+    "text": "Ванино \nСеймский и близлежащие \nБПЛА разведчик \nКурская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173700_Октябрьский",
+    "channel": "kupolrussia",
+    "date": "2026-12-31T10:14:35+00:00",
+    "text": "Липина\nОктябрьский район \nКурская область \nБПЛА разведчик",
+    "type": "drone",
+    "location_name": "Октябрьский",
+    "region": "Курская область",
+    "lat": 51.6497406,
+    "lon": 35.4096397
   }
 ]
