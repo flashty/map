@@ -1,16 +1,5 @@
 [
   {
-    "id": "LPRalarm_281549_Кабардинка",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T01:47:02+00:00",
-    "text": "Южная Озереевка, Новороссийск, Кабардинка и близлежащие населённые пункты\nЕщё фиксации БПЛА с моря \nКраснодарский край",
-    "type": "drone",
-    "location_name": "Кабардинка",
-    "region": "Краснодарский край",
-    "lat": 44.6515718,
-    "lon": 37.9395292
-  },
-  {
     "id": "vrv_radar_117826",
     "channel": "vrv_radar",
     "date": "2026-12-30T01:47:39+00:00",
@@ -21996,6 +21985,17 @@
     "type": "unknown",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_117978",
+    "channel": "vrv_radar",
+    "date": "2026-12-31T02:15:33+00:00",
+    "text": "Орловская область\nОтбой опасности по БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Орловская область",
     "lat": null,
     "lon": null
   }
