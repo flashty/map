@@ -1,49 +1,5 @@
 [
   {
-    "id": "kupolrussia_173035",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T04:37:50+00:00",
-    "text": "Дорожное направление Бердянск—Червоное Поле\nОпасность по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281579",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T04:38:18+00:00",
-    "text": "ЛДНР \nХарьковская область РФ \nАвиационно ракетно бомбовая опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Харьковская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281580",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T04:39:44+00:00",
-    "text": "Трасса Р 280\nБердянск Осипенко Червоное Поле \nОпасность по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173036",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T04:46:03+00:00",
-    "text": "Курская область \nРакетная опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_173037",
     "channel": "kupolrussia",
     "date": "2026-12-30T04:46:51+00:00",
@@ -21993,6 +21949,50 @@
     "channel": "LPRalarm",
     "date": "2026-12-31T09:28:48+00:00",
     "text": "Пилипчатино ДНР и далее в направлении Попасная фиксация БпЛА\n\n181 Обстановка 🟢 Чат | Обратная связь",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "radar_plus_bpla_16950",
+    "channel": "radar_plus_bpla",
+    "date": "2026-12-31T09:38:11+00:00",
+    "text": "На данный момент вражеских БПЛА не фиксируем в воздушном пространстве России.\n\nВ случае фиксаций - оповестим.\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282255_Мирное",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T09:43:31+00:00",
+    "text": "Мирное, Каланчак, АПП Армянск и близлежащие \n\nВнимание по БПЛА",
+    "type": "drone",
+    "location_name": "Мирное",
+    "region": null,
+    "lat": 52.438611,
+    "lon": 38.9416814
+  },
+  {
+    "id": "kupolrussia_173694",
+    "channel": "kupolrussia",
+    "date": "2026-12-31T09:44:02+00:00",
+    "text": "Селидово и близлежащие \nОпасность по БПЛА \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282256",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T09:44:59+00:00",
+    "text": "Селидово ДНР и близлежащие внимание по БПЛА",
     "type": "drone",
     "location_name": null,
     "region": "Донецкая область",
