@@ -1,49 +1,5 @@
 [
   {
-    "id": "LPRalarm_281624",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T06:27:37+00:00",
-    "text": "Ростовская область\nЮжные районы\nОтбой опасности БПЛА",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173059",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T06:28:12+00:00",
-    "text": "Ростовская область \nОтбой опасности БПЛА по ранее объявленным",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173060",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T06:28:41+00:00",
-    "text": "Михайловка\nИ далее на юг, в направлении на Мелитополь\nОпасность по БПЛА\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281625",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T06:29:25+00:00",
-    "text": "Мелитополь\nМелитопольский район\nОпасность по БПЛА от Михайловки\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_173061",
     "channel": "kupolrussia",
     "date": "2026-12-30T06:31:20+00:00",
@@ -21993,6 +21949,50 @@
     "channel": "kupolrussia",
     "date": "2026-12-31T13:05:52+00:00",
     "text": "Старобельск \nОпасность по БПЛА \nПовторно \nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282296_Грайворонский",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T13:16:14+00:00",
+    "text": "Грайворонский район \nОпасность по БПЛА \nБелгородская область",
+    "type": "drone",
+    "location_name": "Грайворонский",
+    "region": "Белгородская область",
+    "lat": 50.4309028,
+    "lon": 35.5905721
+  },
+  {
+    "id": "kupolrussia_173728",
+    "channel": "kupolrussia",
+    "date": "2026-12-31T13:16:18+00:00",
+    "text": "Грайворонский МО\nОпасность по БПЛА \nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282297",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T13:19:17+00:00",
+    "text": "Рубежное - Старобельск\nВысокая активность БПЛА Хорнет\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173729",
+    "channel": "kupolrussia",
+    "date": "2026-12-31T13:19:45+00:00",
+    "text": "Ново Астрахань в направлении Старобельск \nФиксация БПЛА Хорнет \nЛНР",
     "type": "drone",
     "location_name": null,
     "region": "Луганская область",
