@@ -1,27 +1,5 @@
 [
   {
-    "id": "LPRalarm_281553",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T02:09:05+00:00",
-    "text": "Черноморский район\nОтбой опасности по БПЛА\nРеспублика Крым",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173012",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T02:18:22+00:00",
-    "text": "Запуски БПЛА от Одесской области",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_281554",
     "channel": "LPRalarm",
     "date": "2026-12-30T02:19:10+00:00",
@@ -21998,5 +21976,27 @@
     "region": "Донецкая область",
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "LPRalarm_282219",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T06:55:57+00:00",
+    "text": "Артёмовск \nОпасность по БПЛА Баба Яга \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173685_Одессы",
+    "channel": "kupolrussia",
+    "date": "2026-12-31T06:56:07+00:00",
+    "text": "Возможно пуски БПЛА от Одессы",
+    "type": "drone",
+    "location_name": "Одессы",
+    "region": null,
+    "lat": 48.7490351,
+    "lon": 44.5413187
   }
 ]
