@@ -1,27 +1,5 @@
 [
   {
-    "id": "LPRalarm_281552",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T02:08:06+00:00",
-    "text": "Севастополь и близлежащие\nОтбой опасности по БПЛА. \nРежим повышенного внимания сохраняем",
-    "type": "all_clear",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173011",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T02:08:28+00:00",
-    "text": "Черноморское и близлежащие \nРеспублика Крым \nОтбой беспилотной опасности",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_281553",
     "channel": "LPRalarm",
     "date": "2026-12-30T02:09:05+00:00",
@@ -21993,6 +21971,28 @@
     "channel": "LPRalarm",
     "date": "2026-12-31T06:13:05+00:00",
     "text": "Артёмовск \nОпасность по БПЛА и ФПВ \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282217",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T06:35:54+00:00",
+    "text": "Родинское и близлежащие \nОпасность по БПЛА Хорнет с с-з \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282218",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T06:43:09+00:00",
+    "text": "Артёмовск БПЛА Хорнет курсом на юго-восток\nДНР",
     "type": "drone",
     "location_name": null,
     "region": "Донецкая область",
