@@ -1,60 +1,5 @@
 [
   {
-    "id": "locatorru_100852",
-    "channel": "locatorru",
-    "date": "2026-12-30T07:58:37+00:00",
-    "text": "Белгородская область - отбой ракетной опасности! \n\n📡Локатор России - @locatorru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173104",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T07:59:02+00:00",
-    "text": "Отбой Ракетной опасности \nБелгородская область",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281680",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T07:59:18+00:00",
-    "text": "ОТБОЙ РАКЕТНОЙ ОПАСНОСТИ в Белгородской области\nРсчс",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Белгородской области",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281681",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T08:01:15+00:00",
-    "text": "Зоринск - Артемовск - Перевальск\nТревога по БПЛА на электротяге\nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173105",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T08:01:45+00:00",
-    "text": "Раздольненский район \nОпасность по МВШ со сбросами \nРеспублика Крым",
-    "type": "alert",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_173106",
     "channel": "kupolrussia",
     "date": "2026-12-30T08:01:57+00:00",
@@ -21996,6 +21941,61 @@
     "type": "missile",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173784",
+    "channel": "kupolrussia",
+    "date": "2026-12-31T17:21:43+00:00",
+    "text": "Выгоничи\nБежица и близлежащие \nОпасность по БПЛА Шарк.\nБрянская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282356_Выгоничский",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T17:23:25+00:00",
+    "text": "Выгоничский район и далее, возможно, на Брянск \n\nВнимание по барражирующим боеприпасам",
+    "type": "unknown",
+    "location_name": "Выгоничский",
+    "region": null,
+    "lat": 53.0368833,
+    "lon": 33.970228
+  },
+  {
+    "id": "kupolrussia_173785",
+    "channel": "kupolrussia",
+    "date": "2026-12-31T17:27:31+00:00",
+    "text": "Трасса от Весёлое до Мелитополь \nТревога по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282357",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T17:28:10+00:00",
+    "text": "Днепрорудное, Весёлое, Мелитополь трасса и близлежащие населенные пункты \n\nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282358",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T17:32:53+00:00",
+    "text": "Новопсков, Белолуцк и близлежащие\nТревога по БПЛА сохраняется\nВысокая активность\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
     "lat": null,
     "lon": null
   }
