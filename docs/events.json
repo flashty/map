@@ -1,60 +1,5 @@
 [
   {
-    "id": "kupolrussia_173024",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T04:03:03+00:00",
-    "text": "Вербовое и далее на юго-восток \nТревога по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281568",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T04:03:46+00:00",
-    "text": "Вербовое \nПологовский район\nИ далее на юго-восток ещё фиксации БПЛА\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173025",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T04:05:14+00:00",
-    "text": "Особое внимание по ударникам и ФПВ на участке трассы р—280 Акимовка- Мелитополь, Мелитополь-Владимировка, Владимировка-Приморск, Приморск-Бердянск, Бердянск-Червоное Поле \nЗапорожская область РФ",
-    "type": "unknown",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173026",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T04:08:07+00:00",
-    "text": "Новороссийск и близлежащие \nОтбой опасности БПЛА \nКраснодарский край",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173027",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T04:13:09+00:00",
-    "text": "Севастополь \nТревога по БПЛА \nПовторно \nПринять меры безопасности",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_281569",
     "channel": "LPRalarm",
     "date": "2026-12-30T04:13:23+00:00",
@@ -21998,5 +21943,60 @@
     "region": null,
     "lat": 49.4425265,
     "lon": 40.2125245
+  },
+  {
+    "id": "LPRalarm_282238",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T08:33:47+00:00",
+    "text": "Светлодарск\nОпасность по БПЛА\nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282239",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T08:34:09+00:00",
+    "text": "Горское - Желобок\nТревога по БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282240",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T08:35:30+00:00",
+    "text": "Светлодарск, Мировновский и близлежащие \nТревога по БПЛА Баба Яга и возможным ФПВ \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282241",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T08:38:13+00:00",
+    "text": "Лисичанск, Северодонецк и близлежащие\nТревога по БПЛА сохраняется\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282242_Семигорье",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T08:42:09+00:00",
+    "text": "Трасса Светлодарск-Курдюмовка, район нп Семигорье, фиксация БПЛА ,  курсом на Юг, в направлении нп Новолуганск\nЛДНР",
+    "type": "drone",
+    "location_name": "Семигорье",
+    "region": null,
+    "lat": 59.260151,
+    "lon": 39.323315
   }
 ]
