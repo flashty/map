@@ -1,27 +1,5 @@
 [
   {
-    "id": "vrv_radar_117837",
-    "channel": "vrv_radar",
-    "date": "2026-12-30T08:34:33+00:00",
-    "text": "Орловская область\nРакетная опасность\n\nКарта опасностей - radar-vrv.ru",
-    "type": "missile",
-    "location_name": null,
-    "region": "Орловская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173130",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T08:34:52+00:00",
-    "text": "Курская область \nРакетная опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Курская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_281702",
     "channel": "LPRalarm",
     "date": "2026-12-30T08:34:55+00:00",
@@ -21996,6 +21974,28 @@
     "type": "drone",
     "location_name": null,
     "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173808",
+    "channel": "kupolrussia",
+    "date": "2026-12-31T22:31:56+00:00",
+    "text": "Селидово \nУкраинск \nОтбой Ракетной опасности.\nУгроза обстрела сохраняется.\nДНР",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282381",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T22:34:56+00:00",
+    "text": "Железногорск внимание по возможным БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
