@@ -1,60 +1,5 @@
 [
   {
-    "id": "LPRalarm_281569",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T04:13:23+00:00",
-    "text": "Херсонес и близлежащие \nТревога по БПЛА\nРеспублика Крым",
-    "type": "drone",
-    "location_name": null,
-    "region": "Республика Крым",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281570",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T04:13:39+00:00",
-    "text": "Севастополь\nТревога по Бпла сохраняется",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173028",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T04:14:08+00:00",
-    "text": "ЛДНР \nЗапорожская область РФ \nАвиационная ракетно бомбовая опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281571",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T04:14:47+00:00",
-    "text": "ЛДНР\nЗапорожская область РФ\nАвиационно ракетно бомбовая опасность",
-    "type": "missile",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173029",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T04:17:59+00:00",
-    "text": "От Андреевки с севера на юг \nФиксация БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_281572",
     "channel": "LPRalarm",
     "date": "2026-12-30T04:19:27+00:00",
@@ -21998,5 +21943,60 @@
     "region": null,
     "lat": 59.260151,
     "lon": 39.323315
+  },
+  {
+    "id": "LPRalarm_282243",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T08:51:58+00:00",
+    "text": "Лантратовка Троицкое\nОпасность по БПЛА сохраняется\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173689",
+    "channel": "kupolrussia",
+    "date": "2026-12-31T08:56:15+00:00",
+    "text": "Трасса Р - 280\nопасность по МРШ со сбросами фпв\nЗапорожская область РФ",
+    "type": "alert",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282244",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T08:57:24+00:00",
+    "text": "Трасса Р280\nОпасность по МВШ со сбросами ФПВ и БПЛА Хорнет\nЕсть фиксации \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173690",
+    "channel": "kupolrussia",
+    "date": "2026-12-31T08:57:46+00:00",
+    "text": "Токмакский район \nТокмак \nЗапорожская область РФ \nопасность по МРШ со сбросами",
+    "type": "alert",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282245",
+    "channel": "LPRalarm",
+    "date": "2026-12-31T09:00:28+00:00",
+    "text": "Стаханов, с СЗ приближается БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
   }
 ]
