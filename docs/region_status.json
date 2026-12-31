@@ -9,16 +9,6 @@
     "count": null,
     "count_approx": false
   },
-  "запорожск": {
-    "display_name": "Запорожская область",
-    "type": "drone",
-    "text": "Днепрорудное, Весёлое, Мелитополь трасса и близлежащие населенные пункты \n\nОпасность по БПЛА \nЗапорожская область РФ",
-    "channel": "LPRalarm",
-    "updated_at": "2026-12-31T17:28:10+00:00",
-    "expires_at": "2026-12-31T18:28:10+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
@@ -36,6 +26,16 @@
     "channel": "LPRalarm",
     "updated_at": "2026-12-31T18:08:07+00:00",
     "expires_at": "2026-12-31T19:08:07+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Дебальцево и близлежащие опасность по БПЛА Баба Яга \nДНР",
+    "channel": "LPRalarm",
+    "updated_at": "2026-12-31T18:26:27+00:00",
+    "expires_at": "2026-12-31T19:26:27+00:00",
     "count": null,
     "count_approx": false
   }
