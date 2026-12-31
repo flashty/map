@@ -1,4 +1,30 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
+        "started_at": "2026-12-31T13:16:14+00:00",
+        "last_updated": "2026-12-31T13:36:36+00:00",
+        "path_labels": [
+          "Грайворонский (Белгородская область)",
+          "Краснояружский (Белгородская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.5905721,
+            50.4309028
+          ],
+          [
+            35.5718561,
+            50.8175551
+          ]
+        ]
+      }
+    }
+  ]
 }
