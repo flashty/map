@@ -1,38 +1,5 @@
 [
   {
-    "id": "LPRalarm_281758",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T09:58:51+00:00",
-    "text": "От Горское в направлении Новотошковское фиксация БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "radar_plus_bpla_16942",
-    "channel": "radar_plus_bpla",
-    "date": "2026-12-30T10:00:26+00:00",
-    "text": "⁣Отбой ракетной опасности по всем ранее объявленным регионам.\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "type": "all_clear",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_117853",
-    "channel": "vrv_radar",
-    "date": "2026-12-30T10:01:07+00:00",
-    "text": "Ивановская область\nВладимирская область\nОтбой ракетной опасности\n\nКарта опасностей - radar-vrv.ru",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Ивановская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_173188",
     "channel": "kupolrussia",
     "date": "2026-12-30T10:01:15+00:00",
@@ -21996,6 +21963,39 @@
     "type": "drone",
     "location_name": null,
     "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282481_Суджанский",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T16:32:14+00:00",
+    "text": "Суджанский район, Большесолдатский район\nКореновский район \nКурчатов и близлежащие \n\nИ далее на север внимание по БПЛА \n\nКурская область",
+    "type": "drone",
+    "location_name": "Суджанский",
+    "region": "Курская область",
+    "lat": 51.2464362,
+    "lon": 35.2216449
+  },
+  {
+    "id": "LPRalarm_282481_Большесолдатский",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T16:32:14+00:00",
+    "text": "Суджанский район, Большесолдатский район\nКореновский район \nКурчатов и близлежащие \n\nИ далее на север внимание по БПЛА \n\nКурская область",
+    "type": "drone",
+    "location_name": "Большесолдатский",
+    "region": "Курская область",
+    "lat": 51.3379383,
+    "lon": 35.4795438
+  },
+  {
+    "id": "LPRalarm_282482",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T16:32:52+00:00",
+    "text": "Курск и близлежащие с юго-запада опасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
