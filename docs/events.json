@@ -1,71 +1,5 @@
 [
   {
-    "id": "kupolrussia_173169_Симферопольский",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T09:32:29+00:00",
-    "text": "Симферопольский район \nСимферополь \nОпасность по МРШ со сбросами \nРеспублика Крым",
-    "type": "alert",
-    "location_name": "Симферопольский",
-    "region": "Республика Крым",
-    "lat": 44.9423753,
-    "lon": 34.0968267
-  },
-  {
-    "id": "kupolrussia_173170",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T09:33:37+00:00",
-    "text": "Светлодолинск\nИ далее на юг\nФиксация  БПЛА\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281742",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T09:34:34+00:00",
-    "text": "Луначарское кольцо и далее в направлении Бердянск и близлежащие\nТревога по БПЛА Хорнет\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173171",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T09:34:34+00:00",
-    "text": "Терпенье \nИ далее в направлении на Мелитополь\nТревога по  БПЛА\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173172",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T09:35:26+00:00",
-    "text": "Луначарское и далее на Восток \nОпасность по БПЛА Хорнет \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281743_Симферопольский",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T09:36:01+00:00",
-    "text": "Симферопольский район\nОпасность по МРШ со сбросами БПЛА и ФПВ\nРеспублика Крым",
-    "type": "drone",
-    "location_name": "Симферопольский",
-    "region": "Республика Крым",
-    "lat": 44.9423753,
-    "lon": 34.0968267
-  },
-  {
     "id": "LPRalarm_281744",
     "channel": "LPRalarm",
     "date": "2026-12-30T09:36:22+00:00",
@@ -21996,6 +21930,72 @@
     "type": "drone",
     "location_name": null,
     "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_117989",
+    "channel": "vrv_radar",
+    "date": "2027-01-01T12:33:56+00:00",
+    "text": "Список отдельных каналов оповещений по городам.\n\nС 1 января реклама в telegram запрещена, если хотите поддержать нашу деятельность, подписывайтесь на отдельные каналы в MAX, скоро откроем отдельные каналы для других городов, свой город пишите в чат.\n\nСписок в TG\nСписок в MAX",
+    "type": "unknown",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282454",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T12:35:53+00:00",
+    "text": "Шебекино\nТревога по БПЛА и ФПВ сохраняется\nВысокая активность\nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282455",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T12:36:18+00:00",
+    "text": "Красная Яруга\nОпасность по БПЛА Дартс\nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282456",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T12:38:03+00:00",
+    "text": "Трасса Дебальцево - Вергулёвка - Брянка, район нп Комиссаровка, с СЗ приближается БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282457",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T12:40:51+00:00",
+    "text": "Брянка, Зоринск, Артёмовск и близлежащие\nТревога по БПЛА\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282458",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T12:42:11+00:00",
+    "text": "Вергулевка - Байрачки ударный БпЛА Б2\n\n181 Обстановка 🟢 Чат | Обратная связь",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
