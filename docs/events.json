@@ -1,49 +1,5 @@
 [
   {
-    "id": "locatorru_100866",
-    "channel": "locatorru",
-    "date": "2026-12-30T08:49:49+00:00",
-    "text": "Смоленская область - ракетная опасность! \n\n📡Локатор России - @locatorru",
-    "type": "missile",
-    "location_name": null,
-    "region": "Смоленская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281716",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T08:50:01+00:00",
-    "text": "ЛДНР \nЗапорожская область РФ \nОтбой авиационно ракетно бомбовой опасности",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173150",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T08:50:09+00:00",
-    "text": "Московская область \nРакетная опасносность \nУйти в укрытие",
-    "type": "missile",
-    "location_name": null,
-    "region": "Московская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "radarrussiia_104934",
-    "channel": "radarrussiia",
-    "date": "2026-12-30T08:50:28+00:00",
-    "text": "Калужская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
-    "type": "drone",
-    "location_name": null,
-    "region": "Калужская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_173151",
     "channel": "kupolrussia",
     "date": "2026-12-30T08:50:49+00:00",
@@ -21996,6 +21952,50 @@
     "type": "drone",
     "location_name": null,
     "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282417_Краснояружский",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T09:19:07+00:00",
+    "text": "Краснояружский район\nМассовый налёт ФПВ\nМеры безопасности\nБелгородская область",
+    "type": "alert",
+    "location_name": "Краснояружский",
+    "region": "Белгородская область",
+    "lat": 50.8175551,
+    "lon": 35.5718561
+  },
+  {
+    "id": "LPRalarm_282418",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T09:19:52+00:00",
+    "text": "Вознесеновка, Хутор Бык, Маломихайловка. Всем в укрытие. Летит ударный БПЛА.\nШебекинский район\nБелгородской области",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_101026",
+    "channel": "locatorru",
+    "date": "2027-01-01T09:23:43+00:00",
+    "text": "Приграничные районы Курской области, Брянской области, Белгородской области - активность БПЛА самолетного типа и FPV-дроны. \n\nПо всем остальным регионам обстановка спокойная. \n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Курской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "radar_plus_bpla_16953",
+    "channel": "radar_plus_bpla",
+    "date": "2027-01-01T09:30:17+00:00",
+    "text": "Приграничные районы Курской, Брянской, Белгородской областей\nактивность БПЛА самолетного типа и FPV-дроны\n\nПо всем остальным регионам обстановка спокойная.\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "type": "drone",
+    "location_name": null,
+    "region": "Курской областей",
     "lat": null,
     "lon": null
   }
