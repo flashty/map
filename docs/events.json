@@ -1,49 +1,5 @@
 [
   {
-    "id": "vrv_radar_117851_Свердловский",
-    "channel": "vrv_radar",
-    "date": "2026-12-30T09:49:24+00:00",
-    "text": "Свердловский район\nОрловская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": "Свердловский",
-    "region": "Орловская область",
-    "lat": 52.6765295,
-    "lon": 36.2815763
-  },
-  {
-    "id": "LPRalarm_281751",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T09:49:27+00:00",
-    "text": "Новоивановка, Горское, Орехово и близлежащие \nТревога по БПЛА \nЛНР",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173183",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T09:49:29+00:00",
-    "text": "Брянская область \nОтбой Ракетной опасности",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173184",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T09:49:34+00:00",
-    "text": "Орловская область \nОтбой Ракетной опасности",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Орловская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "locatorru_100872",
     "channel": "locatorru",
     "date": "2026-12-30T09:49:38+00:00",
@@ -21996,6 +21952,50 @@
     "type": "drone",
     "location_name": null,
     "region": "Брянская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_117990",
+    "channel": "vrv_radar",
+    "date": "2027-01-01T14:31:44+00:00",
+    "text": "📡 Точные данные 24/7 — благодаря каждому из вас.\n\nМы не зарабатываем на безопасности, мы помогаем её обеспечить.\n\n🙌 Спасибо всем, кто ценит наш труд. Ваша поддержка помогает нам быть в строю каждую ночь.\n\nПоддержать канал: 👉 https://clck.ru/3VgBJu",
+    "type": "alert",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173854",
+    "channel": "kupolrussia",
+    "date": "2027-01-01T14:42:52+00:00",
+    "text": "Курск \nопасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282472",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T14:43:28+00:00",
+    "text": "Курск\nОпасность по БПЛА\nКурская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Курская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282473",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T14:43:37+00:00",
+    "text": "Северодонецк в направлении Смоляниново БпЛА противника\n\n181 Обстановка 🟢 Чат | Обратная связь",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
     "lat": null,
     "lon": null
   }
