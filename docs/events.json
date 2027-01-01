@@ -1,49 +1,5 @@
 [
   {
-    "id": "LPRalarm_281737",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T09:25:37+00:00",
-    "text": "Скадовск \nМеры безопасности \nХорнет над городом ищет цель.",
-    "type": "alert",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_281738",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T09:25:48+00:00",
-    "text": "Каланчак с севера тревога по БПЛА Хорнет \nХерсонская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "radar_plus_bpla_16941",
-    "channel": "radar_plus_bpla",
-    "date": "2026-12-30T09:26:30+00:00",
-    "text": "⚡Три человека погибли, 11 пострадали при ударе ВСУ по Льгову Курской области.\n\nОб этом сообщил губернатор Хинштейн. Без света остались 119 населенных пунктов.\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "type": "unknown",
-    "location_name": null,
-    "region": "Курской области",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173165",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T09:27:00+00:00",
-    "text": "Херсонская область РФ \nОтбой Авиационной Ракетной бомбовой опасности",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Херсонская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_281739",
     "channel": "LPRalarm",
     "date": "2026-12-30T09:27:21+00:00",
@@ -21996,6 +21952,50 @@
     "type": "drone",
     "location_name": null,
     "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282449_Валуйский",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T11:47:26+00:00",
+    "text": "Валуйки\nВалуйский район\nОпасность по БПЛА и ФПВ сохраняется\nВысокая активность",
+    "type": "drone",
+    "location_name": "Валуйский",
+    "region": null,
+    "lat": 53.1481885,
+    "lon": 36.3185713
+  },
+  {
+    "id": "LPRalarm_282450",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T11:51:50+00:00",
+    "text": "Ивановка, Анновка, Воскресенка\nОпасность по БПЛА\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282451",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T11:52:21+00:00",
+    "text": "Владимировка Ботиево\nВнимание по БПЛА от Ивановки\nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173843",
+    "channel": "kupolrussia",
+    "date": "2027-01-01T11:52:31+00:00",
+    "text": "Камыш-Заря и далее на юго-восток, в направлении на Благочещенку\nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
     "lat": null,
     "lon": null
   }
