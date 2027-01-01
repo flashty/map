@@ -10,12 +10,12 @@
     "count_approx": false
   },
   "белгородск": {
-    "display_name": "Белгородской областей",
+    "display_name": "Белгородская область",
     "type": "drone",
-    "text": "Приграничные районы Курской, Брянской, Белгородской областей\nактивность БПЛА самолетного типа и FPV-дроны\n\nПо всем остальным регионам обстановка спокойная.\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2027-01-01T09:30:17+00:00",
-    "expires_at": "2027-01-01T10:30:17+00:00",
+    "text": "Белгородский МО \nОпасность по БПЛА повторно \nБелгородская область",
+    "channel": "kupolrussia",
+    "updated_at": "2027-01-01T09:34:48+00:00",
+    "expires_at": "2027-01-01T10:34:48+00:00",
     "count": null,
     "count_approx": false
   },
@@ -36,6 +36,16 @@
     "channel": "radar_plus_bpla",
     "updated_at": "2027-01-01T09:30:17+00:00",
     "expires_at": "2027-01-01T10:30:17+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "донецк": {
+    "display_name": "Донецкая область",
+    "type": "drone",
+    "text": "Красноармейск и близлежащие \nТревога по БПЛА Хорнет \nДНР",
+    "channel": "LPRalarm",
+    "updated_at": "2027-01-01T09:42:03+00:00",
+    "expires_at": "2027-01-01T10:42:03+00:00",
     "count": null,
     "count_approx": false
   }
