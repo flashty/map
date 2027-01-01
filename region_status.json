@@ -2,10 +2,10 @@
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Новоалександровка, Гришино, Родинское и близлежащие \nОпасность по БПЛА \nДНР",
+    "text": "Белицкое ДНР БПЛА Лелека",
     "channel": "LPRalarm",
-    "updated_at": "2027-01-01T06:53:17+00:00",
-    "expires_at": "2027-01-01T07:53:17+00:00",
+    "updated_at": "2027-01-01T07:15:11+00:00",
+    "expires_at": "2027-01-01T08:15:11+00:00",
     "count": null,
     "count_approx": false
   },
@@ -16,6 +16,16 @@
     "channel": "LPRalarm",
     "updated_at": "2027-01-01T06:37:03+00:00",
     "expires_at": "2027-01-01T07:37:03+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Белокуракинский округ\nВнимание по БПЛА на электротяге\nЛНР",
+    "channel": "LPRalarm",
+    "updated_at": "2027-01-01T07:03:52+00:00",
+    "expires_at": "2027-01-01T08:03:52+00:00",
     "count": null,
     "count_approx": false
   }

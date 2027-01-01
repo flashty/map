@@ -1,38 +1,5 @@
 [
   {
-    "id": "kupolrussia_173141",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T08:43:29+00:00",
-    "text": "Сельцо \nРакетная опасность \nБрянская область",
-    "type": "missile",
-    "location_name": null,
-    "region": "Брянская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173142_Жирятинский",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T08:43:33+00:00",
-    "text": "Жирятинский район \nСельцо\nБрянск\nБрянский район\nТревога по БПЛА \nБрянская область",
-    "type": "drone",
-    "location_name": "Жирятинский",
-    "region": "Брянская область",
-    "lat": 53.2206546,
-    "lon": 33.646144
-  },
-  {
-    "id": "kupolrussia_173142_Брянский",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T08:43:33+00:00",
-    "text": "Жирятинский район \nСельцо\nБрянск\nБрянский район\nТревога по БПЛА \nБрянская область",
-    "type": "drone",
-    "location_name": "Брянский",
-    "region": "Брянская область",
-    "lat": 53.320852,
-    "lon": 34.2569071
-  },
-  {
     "id": "kupolrussia_173143",
     "channel": "kupolrussia",
     "date": "2026-12-30T08:44:18+00:00",
@@ -21993,6 +21960,39 @@
     "channel": "LPRalarm",
     "date": "2027-01-01T06:53:17+00:00",
     "text": "Новоалександровка, Гришино, Родинское и близлежащие \nОпасность по БПЛА \nДНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282407",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T07:03:52+00:00",
+    "text": "Белокуракинский округ\nВнимание по БПЛА на электротяге\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "radar_plus_bpla_16952",
+    "channel": "radar_plus_bpla",
+    "date": "2027-01-01T07:10:22+00:00",
+    "text": "На данный момент вражеских БПЛА не фиксируем в воздушном пространстве России.\n\nВ случае фиксаций - оповестим.\n\n✈️ Наш ТГ | 📲 Наш MAX",
+    "type": "drone",
+    "location_name": null,
+    "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282408",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T07:15:11+00:00",
+    "text": "Белицкое ДНР БПЛА Лелека",
     "type": "drone",
     "location_name": null,
     "region": "Донецкая область",
