@@ -2,20 +2,10 @@
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Горловка и близлежащие \nОпасность по БПЛА \nДНР",
-    "channel": "LPRalarm",
-    "updated_at": "2027-01-01T20:00:15+00:00",
-    "expires_at": "2027-01-01T21:00:15+00:00",
-    "count": null,
-    "count_approx": false
-  },
-  "крым": {
-    "display_name": "Республика Крым",
-    "type": "drone",
-    "text": "Прямое \nИ далее в направлении \nРогово \nОпасность по БПЛА \nРеспублика Крым",
+    "text": "Очеретино, Авдеевка и близлежащие \nОпасность по БПЛА \nДНР",
     "channel": "kupolrussia",
-    "updated_at": "2027-01-01T20:41:10+00:00",
-    "expires_at": "2027-01-01T21:41:10+00:00",
+    "updated_at": "2027-01-01T20:48:48+00:00",
+    "expires_at": "2027-01-01T21:48:48+00:00",
     "count": null,
     "count_approx": false
   },
@@ -30,12 +20,72 @@
     "count_approx": false
   },
   "брянск": {
-    "display_name": "Брянской области",
+    "display_name": "Брянская область",
     "type": "drone",
-    "text": "Враг осуществил массовый запуск БПЛА в направлении Брянской области и далее в тыловые регионы.\n\n✈️ Наш ТГ | 📲 Наш MAX",
-    "channel": "radar_plus_bpla",
-    "updated_at": "2027-01-01T20:34:17+00:00",
-    "expires_at": "2027-01-01T21:34:17+00:00",
+    "text": "Орловская область\nБрянская область\nОпасность по БПЛА\n\n❗️Радар по всей России - @radarrussiia\n📲 Наш канал в МАХ - \nhttps://max.ru/join/radarrussiia",
+    "channel": "radarrussiia",
+    "updated_at": "2027-01-01T20:55:28+00:00",
+    "expires_at": "2027-01-01T21:55:28+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "луганск": {
+    "display_name": "Луганская область",
+    "type": "drone",
+    "text": "Юг ЛНР \nОпасность по БПЛА",
+    "channel": "kupolrussia",
+    "updated_at": "2027-01-01T20:47:20+00:00",
+    "expires_at": "2027-01-01T21:47:20+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "калужск": {
+    "display_name": "Калужская область",
+    "type": "drone",
+    "text": "Калужская область \nСмоленская область \nВнимание по БПЛА от Брянской области",
+    "channel": "kupolrussia",
+    "updated_at": "2027-01-01T20:48:11+00:00",
+    "expires_at": "2027-01-01T21:48:11+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "смоленск": {
+    "display_name": "Смоленская область",
+    "type": "drone",
+    "text": "Калужская область \nСмоленская область \nВнимание по БПЛА от Брянской области",
+    "channel": "kupolrussia",
+    "updated_at": "2027-01-01T20:48:11+00:00",
+    "expires_at": "2027-01-01T21:48:11+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "орловск": {
+    "display_name": "Орловская область",
+    "type": "drone",
+    "text": "Кромской район\nОрловская область\nФиксация БПЛА",
+    "channel": "vrv_radar",
+    "updated_at": "2027-01-01T20:55:30+00:00",
+    "expires_at": "2027-01-01T21:55:30+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "курск": {
+    "display_name": "Курская область",
+    "type": "missile",
+    "text": "Курская область и близлежащие\nАвиационная, ракетная, бомбовая опасность",
+    "channel": "LPRalarm",
+    "updated_at": "2027-01-01T21:00:34+00:00",
+    "expires_at": "2027-01-01T22:00:34+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "белгородск": {
+    "display_name": "Белгородская область",
+    "type": "drone",
+    "text": "Губкинский район \nТроицкое и близлежащие \nОпасность по БПЛА \nБелгородская область",
+    "channel": "kupolrussia",
+    "updated_at": "2027-01-01T21:01:00+00:00",
+    "expires_at": "2027-01-01T22:01:00+00:00",
     "count": null,
     "count_approx": false
   }
