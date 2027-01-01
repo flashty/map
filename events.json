@@ -1,60 +1,5 @@
 [
   {
-    "id": "LPRalarm_281714",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T08:47:54+00:00",
-    "text": "Шебекино\nТревога по Бпла\nБелгородская область",
-    "type": "drone",
-    "location_name": null,
-    "region": "Белгородская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173147",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T08:48:03+00:00",
-    "text": "Калужская область \nМосковская область \nСрочно в укрытие \nРакеты в направлении",
-    "type": "missile",
-    "location_name": null,
-    "region": "Калужская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173148_Почепский",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T08:48:39+00:00",
-    "text": "Почепский район \nЕщё крылатые ракеты\nБрянская область",
-    "type": "missile",
-    "location_name": "Почепский",
-    "region": "Брянская область",
-    "lat": 52.9262598,
-    "lon": 33.493436
-  },
-  {
-    "id": "vrv_radar_117844",
-    "channel": "vrv_radar",
-    "date": "2026-12-30T08:49:24+00:00",
-    "text": "Калужская область\nОпасность по БПЛА\n\nКарта опасностей - radar-vrv.ru",
-    "type": "drone",
-    "location_name": null,
-    "region": "Калужская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173149",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T08:49:30+00:00",
-    "text": "ЛДНР \nЗапорожская область РФ \nОтбой авиационно ракетно бомбовой опасности",
-    "type": "all_clear",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "LPRalarm_281715_Почепский",
     "channel": "LPRalarm",
     "date": "2026-12-30T08:49:31+00:00",
@@ -21996,6 +21941,61 @@
     "type": "drone",
     "location_name": null,
     "region": "Донецкая область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282414_Валуйский",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T08:35:01+00:00",
+    "text": "Валуйский район\nОпасность по БПЛА\nБелгородская область",
+    "type": "drone",
+    "location_name": "Валуйский",
+    "region": "Белгородская область",
+    "lat": 50.1632256,
+    "lon": 37.9638901
+  },
+  {
+    "id": "kupolrussia_173826",
+    "channel": "kupolrussia",
+    "date": "2027-01-01T08:35:15+00:00",
+    "text": "Валуйский МО \nОпасность по БПЛА повторно \nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173827",
+    "channel": "kupolrussia",
+    "date": "2027-01-01T08:35:19+00:00",
+    "text": "УГРОЗА ПОВТОРНОЙ АТАКИ БПЛА в Валуйском МО\nБелгородская область",
+    "type": "drone",
+    "location_name": null,
+    "region": "Белгородская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_173828",
+    "channel": "kupolrussia",
+    "date": "2027-01-01T08:43:11+00:00",
+    "text": "Станично-Луганский МО \nНовоайдарский МО \nСтаробельский МО \nСватовский МО \nЛНР \nопасность по БПЛА",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282415",
+    "channel": "LPRalarm",
+    "date": "2027-01-01T08:43:23+00:00",
+    "text": "ЛНР. Угроза атаки БПЛА. \nВ границах муниципальных округов: Станично-Луганский, Новоайдарский, Старобельский, Сватовский.",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
     "lat": null,
     "lon": null
   }
