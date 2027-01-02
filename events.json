@@ -1,60 +1,5 @@
 [
   {
-    "id": "locatorru_100985",
-    "channel": "locatorru",
-    "date": "2026-12-30T19:54:26+00:00",
-    "text": "Липецкая область, Тамбовская область - ракетная опасность! \n\n📡Локатор России - @locatorru",
-    "type": "missile",
-    "location_name": null,
-    "region": "Липецкая область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173634",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T19:54:54+00:00",
-    "text": "Федотова Коса\nКирилловка \nИ близлежащие \nТревога по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_282166",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T19:55:01+00:00",
-    "text": "Михайловка и далее в направлении Мелитополь\nТревога по БПЛА\nМеры безопасности\nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "locatorru_100986_Балтимор",
-    "channel": "locatorru",
-    "date": "2026-12-30T19:55:42+00:00",
-    "text": "Балтимор, Воронеж, Липецк, Елец, Мичуринск, Тамбов, Котовск и близлежащие, ракетная опасность! \n\n📡Локатор России - @locatorru",
-    "type": "missile",
-    "location_name": "Балтимор",
-    "region": null,
-    "lat": 51.616971,
-    "lon": 39.1521851
-  },
-  {
-    "id": "locatorru_100986_Воронеж",
-    "channel": "locatorru",
-    "date": "2026-12-30T19:55:42+00:00",
-    "text": "Балтимор, Воронеж, Липецк, Елец, Мичуринск, Тамбов, Котовск и близлежащие, ракетная опасность! \n\n📡Локатор России - @locatorru",
-    "type": "missile",
-    "location_name": "Воронеж",
-    "region": null,
-    "lat": 51.6605982,
-    "lon": 39.2005858
-  },
-  {
     "id": "locatorru_100986_Липецк",
     "channel": "locatorru",
     "date": "2026-12-30T19:55:42+00:00",
@@ -21996,6 +21941,61 @@
     "type": "drone",
     "location_name": null,
     "region": null,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282843",
+    "channel": "LPRalarm",
+    "date": "2027-01-02T11:16:37+00:00",
+    "text": "Калиново фиксация БПЛА в направлении Ирмино\nЛНР",
+    "type": "drone",
+    "location_name": null,
+    "region": "Луганская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "locatorru_101163",
+    "channel": "locatorru",
+    "date": "2027-01-02T11:16:46+00:00",
+    "text": "Приграничные районы Курской области, Брянской области, Белгородской области - опасность по БПЛА.\n\nПо всем остальным регионам обстановка спокойная. \n\n📡Локатор России - @locatorru",
+    "type": "drone",
+    "location_name": null,
+    "region": "Курской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282844",
+    "channel": "LPRalarm",
+    "date": "2027-01-02T11:26:47+00:00",
+    "text": "Новофедоровка, Железный Порт, Лазурное Херсонская область РФ \n\nОпасность по БПЛА Хорнет",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282845",
+    "channel": "LPRalarm",
+    "date": "2027-01-02T11:28:04+00:00",
+    "text": "Новофедоровка -Железный Порт \nСлипушинское - Круглоозерка\nОпасность по БПЛА Хорнет \nХерсонской области РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Херсонской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "vrv_radar_118121",
+    "channel": "vrv_radar",
+    "date": "2027-01-02T11:30:07+00:00",
+    "text": "Воронежская область\nОтбой внимания по БПЛА",
+    "type": "all_clear",
+    "location_name": null,
+    "region": "Воронежская область",
     "lat": null,
     "lon": null
   }
