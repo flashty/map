@@ -1,82 +1,5 @@
 [
   {
-    "id": "LPRalarm_282087",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T18:10:03+00:00",
-    "text": "Зерноград и близлежащие Ростовская область от Кущевская Краснодарский край тревога по БПЛА",
-    "type": "drone",
-    "location_name": null,
-    "region": "Ростовская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_282088",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T18:10:45+00:00",
-    "text": "Продолжаются фиксации БПЛА южные районы ЛНР в направлении Ростовской области",
-    "type": "drone",
-    "location_name": null,
-    "region": "Луганская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "vrv_radar_117911_Зерноградский",
-    "channel": "vrv_radar",
-    "date": "2026-12-30T18:11:14+00:00",
-    "text": "Зерноградский район\nРостовская область\nМеры безопасности",
-    "type": "alert",
-    "location_name": "Зерноградский",
-    "region": "Ростовская область",
-    "lat": 46.7908925,
-    "lon": 40.4948732
-  },
-  {
-    "id": "kupolrussia_173538",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T18:11:20+00:00",
-    "text": "Успеновка\nВ направлении \nНововасильевка \nТревога по БПЛА \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "kupolrussia_173539",
-    "channel": "kupolrussia",
-    "date": "2026-12-30T18:12:10+00:00",
-    "text": "Ильич\nКучугуры \nАхтанизовская и близлежащие \nОпасность по БПЛА с севера\nКраснодарский край",
-    "type": "drone",
-    "location_name": null,
-    "region": "Краснодарский край",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_282089",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T18:12:19+00:00",
-    "text": "Краснодар и близлежащие \nТревога по БПЛА \n\nМеры безопасности!",
-    "type": "drone",
-    "location_name": null,
-    "region": null,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "id": "LPRalarm_282090",
-    "channel": "LPRalarm",
-    "date": "2026-12-30T18:12:36+00:00",
-    "text": "Осипенко, Бердянск и близлежащие\nТревога по БПЛА с севера \nЗапорожская область РФ",
-    "type": "drone",
-    "location_name": null,
-    "region": "Запорожская область",
-    "lat": null,
-    "lon": null
-  },
-  {
     "id": "kupolrussia_173540",
     "channel": "kupolrussia",
     "date": "2026-12-30T18:12:40+00:00",
@@ -21996,6 +21919,83 @@
     "type": "missile",
     "location_name": null,
     "region": "Брянской области",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "LPRalarm_282687_Крымский",
+    "channel": "LPRalarm",
+    "date": "2027-01-02T04:01:16+00:00",
+    "text": "Крымск\nКрымский район\nТревога по Бпла\nМеры безопасности\nКраснодарский край",
+    "type": "drone",
+    "location_name": "Крымский",
+    "region": "Краснодарский край",
+    "lat": 44.9624541,
+    "lon": 37.896802
+  },
+  {
+    "id": "kupolrussia_174244",
+    "channel": "kupolrussia",
+    "date": "2027-01-02T04:03:09+00:00",
+    "text": "Абинск \nИ близлежащие \nТревога по БПЛА \nКраснодарский край",
+    "type": "drone",
+    "location_name": null,
+    "region": "Краснодарский край",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_174245",
+    "channel": "kupolrussia",
+    "date": "2027-01-02T04:04:50+00:00",
+    "text": "Широкое \nИ далее в направлении \nЮга, Юго Запада \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "kupolrussia_174246_Северский",
+    "channel": "kupolrussia",
+    "date": "2027-01-02T04:06:47+00:00",
+    "text": "Ильский \nАфипский \nСеверский район \nИ близлежащие \nОпасность по БПЛА \nКраснодарский край",
+    "type": "drone",
+    "location_name": "Северский",
+    "region": "Краснодарский край",
+    "lat": 45.2258796,
+    "lon": 39.916274
+  },
+  {
+    "id": "LPRalarm_282688_Северский",
+    "channel": "LPRalarm",
+    "date": "2027-01-02T04:10:06+00:00",
+    "text": "Северский район \nИ близлежащие \nОпасность по БПЛА \nКраснодарский край",
+    "type": "drone",
+    "location_name": "Северский",
+    "region": "Краснодарский край",
+    "lat": 45.2258796,
+    "lon": 39.916274
+  },
+  {
+    "id": "vrv_radar_118096_Новомосковск",
+    "channel": "vrv_radar",
+    "date": "2027-01-02T04:11:58+00:00",
+    "text": "Новомосковск\nТульская область\nФиксация БПЛА\n\nКарта опасностей - radar-vrv.ru",
+    "type": "drone",
+    "location_name": "Новомосковск",
+    "region": "Тульская область",
+    "lat": 54.011013,
+    "lon": 38.290943
+  },
+  {
+    "id": "kupolrussia_174247",
+    "channel": "kupolrussia",
+    "date": "2027-01-02T04:13:14+00:00",
+    "text": "Токмак \nТокмакский район \nИ близлежащие \nОпасность по БПЛА \nЗапорожская область РФ",
+    "type": "drone",
+    "location_name": null,
+    "region": "Запорожская область",
     "lat": null,
     "lon": null
   }
