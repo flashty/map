@@ -1,21 +1,11 @@
 {
-  "луганск": {
-    "display_name": "Луганская область",
-    "type": "drone",
-    "text": "Луганск - Георгиевка - Лутугино\nОпасность по БПЛА\nЛНР",
-    "channel": "LPRalarm",
-    "updated_at": "2027-01-02T09:30:15+00:00",
-    "expires_at": "2027-01-02T10:30:15+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Артёмовск\nС севоро запада\nОпасность по БПЛА\nДНР",
-    "channel": "LPRalarm",
-    "updated_at": "2027-01-02T09:26:01+00:00",
-    "expires_at": "2027-01-02T10:26:01+00:00",
+    "text": "Прогресс \nОчеретино\nГродовка и близлежащие \nОпасность по БПЛА \nДНР",
+    "channel": "kupolrussia",
+    "updated_at": "2027-01-02T09:45:33+00:00",
+    "expires_at": "2027-01-02T10:45:33+00:00",
     "count": null,
     "count_approx": false
   },
@@ -39,13 +29,13 @@
     "count": null,
     "count_approx": false
   },
-  "ростовск": {
-    "display_name": "Ростовская область",
+  "адыгея": {
+    "display_name": "Республика Адыгея",
     "type": "missile",
-    "text": "Таганрог и близлежащие\nРакетная опасность\nРостовская область",
-    "channel": "LPRalarm",
-    "updated_at": "2027-01-02T09:21:53+00:00",
-    "expires_at": "2027-01-02T10:21:53+00:00",
+    "text": "Краснодарский край\nРеспублика Адыгея\nРакетная опасность",
+    "channel": "vrv_radar",
+    "updated_at": "2027-01-02T09:33:48+00:00",
+    "expires_at": "2027-01-02T10:33:48+00:00",
     "count": null,
     "count_approx": false
   }
