@@ -170,6 +170,31 @@
       "type": "Feature",
       "properties": {
         "type": "drone",
+        "started_at": "2027-01-02T01:40:27+00:00",
+        "last_updated": "2027-01-02T02:05:41+00:00",
+        "path_labels": [
+          "Староюрьевский (Тамбовская область)",
+          "Дмитриевка (Тамбовская область)"
+        ]
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            40.7696851,
+            53.366918
+          ],
+          [
+            40.7928771,
+            52.8785209
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "type": "drone",
         "started_at": "2027-01-02T01:45:34+00:00",
         "last_updated": "2027-01-02T01:45:34+00:00",
         "path_labels": [
