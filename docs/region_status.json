@@ -2,20 +2,20 @@
   "луганск": {
     "display_name": "Луганская область",
     "type": "drone",
-    "text": "Веселая Тарасовка - Луганск\nТревога по БПЛА сохраняется\nЛНР",
+    "text": "Луганск - Георгиевка - Лутугино\nОпасность по БПЛА\nЛНР",
     "channel": "LPRalarm",
-    "updated_at": "2027-01-02T09:09:47+00:00",
-    "expires_at": "2027-01-02T10:09:47+00:00",
+    "updated_at": "2027-01-02T09:30:15+00:00",
+    "expires_at": "2027-01-02T10:30:15+00:00",
     "count": null,
     "count_approx": false
   },
   "донецк": {
     "display_name": "Донецкая область",
     "type": "drone",
-    "text": "Авдеевка и далее на Северо-Восток \nФиксация БПЛА Хорнет \nДНР",
-    "channel": "kupolrussia",
-    "updated_at": "2027-01-02T09:11:14+00:00",
-    "expires_at": "2027-01-02T10:11:14+00:00",
+    "text": "Артёмовск\nС севоро запада\nОпасность по БПЛА\nДНР",
+    "channel": "LPRalarm",
+    "updated_at": "2027-01-02T09:26:01+00:00",
+    "expires_at": "2027-01-02T10:26:01+00:00",
     "count": null,
     "count_approx": false
   },
@@ -29,16 +29,6 @@
     "count": null,
     "count_approx": false
   },
-  "запорожск": {
-    "display_name": "Запорожская область",
-    "type": "drone",
-    "text": "Гоголевка\nИ далее направлением на юг, в направлении на Каменка, Камыш-Заря\nОпасность по БПЛА\nЗапорожская область РФ",
-    "channel": "kupolrussia",
-    "updated_at": "2027-01-02T08:26:20+00:00",
-    "expires_at": "2027-01-02T09:26:20+00:00",
-    "count": null,
-    "count_approx": false
-  },
   "брянск": {
     "display_name": "Брянская область",
     "type": "drone",
@@ -46,6 +36,16 @@
     "channel": "kupolrussia",
     "updated_at": "2027-01-02T08:52:40+00:00",
     "expires_at": "2027-01-02T09:52:40+00:00",
+    "count": null,
+    "count_approx": false
+  },
+  "ростовск": {
+    "display_name": "Ростовская область",
+    "type": "missile",
+    "text": "Таганрог и близлежащие\nРакетная опасность\nРостовская область",
+    "channel": "LPRalarm",
+    "updated_at": "2027-01-02T09:21:53+00:00",
+    "expires_at": "2027-01-02T10:21:53+00:00",
     "count": null,
     "count_approx": false
   }
